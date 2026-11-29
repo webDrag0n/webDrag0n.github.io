@@ -1,5 +1,5 @@
 {
-  "updated_at": "20:30",
+  "updated_at": "21:00",
   "weather": {
     "main": "20°C Smoky haze",
     "sub": "今日 16~24°C，湿度 70%，体感 19°C"
@@ -18,7 +18,7 @@
     {
       "time": "21:00",
       "text": "周日晚安小结：一句轻松的话收尾周末，顺便预告下周 SOFI TUKKER 12/5 还有 6 天",
-      "done": false
+      "done": true
     },
     {
       "time": "09:00",
