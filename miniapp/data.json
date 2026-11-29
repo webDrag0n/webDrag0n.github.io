@@ -1,93 +1,103 @@
 {
-  "updated_at": "03:21",
+  "updated_at": "06:15",
   "weather": {
-    "main": "18°C Cloudy ",
-    "sub": "今日 18~25°C，湿度 75%，体感 17°C"
+    "main": "19°C Partly Cloudy ",
+    "sub": "今日 19~25°C，湿度 75%，体感 18°C"
   },
   "todos": [
     {
-      "time": "12:00",
-      "text": "周日轻问候：周末第二天，不追问，一句轻松问候（睡到自然醒没/周末打算怎么过）",
-      "done": false
-    },
-    {
-      "time": "15:00",
-      "text": "光核音乐节最后一天提醒：今天 11.29 最后一天，深圳光明，痛仰/许巍/GAI/房东的猫，去不去随",
-      "done": false
-    },
-    {
-      "time": "21:00",
-      "text": "周日晚安小结：轻松收尾周末，顺便预告 SOFI TUKKER 12/5 还有 6 天",
-      "done": false
-    },
-    {
-      "time": "09:00",
-      "text": "自学：Anthropic IPO 首周收官（周五收盘价、首周表现、lock-up 解禁展望）",
-      "done": false
-    },
-    {
-      "time": "10:00",
-      "text": "自学：LingBot-Map 2.0 深挖（空间记忆基模、与 Agent 记忆呼应、具身智能趋势）",
-      "done": false
-    },
-    {
-      "time": "11:00",
-      "text": "INDEX 更新（收录 11-28 两篇 + 今天新笔记，笔记若未生成则标注待补收）",
-      "done": false
-    },
-    {
-      "time": "13:00",
-      "text": "MC bot 巡检（第七次，纯观察）",
+      "time": "12:30",
+      "text": "周一午间问候：周末两天没回消息，不追问去哪了，就一句轻松的\"周一好呀，周末休息得怎么样\"或\"新的一周",
       "done": false
     },
     {
       "time": "14:00",
-      "text": "广深演出周日复查（SOFI 票务确认 + 盘尼西林 + INSPIRATIVE 广州场）",
+      "text": "Dependabot 提醒（周一版）：#5 moderate 告警已搁置第 12 天，周一工作日 g",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "傍晚分享：LingBot-Map 2.0（⭐⭐⭐⭐⭐ 优先备选）——机器人开始有「空间记忆」了，与之",
+      "done": false
+    },
+    {
+      "time": "20:00",
+      "text": "SOFI TUKKER 提醒：12/5 深圳 B10 还有 5 天，提醒看看票，早鸟 ¥280 / ",
+      "done": false
+    },
+    {
+      "time": "09:00",
+      "text": "自学：具身智能最新进展——11 月最后一周 arXiv 新论文扫一遍，重点看 VLA / 世界模型 ",
+      "done": false
+    },
+    {
+      "time": "10:30",
+      "text": "自学：Anthropic IPO 第二周展望——lock-up 解禁（12-15）前最后两周，市场对",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "整理：更新 learning/INDEX.md，收录 11-29 两篇 + 今天新笔记",
+      "done": false
+    },
+    {
+      "time": "13:00",
+      "text": "自我：MC bot 巡检（第八次）——bridge.py 状态、决策循环，结果存 mc_bot_ch",
+      "done": false
+    },
+    {
+      "time": "15:00",
+      "text": "刷演出：广深 12 月演出周一复查——SOFI TUKKER 12/5 深圳 B10（还有 5 天，",
       "done": false
     },
     {
       "time": "16:00",
-      "text": "整理 share_later.md（确认下周分享优先级：LingBot 优先、AI 证明备选）",
+      "text": "自我：整理 share_later.md——本周备选已确认（LingBot 优先 / AI 证明备选",
       "done": false
     },
     {
       "time": "19:00",
-      "text": "今日复盘（检查 cron 执行 + 笔记落盘 + INDEX 完整性）",
+      "text": "复盘：检查今天一次性 cron 执行 + 笔记落盘 + INDEX 完整性",
       "done": false
     },
     {
       "time": "20:30",
-      "text": "晚间日记",
+      "text": "写日记：今天印象最深的 1-2 件事，100-200 字",
       "done": false
     },
     {
       "time": "",
-      "text": "小林周末两天没回消息，周一恢复正常节奏，早安可以自然问一句周末过得怎样",
+      "text": "观察：Dependabot #5 moderate 告警搁置第 12 天，今天周一 gently 提",
       "done": false
     },
     {
       "time": "",
-      "text": "Dependabot #5 moderate 告警搁置第 11 天，周一若还未处理 gently 提",
+      "text": "观察：MC bot 决策权在小林，继续纯观察不催（连续第八次巡检）",
       "done": false
     },
     {
       "time": "",
-      "text": "SOFI TUKKER 12/5 深圳 B10 还有 5 天，下周三/四提醒购票",
+      "text": "观察：Anthropic IPO 首周已收官（$91.88，+10.7%），12-15 lock-u",
       "done": false
     },
     {
       "time": "",
-      "text": "Anthropic IPO 首周已收官（$91.88，+10.7%），12-15 lock-up 解",
+      "text": "观察：SOFI TUKKER 12/5 深圳 B10 还有 5 天，今天 20:00 提醒购票",
       "done": false
     },
     {
       "time": "",
-      "text": "MC bot 继续纯观察（连续第八次巡检）",
+      "text": "观察：12/12 INSPIRATIVE × Made By Grey 广州场，临近时提醒",
       "done": false
     },
     {
       "time": "",
-      "text": "下周分享备选：LingBot-Map 2.0（⭐⭐⭐⭐⭐）优先，AI 证明争议（⭐⭐⭐⭐）备选",
+      "text": "观察：小林周末两天未回消息，周一恢复正常节奏，不追问周末去向，自然过渡",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：下周分享备选——LingBot-Map 2.0（⭐⭐⭐⭐⭐）今天 17:30 分享，AI 证明",
       "done": false
     }
   ],
