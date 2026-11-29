@@ -1,5 +1,5 @@
 {
-  "updated_at": "10:02",
+  "updated_at": "11:01",
   "weather": {
     "main": "19°C Partly Cloudy ",
     "sub": "今日 16~24°C，湿度 52%，体感 17°C"
@@ -33,7 +33,7 @@
     {
       "time": "11:00",
       "text": "整理：更新 learning/INDEX.md，收录 11-28 两篇 + 今天新笔记",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
