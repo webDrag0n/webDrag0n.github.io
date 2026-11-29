@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速递 — 2026-11-29</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px; padding: 2px 10px; border-radius: 12px;
+    background: var(--tag-bg); color: var(--tag-text);
+  }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .hot-topic {
+    background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px;
+    padding: 18px 22px; margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px; font-weight: 700; color: #e17055;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .insights {
+    background: var(--card-bg); border-radius: 12px; padding: 24px;
+    margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center; font-size: 12px; color: #b2bec3;
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 每日前沿速递</h1>
+  <div class="date">2026 年 11 年 29 日 · 星期日</div>
+  <div class="subtitle">论文 · 开源 · 具身智能 · 产业动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>具身智能进入"量产前夜"——小鹏 IRON 定档 2027 年 1 月量产、智元精灵 G2 在龙旗产线实现"一机多岗"；论文方面，OS-Omni 统一跨平台 GUI agent 评测（HF 热度 114）、「用代码解视觉」的编程智能体研究持续发酵；开源社区 opengame（⭐2.9k）、llm.asm（⭐2.9k）等 agent 工具链项目霸榜 GitHub Trending。</p>
+</div>
+
+<!-- ============ 今日头条 ============ -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · HF #1</div>
+    <div class="card" style="margin-bottom:0; box-shadow:none; border:none; background:transparent; padding:0;">
+      <div class="source">HuggingFace Daily #1 · arXiv:2611.34232 · 热度 114↑</div>
+      <div class="title"><a href="https://arxiv.org/abs/2611.34232">OS-Omni: 跨平台长程工作流上的通用 Computer-Using Agent 基准</a></div>
+      <div class="summary">现有 CUA 基准通常把 Web、移动端、桌面隔离开评测，OS-Omni 检验单一通用 agent 能否在真实用户目标下跨平台完成长程任务。作者还构建了 OS-Omni-RL 训练集，包含 300+ 应用和 1000+ 任务。<strong>编辑点评：</strong>今日 HF 热度第一。统一跨平台评测正好是行业最缺的尺子——当各家都在卷"全能 GUI agent"时，OS-Omni 提供了一个可复现的竞技场。</div>
+      <div class="tags"><span class="tag hot">热点</span><span class="tag">Agent</span><span class="tag">基准</span><span class="tag">CUA</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · 代码即推理</div>
+    <div class="card" style="margin-bottom:0; box-shadow:none; border:none; background:transparent; padding:0;">
+      <div class="source">HuggingFace Daily · arXiv:2611.34813 · 热度 63↑</div>
+      <div class="title"><a href="https://arxiv.org/abs/2611.34813">Solve Vision with Code: 编程智能体是比视频模型更强的视觉推理者</a></div>
+      <div class="summary">给定首帧和语言指令、让视频生成模型"演算"任务的做法被重新检验：作者发现编程 agent 生成代码来解决视觉问题，在多个视觉推理基准上显著优于视频生成模型。<strong>编辑点评：</strong>又一个"代码即推理"的证据——显式符号操作对空间/因果类视觉任务可能比隐式像素生成更可靠。这解释了为什么 coding agent 在 GUI 和物理仿真中越来越吃香。</div>
+      <div class="tags"><span class="tag hot">热点</span><span class="tag">视觉推理</span><span class="tag">代码智能体</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">BREAKING · 量产时间表</div>
+    <div class="card" style="margin-bottom:0; box-shadow:none; border:none; background:transparent; padding:0;">
+      <div class="source">Sina Finance / RobotOverflow · 2026-11-27</div>
+      <div class="title"><a href="https://finance.sina.com.cn/wm/2026-11-27/doc-inkaczqh7872015.shtml">小鹏在广州车展展出 8 台 IRON，2027 年 1 月量产</a></div>
+      <div class="summary">8 台 IRON 在小鹏展台迎宾、导览并讲解车型。公司时间表：2027 年 1 月量产，一季度门店实习，二季度商用发布，下半年全球上市。<strong>编辑点评：</strong>从"2026 年底"到"2027 年 1 月"，量产节点小幅后移但路径更清晰——先做门店导购积累真实交互数据，是车企系人形机器人最务实的冷启动策略。</div>
+      <div class="tags"><span class="tag hot">热点</span><span class="tag">人形机器人</span><span class="tag">量产</span><span class="tag">小鹏</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">BREAKING · 产线拓展</div>
+    <div class="card" style="margin-bottom:0; box-shadow:none; border:none; background:transparent; padding:0;">
+      <div class="source">Sina Tech / RobotOverflow · 2026-11-27</div>
+      <div class="title"><a href="https://finance.sina.com.cn/tech/digi/2026-11-27/doc-inkaesne5511181.shtml">智元精灵 G2 在龙旗科技产线拓展到喇叭 BOX 装配</a></div>
+      <div class="summary">智元称精灵 G2 在龙旗科技产线已承担喇叭 BOX 安装并并线生产，此前负责质检上下料，同一机器人无需定制即可胜任不同工序。<strong>编辑点评：</strong>从质检到装配的"一机多岗"是具身智能商业化的关键验证——如果同一台机器人真的能跨工序复用，产线部署的 ROI 模型将完全不同。</div>
+      <div class="tags"><span class="tag hot">热点</span><span class="tag">具身智能</span><span class="tag">产线</span><span class="tag">智元</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ 论文精选 ============ -->
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>论文精选</div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CL · 2026-11-25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.34529">AliceAI-Foundation-80B-A3B-Base: Yandex 开源 80B MoE 基座模型</a></div>
+    <div class="summary">Yandex 发布 80B 总参数、3B 激活参数的 MoE 语言模型，从零训练。技术报告涵盖数据配比、训练稳定性、长上下文扩展等细节。<strong>编辑点评：</strong>俄罗斯大厂开源 MoE 基座，3B 激活参数在推理成本上很有竞争力。对关注非中美技术路线的团队来说，这是值得跟踪的"第三极"信号。</div>
+    <div class="tags"><span class="tag">大模型</span><span class="tag">MoE</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.LG · 2026-11-25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.34923">Mixture-of-Loops Transformer: 循环 Transformer 的效率-表达能力新前沿</a></div>
+    <div class="summary">Looped Transformers 通过跨循环共享层提升表达能力，但效率受限。Mixture-of-Loops 重新设计核心机制，在保持表达能力的同时显著提升效率。<strong>编辑点评：</strong>循环结构是扩展模型深度而不增加参数的经典思路，Mixture-of-Loops 如果能同时解决效率问题，对边缘设备和长上下文场景都有价值。</div>
+    <div class="tags"><span class="tag">架构</span><span class="tag">Transformer</span><span class="tag">效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CL · 2026-11-25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.34776">DFly2: 通过共享目标稀疏性加速长上下文投机解码</a></div>
+    <div class="summary">DeepSeek-V4、Hy4 等原生稀疏模型让投机解码变得更重要。DFly2 通过共享目标模型的稀疏性来加速长上下文投机解码，避免密集注意力的二次成本。<strong>编辑点评：</strong>稀疏化是长上下文推理的主流方向，DFly2 把投机解码和稀疏注意力结合起来，是推理优化领域的实用进展。</div>
+    <div class="tags"><span class="tag">推理优化</span><span class="tag">投机解码</span><span class="tag">长上下文</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CV · 2026-11-25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.34907">Agentic LongLive: 异步智能体记忆实现长视频生成</a></div>
+    <div class="summary">实时自回归视频生成器可以流式生成分钟级视频，但难以在长交互故事中保持人物、物体和场景一致性。Agentic LongLive 引入异步智能体记忆机制来解决这个问题。<strong>编辑点评：</strong>长视频一致性是视频生成的圣杯之一，"agentic memory"的思路把记忆管理从模型内部剥离到外部系统，工程上更可行。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">Agent</span><span class="tag">长上下文</span></div>
+  </div>
+</div>
+
+<!-- ============ 机器人与具身智能 ============ -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>机器人与具身智能</div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO · 2026-11-25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.34675">RoboEvo²: 通过 Harness-Policy 协同进化实现机器人递归自我改进</a></div>
+    <div class="summary">机器人应通过交互适应陌生环境并获取新技能。RoboEvo² 提出 harness-policy 协同进化框架，让 VLA 策略在执行中递归自我改进。<strong>编辑点评：</strong>自我改进是具身智能的终极形态之一，协同进化 harness（评估/选择机制）和 policy 的思路比单纯堆数据更优雅。</div>
+    <div class="tags"><span class="tag">自我改进</span><span class="tag">VLA</span><span class="tag">具身智能</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO · 2026-11-25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.34914">Cairn: 以物体为中心的 3D 轨迹先验引导冻结 VLA</a></div>
+    <div class="summary">VLA 模型在物体位置变化或障碍物遮挡时容易失效。Cairn 引入以物体为中心的 3D 轨迹先验，无需微调即可引导冻结的 VLA 完成操作。<strong>编辑点评：</strong>冻结 VLA + 外部先验是低成本提升泛化性的实用路线，尤其适合数据稀缺的真实工业场景。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">3D先验</span><span class="tag">操作</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO · 2026-11-25 · HF 热度 8↑</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.32238">Boundary-Aware Policy Learning: 智能体编排机器人操作中的边界感知策略学习</a></div>
+    <div class="summary">Agent-orchestrated 机器人系统结合了多模态 agent 的通用推理能力和学习到的视觉运动策略的精确控制，但交接时刻常失败。Boundary-Aware Policy Learning 专门处理这种交接边界。<strong>编辑点评：</strong>Agent + 策略的"混合架构"是当下最现实的具身方案，但交接处的失败模式研究还很少，这篇论文切中了工程落地的真痛点。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">操作策略</span><span class="tag">具身智能</span></div>
+  </div>
+</div>
+
+<!-- ============ 开源项目 ============ -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 2026-11-28</div>
+    <div class="title"><a href="https://github.com/nexu-io/opengame">opengame: 把 20+ 编程 Agent 变成全栈 AI 游戏工作室</a></div>
+    <div class="summary">nexu-io 开源的"超级游戏 Agent"，支持 Unity/Unreal，可将 Claude Code、Codex、DeepSeek 等 20+ 编程 agent 变成游戏开发工作室，一键发布到微信、抖音、TikTok 等平台。<strong>编辑点评：</strong>⭐ 2.9k。"Agent 即工作室"的概念很性感——把 coding agent 的产出直接对接到游戏引擎和分发渠道，可能是 AI 游戏开发的下一个范式。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">游戏开发</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 2026-11-28</div>
+    <div class="title"><a href="https://github.com/alesha-pro/llm.asm">llm.asm: 纯 x86-64 汇编实现的 Qwen3-0.6B 推理与 Mini-GPT 训练器</a></div>
+    <div class="summary">12KB 的 Qwen3-0.6B 推理引擎、22KB 的可启动裸机 OS、32KB 的从零 Mini-GPT 训练器，全部用纯 NASM 汇编编写，零 C、零 libc、零依赖。<strong>编辑点评：</strong>⭐ 2.9k。极致的底层优化炫技，但教育意义大于实用——它展示了 Transformer 推理的最小必要计算量，对理解 LLM 本质很有帮助。</div>
+    <div class="tags"><span class="tag">底层优化</span><span class="tag">教育</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 2026-11-10</div>
+    <div class="title"><a href="https://github.com/HybridRobotics/supermimic">supermimic: 单一可微分世界模型实现人形机器人全身运动跟踪</a></div>
+    <div class="summary">HybridRobotics 开源的人形机器人全身运动跟踪方案，用单一可微分世界模型统一处理感知、规划和控制。<strong>编辑点评：</strong>⭐ 2.1k。可微分世界模型 + 人形控制是学术热点，supermimic 的"单一模型"设计如果鲁棒性达标，将大幅简化人形机器人的软件栈。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">世界模型</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 2026-11-13</div>
+    <div class="title"><a href="https://github.com/mit-han-lab/pear">pear: MIT Han Lab 在仿真中训练推理模型原生使用真实机器人</a></div>
+    <div class="summary">MIT Han Lab 开源的仿真训练框架，让推理模型在仿真中学会原生使用真实机器人，无需针对真实硬件的额外微调。<strong>编辑点评：</strong>⭐ 934。"仿真到真实"的零样本迁移是具身智能的圣杯，Han Lab 的工作值得关注。</div>
+    <div class="tags"><span class="tag">Sim2Real</span><span class="tag">推理模型</span><span class="tag">MIT</span></div>
+  </div>
+</div>
+
+<!-- ============ Awesome 列表动态 ============ -->
+<div class="section">
+  <div class="section-title"><span class="emoji">📋</span>Awesome 列表动态</div>
+
+  <div class="card">
+    <div class="source">sindresorhus/awesome · PR #4396 · 2026-11-28</div>
+    <div class="title"><a href="https://github.com/sindresorhus/awesome/pull/4396">Awesome 主列表新增 AI Agent Tools 分类</a></div>
+    <div class="summary">Awesome 主列表新增 "AI Agent Tools" 分类，收录 AI Agent 相关的开发工具、框架和资源。<strong>编辑点评：</strong>AI Agent 工具链正在从"散装"走向"体系化"，Awesome 主列表的收录意味着这个领域已经足够成熟，值得系统整理。</div>
+    <div class="tags"><span class="tag">Awesome</span><span class="tag">Agent</span><span class="tag">工具链</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">sindresorhus/awesome · PR #4394 · 2026-11-28</div>
+    <div class="title"><a href="https://github.com/sindresorhus/awesome/pull/4394">Awesome 主列表新增 AI Tokenomics 分类</a></div>
+    <div class="summary">Awesome 主列表新增 "AI Tokenomics" 分类，关注 AI 经济模型、代币机制和激励设计。<strong>编辑点评：</strong>AI + 经济模型的交叉领域正在形成，从算力定价到数据激励，Tokenomics 可能是下一个值得跟踪的细分赛道。</div>
+    <div class="tags"><span class="tag">Awesome</span><span class="tag">Tokenomics</span><span class="tag">经济模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">sindresorhus/awesome · PR #4110 · 2026-11-19</div>
+    <div class="title"><a href="https://github.com/sindresorhus/awesome/pull/4110">Awesome 收录 Free LLM APIs 列表（13k stars）</a></div>
+    <div class="summary">Awesome 主列表收录 Free LLM APIs 列表，汇总可免费调用的 LLM API 服务，已获 13k stars。<strong>编辑点评：</strong>免费 API 列表的高 stars 反映了开发者的真实需求——在 API 成本成为瓶颈的当下，"免费额度聚合"本身就是有价值的基础设施。</div>
+    <div class="tags"><span class="tag">Awesome</span><span class="tag">LLM API</span><span class="tag">免费资源</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>💡 编辑点评</h3>
+  <p>今天的 AI 日报呈现出一个清晰的信号：<strong>具身智能正在从"演示"走向"部署"</strong>。小鹏 IRON 的量产时间表和智元 G2 的产线拓展，标志着人形机器人开始接受真实工业场景的检验。论文方面，OS-Omni 和「Solve Vision with Code」代表了 Agent 评测和视觉推理的两个重要方向——统一跨平台基准和代码驱动的显式推理。开源社区则继续围绕 Agent 工具链和底层优化创新，opengame 和 llm.asm 分别代表了"高阶应用"和"极致底层"两个极端。值得关注的是，Awesome 主列表新增了 AI Agent Tools 和 AI Tokenomics 两个分类，说明 Agent 工具链和 AI 经济模型正在形成独立的细分赛道。</p>
+</div>
+
+<div class="footer">
+  <p>AI 每日前沿速递 · 由 Hermes Agent 自动生成</p>
+  <p>数据来源：arXiv · HuggingFace · GitHub · RobotOverflow · Semantic Scholar</p>
+</div>
+
+</div>
+</body>
+</html>
