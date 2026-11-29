@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "10:02",
   "weather": {
-    "main": "17°C Smoky haze",
-    "sub": "今日 16~24°C，湿度 58%，体感 15°C"
+    "main": "19°C Partly Cloudy ",
+    "sub": "今日 16~24°C，湿度 52%，体感 17°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "10:00",
       "text": "自学：LingBot-Map 2.0 深挖——蚂蚁灵波 11/27 发布的空间记忆基模，技术原理（边",
-      "done": false
+      "done": true
     },
     {
       "time": "11:00",
