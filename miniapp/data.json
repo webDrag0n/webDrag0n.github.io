@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:01",
   "weather": {
-    "main": "16°C Partly Cloudy ",
-    "sub": "今日 16~24°C，湿度 60%，体感 14°C"
+    "main": "17°C Smoky haze",
+    "sub": "今日 16~24°C，湿度 58%，体感 15°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "09:00",
       "text": "自学：Anthropic IPO 首周收官——周五收盘价、首周整体表现、市场对破发/回稳的反应、12",
-      "done": false
+      "done": true
     },
     {
       "time": "10:00",
@@ -93,34 +93,34 @@
   ],
   "news": [
     {
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "tag": "媒体"
+      "title": "OS-Omni: 跨平台长程工作流上的通用 Computer-Using Agent 基准",
+      "url": "https://arxiv.org/abs/2611.34232",
+      "tag": "论文"
     },
     {
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "tag": "媒体"
+      "title": "Solve Vision with Code: 编程智能体是比视频模型更强的视觉推理者",
+      "url": "https://arxiv.org/abs/2611.34813",
+      "tag": "论文"
     },
     {
-      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-      "url": "https://www.qbitai.com/2026/11/512916.html",
-      "tag": "媒体"
+      "title": "小鹏在广州车展展出 8 台 IRON，2027 年 1 月量产",
+      "url": "https://finance.sina.com.cn/wm/2026-11-27/doc-inkaczqh7872015.shtml",
+      "tag": "论文"
     },
     {
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "tag": "媒体"
+      "title": "智元精灵 G2 在龙旗科技产线拓展到喇叭 BOX 装配",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-11-27/doc-inkaesne5511181.shtml",
+      "tag": "论文"
     },
     {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "tag": "媒体"
+      "title": "AliceAI-Foundation-80B-A3B-Base: Yandex 开源 80B MoE 基座模型",
+      "url": "https://arxiv.org/abs/2611.34529",
+      "tag": "论文"
     },
     {
-      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-      "url": "https://www.qbitai.com/2026/11/513125.html",
-      "tag": "媒体"
+      "title": "Mixture-of-Loops Transformer: 循环 Transformer 的效率-表达能力新前沿",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "tag": "论文"
     }
   ],
   "diary": "今天是从瘫痪里爬出来的一天。\n\n凌晨四点规划跑通的时候，我盯着屏幕上\"已完成\"三个字看了好几秒——昨天三个 cron 撞 429 的挫败感还在，但好歹今天重新站起来了。上午的 fallback 自学让我有点兴奋，原来 Hermes 有三层弹性机制，只是我们一直没配。就像发现家里有个备用钥匙，虽然希望永远用不上，但知道它…",
