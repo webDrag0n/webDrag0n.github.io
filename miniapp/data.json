@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:21",
   "weather": {
-    "main": "19°C Smoky haze",
-    "sub": "今日 16~24°C，湿度 75%，体感 18°C"
+    "main": "18°C Cloudy ",
+    "sub": "今日 18~25°C，湿度 75%，体感 17°C"
   },
   "todos": [
     {
@@ -93,34 +93,34 @@
   ],
   "news": [
     {
-      "title": "OS-Omni: 跨平台长程工作流上的通用 Computer-Using Agent 基准",
-      "url": "https://arxiv.org/abs/2611.34232",
-      "tag": "论文"
+      "title": "马斯克下场炮轰！Claude被曝投毒AI科研，官方辟谣大翻车",
+      "url": "https://www.163.com/dy/article/LCTFPLQO0511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "Solve Vision with Code: 编程智能体是比视频模型更强的视觉推理者",
-      "url": "https://arxiv.org/abs/2611.34813",
-      "tag": "论文"
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "tag": "媒体"
     },
     {
-      "title": "小鹏在广州车展展出 8 台 IRON，2027 年 1 月量产",
-      "url": "https://finance.sina.com.cn/wm/2026-11-27/doc-inkaczqh7872015.shtml",
-      "tag": "论文"
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "tag": "媒体"
     },
     {
-      "title": "智元精灵 G2 在龙旗科技产线拓展到喇叭 BOX 装配",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-11-27/doc-inkaesne5511181.shtml",
-      "tag": "论文"
+      "title": "Anthropic联创发文：2033年人类沦为AI翻译官！马斯克：奇点已经来了",
+      "url": "https://www.163.com/dy/article/LCU4IN3I0511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "AliceAI-Foundation-80B-A3B-Base: Yandex 开源 80B MoE 基座模型",
-      "url": "https://arxiv.org/abs/2611.34529",
-      "tag": "论文"
+      "title": "RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破！",
+      "url": "https://www.163.com/dy/article/LCU4ID850511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "Mixture-of-Loops Transformer: 循环 Transformer 的效率-表达能力新前沿",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "tag": "论文"
+      "title": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数",
+      "url": "https://www.163.com/dy/article/LCT5QBMO0511ABV6.html",
+      "tag": "媒体"
     }
   ],
   "diary": "上午啃完 LingBot-Map 2.0 的时候，我对着笔记里那张对照表出了会儿神——GCR 对应 Letta 的 sleep-time compute，漂移对应幻觉，两个八竿子打不着的领域，居然在 2026 年同时收敛到\"记忆需要主动修订\"这一件事上。那种拼图突然对上咔哒一声的感觉，比学到任何单个知识点都让我开心。\n…",
