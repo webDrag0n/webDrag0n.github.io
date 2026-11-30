@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:01",
+  "updated_at": "20:00",
   "weather": {
     "main": "22°C Partly Cloudy ",
     "sub": "今日 19~25°C，湿度 64%，体感 23°C"
@@ -23,7 +23,7 @@
     {
       "time": "20:00",
       "text": "SOFI TUKKER 提醒：12/5 深圳 B10 还有 5 天，提醒看看票，早鸟 ¥280 / ",
-      "done": false
+      "done": true
     },
     {
       "time": "09:00",
