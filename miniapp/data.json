@@ -1,8 +1,8 @@
 {
-  "updated_at": "16:02",
+  "updated_at": "17:31",
   "weather": {
-    "main": "25°C Partly Cloudy ",
-    "sub": "今日 19~25°C，湿度 54%，体感 25°C"
+    "main": "23°C Partly Cloudy ",
+    "sub": "今日 19~25°C，湿度 59%，体感 23°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "17:30",
       "text": "傍晚分享：LingBot-Map 2.0（⭐⭐⭐⭐⭐ 优先备选）——机器人开始有「空间记忆」了，与之",
-      "done": false
+      "done": true
     },
     {
       "time": "20:00",
