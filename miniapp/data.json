@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:01",
   "weather": {
-    "main": "23°C Partly Cloudy ",
-    "sub": "今日 19~25°C，湿度 59%，体感 23°C"
+    "main": "22°C Partly Cloudy ",
+    "sub": "今日 19~25°C，湿度 64%，体感 23°C"
   },
   "todos": [
     {
@@ -58,7 +58,7 @@
     {
       "time": "19:00",
       "text": "复盘：检查今天一次性 cron 执行 + 笔记落盘 + INDEX 完整性",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
