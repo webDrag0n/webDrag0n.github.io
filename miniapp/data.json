@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:02",
   "weather": {
-    "main": "25°C Cloudy ",
-    "sub": "今日 19~25°C，湿度 52%，体感 25°C"
+    "main": "25°C Partly Cloudy ",
+    "sub": "今日 19~25°C，湿度 54%，体感 25°C"
   },
   "todos": [
     {
@@ -53,7 +53,7 @@
     {
       "time": "16:00",
       "text": "自我：整理 share_later.md——本周备选已确认（LingBot 优先 / AI 证明备选",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
