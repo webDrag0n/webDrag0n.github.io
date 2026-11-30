@@ -1,8 +1,8 @@
 {
-  "updated_at": "14:00",
+  "updated_at": "15:01",
   "weather": {
-    "main": "24°C Partly Cloudy ",
-    "sub": "今日 19~25°C，湿度 53%，体感 24°C"
+    "main": "25°C Cloudy ",
+    "sub": "今日 19~25°C，湿度 52%，体感 25°C"
   },
   "todos": [
     {
@@ -48,7 +48,7 @@
     {
       "time": "15:00",
       "text": "刷演出：广深 12 月演出周一复查——SOFI TUKKER 12/5 深圳 B10（还有 5 天，",
-      "done": false
+      "done": true
     },
     {
       "time": "16:00",
