@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:05:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:03:30 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-11-30</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261130.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261130.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <description>架构层面，MoLT 与 LoopTitan 同日登场，「循环/参数复访」成为大模型效率研究的新焦点；「视觉推理该用代码还是像素」的范式之争有了新实证——coding agent 显著优于视频模型。具身智能侧，小鹏 IRON 官宣 2027 年 1 月量产，星动纪元 45 台人形机器人落地邮政物流，智元 G2 实现一机多岗；学术界 Real2SimLab、DemoFoundry、FineDex 集中补具身数据与灵巧操作的基础设施。开源社区 Agent Skills 生态持续升温，谷歌官方技能库上线。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-11-30</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261130.html</link>

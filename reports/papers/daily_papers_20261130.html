@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 前沿日报 — 2026 年 11 月 30 日 · 周一</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<!--
+  TEMPLATE STRUCTURE:
+  Replace {{PLACEHOLDERS}} with actual content.
+  
+  Sections:
+  - .header: icon, title, date, subtitle
+  - .summary-banner: one-paragraph overview of today's hot topics
+  - .section: grouped news (Headlines / Research / Industry / Open Source)
+  - .card: individual news item (source, title link, summary, tags)
+  - .hot-topic: highlighted breaking news
+  - .insights: editorial summary
+  - .footer: generation info
+-->
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 前沿日报</h1>
+  <div class="date">2026 年 11 月 30 日 · 周一</div>
+  <div class="subtitle">论文 · 开源 · 机器人产业动态 · 编辑精选</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>架构层面，<strong>MoLT</strong> 与 <strong>LoopTitan</strong> 同日登场，「循环/参数复访」成为大模型效率研究的新焦点；「<strong>视觉推理该用代码还是像素</strong>」的范式之争有了新实证——coding agent 显著优于视频模型。具身智能侧，<strong>小鹏 IRON 官宣 2027 年 1 月量产</strong>，星动纪元 45 台人形机器人落地邮政物流，智元 G2 实现一机多岗；学术界 Real2SimLab、DemoFoundry、FineDex 集中补具身数据与灵巧操作的基础设施。开源社区 Agent Skills 生态持续升温，谷歌官方技能库上线。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日焦点</div>
+  <div class="hot-topic">
+  <div class="label">🔥 头条 · 大模型架构</div>
+  <div class="source">arXiv cs.CL · HuggingFace 日榜 83 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34923">Mixture-of-Loops Transformer（MoLT）：给 Looped Transformer 装上「混合专家」循环</a></div>
+  <div class="summary">Looped Transformer 通过跨循环共享层数提升表达力，但循环间传递什么一直是黑箱。MoLT 提出 Mixture-of-Loops Attention，把 KV 缓存当作跨深度、跨循环的选择性记忆池，让模型自己决定复用哪些历史状态。这是本周 HF 上最受关注的架构论文（83 票），触及「参数高效扩展」的核心命题。</div>
+  <div class="tags"><span class="tag hot">大模型架构</span><span class="tag hot">Looped Transformer</span><span class="tag hot">高效推理</span></div>
+</div><div class="hot-topic">
+  <div class="label">🔥 头条 · 视觉推理范式之争</div>
+  <div class="source">arXiv cs.AI · HuggingFace 日榜 71 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34813">Solve Vision with Code：编程智能体是比视频模型更强的视觉推理者</a></div>
+  <div class="summary">「视频生成即视觉推理」是当下热门叙事——给首帧和提示词，让模型生成完成任务的视频。本文系统性对照实验发现：让 coding agent 写代码来解视觉任务，成功率显著高于让视频模型「在像素里想」。结论直白却重要：至少在当下，显式符号推理仍是视觉问题最可靠的求解路径，视频模型的「视觉原生推理」叙事需要降降温。</div>
+  <div class="tags"><span class="tag hot">视觉推理</span><span class="tag hot">Coding Agent</span><span class="tag hot">范式之争</span></div>
+</div><div class="hot-topic">
+  <div class="label">🔥 头条 · 具身智能落地</div>
+  <div class="source">RobotOverflow · TechNode</div>
+  <div class="title"><a href="https://cn.technode.com/post/2026-11-26/xpeng-iron-robot-production-january-2027/">小鹏 IRON 官宣 2027 年 1 月量产，广州车展 8 台真机迎宾</a></div>
+  <div class="summary">何小鹏在科技日给出明确时间表：2027 年 1 月硬件量产、一季度进驻门店当「实习导购」、二季度对外发布、下半年全球上市，并计划推出软件与场景订阅。广州车展上 8 台 IRON 已实际承担迎宾讲解。车企造人形机器人第一次给出可验证的量产节点。</div>
+  <div class="tags"><span class="tag hot">人形机器人</span><span class="tag hot">小鹏</span><span class="tag hot">量产时间表</span></div>
+</div>
+</div><div class="section">
+  <div class="section-title"><span class="emoji">📄</span>论文精选</div>
+  <div class="card">
+  <div class="source">arXiv cs.CL · HF 日榜 28 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34852">DRBench Pro：以「知识覆盖度」为核心的深度研究智能体基准</a></div>
+  <div class="summary">Deep Research 类智能体的评测长期停留在报告表面质量。DRBench Pro 把「研究方向覆盖广度 × 探索深度」作为一等评测目标，自动化流水线从结构化知识图谱出题。对做研究类 Agent 的团队，这是比「报告像不像人写的」更硬的标尺。</div>
+  <div class="tags"><span class="tag">Agent 评测</span><span class="tag">Deep Research</span><span class="tag">基准</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.RO · HF 日榜 19 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34849">Real2SimLab：Real-to-Sim 迁移的统一评测平台</a></div>
+  <div class="summary">coding agent 已能从真实视频生成仿真程序，但各基准输入、交付物、打分口径互不兼容，N 个方法 × M 个基准要做 N×M 次集成。Real2SimLab 把这条链路标准化。具身数据合成的「基础设施层」正在成形。</div>
+  <div class="tags"><span class="tag">具身智能</span><span class="tag">Real2Sim</span><span class="tag">仿真</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CV · HF 日榜 49 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34941">不拍新视频，也能升级视频编辑器：I2VT 图像到视频的能力迁移</a></div>
+  <div class="summary">视频编辑模型落后于图像编辑，瓶颈在成对源-编辑视频数据难收集。I2VT 证明可以把图像编辑器的指令遵循能力零视频样本迁移到视频编辑器，并扩展到新编辑任务。数据效率思路值得借鉴。</div>
+  <div class="tags"><span class="tag">视频编辑</span><span class="tag">迁移学习</span><span class="tag">数据效率</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CV · HF 日榜 26 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34907">Agentic LongLive：异步智能体记忆，让流式长视频不再「变脸」</a></div>
+  <div class="summary">实时自回归视频生成能分钟级出片、随提示词调整，但人物、物体、场景在长故事里难以保持一致。离线多镜头 Agent 方案要预读剧本、逐镜规划，直播流做不到。Agentic LongLive 用异步记忆架构在流式约束下维持长程一致性。</div>
+  <div class="tags"><span class="tag">视频生成</span><span class="tag">长程一致性</span><span class="tag">Agent 记忆</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CL</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34680">Neural Rendering Compiler：把生成视频模型当「可编程渲染器」探测</a></div>
+  <div class="summary">视频模型的能力从训练里隐式涌现，没人知道它「能可靠执行什么」。NeurCo 自动探测冻结视频模型，为其构建模型专属能力手册，标明哪些语义指令可以稳定执行。给「视频模型即渲染引擎」的工程化使用铺路。</div>
+  <div class="tags"><span class="tag">视频生成</span><span class="tag">可控生成</span><span class="tag">能力探测</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.LG · HF 日榜 11 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34821">LoopTitan：参数复访到底给 MoE 带来了什么？</a></div>
+  <div class="summary">Looped MoE 声称在同参数、同 FLOPs 下显著优于标准 MoE，但增益混杂了网络形状、残差缩放等因素。本文做控制变量拆解，单独回答「跨深度复访参数」本身的贡献。与 MoLT 同一天出现，循环架构的严谨实证正在补课。</div>
+  <div class="tags"><span class="tag">MoE</span><span class="tag">架构消融</span><span class="tag">实证研究</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34778">Toward Agentic Robotics：机器人智能体 harness 设计的大规模研究</a></div>
+  <div class="summary">VLM 当「机器人使用智能体」能看懂场景但 3D 夹爪位姿预测差；VLA 模型控制顺滑却过不了域偏移。这项大规模研究系统比较 harness（脚手架）设计，为「推理 Agent + 快控制策略」的组合式机器人栈给出设计依据。</div>
+  <div class="tags"><span class="tag">具身智能</span><span class="tag">Agent</span><span class="tag">VLA</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34884">FineDex：从细粒度人-物交互生成到灵巧人形操作</a></div>
+  <div class="summary">灵巧操作的核心是手指级控制，但现有方法常把五指手简化成夹爪。FineDex 学习协调的人体、手部与物体交互生成，让「怎么捏」这一层意图既可表达又可执行，直接面向人形灵巧手。</div>
+  <div class="tags"><span class="tag">灵巧手</span><span class="tag">人形机器人</span><span class="tag">HOI</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34671">DemoFoundry：coding agent + 生成渲染，规模化合成照片级机器人数据</a></div>
+  <div class="summary">仿真合成数据有视觉鸿沟，纯视频生成又保不住物理一致性和动作标签。DemoFoundry 把 coding agent 与生成式渲染耦合，自动产出带可靠动作监督的照片级演示数据。数据瓶颈是具身智能最大的坎，这条路线值得跟踪。</div>
+  <div class="tags"><span class="tag">具身数据</span><span class="tag">合成数据</span><span class="tag">生成渲染</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CV · HF 日榜 21 票</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34929">PixelMatte：像素空间扩散 Transformer 做高保真图像抠图</a></div>
+  <div class="summary">潜空间扩散的压缩表示与 VAE 重建，跟抠图所需的高频精度天然冲突。PixelMatte 直接适配预训练像素空间 DiT，在发丝级细节上刷新保真度。生成先验向像素级任务迁移的干净案例。</div>
+  <div class="tags"><span class="tag">图像抠图</span><span class="tag">扩散模型</span><span class="tag">DiT</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CL · 开源权重</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34529">AliceAI-Foundation-80B-A3B-Base：80B 总参 / 3B 激活的新开源基座</a></div>
+  <div class="summary">又一款大总参、小激活的 MoE 基座模型放出技术报告与权重。在 DeepSeek 系带起的稀疏激活路线上再添一员，适合关注低成本推理部署的读者。</div>
+  <div class="tags"><span class="tag">开源模型</span><span class="tag">MoE</span><span class="tag">基座模型</span></div>
+</div>
+</div><div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>机器人与具身智能</div>
+  <div class="card">
+  <div class="source">RobotOverflow · Science and Technology Daily</div>
+  <div class="title"><a href="https://stdaily.com/web/gdxw/2026-11/26/content_619758.html">众擎发布 Awaken-HI 具身模型与 EngineAI-BFM，配套 10 亿元生态支持</a></div>
+  <div class="summary">众擎首届开发者大会一口气放出具身模型 Awaken-HI 和行为模型 EngineAI-BFM，并联合河南投资集团、元禾辰坤提供不少于 10 亿元产业支持。「本体厂自研大脑 + 产业资本绑定」的打法越来越清晰。</div>
+  <div class="tags"><span class="tag">具身模型</span><span class="tag">众擎</span><span class="tag">产业资本</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · PR Newswire</div>
+  <div class="title"><a href="https://www.prnewswire.com/news-releases/robotera-puts-45-humanoid-robots-into-large-scale">星动纪元 45 台人形机器人在中国邮政杭州中心规模化作业</a></div>
+  <div class="summary">45 台人形机器人 4 月起在中国邮政杭州邮区中心测试，包裹上料效率从每小时 500–600 件提升到约 1200 件。是目前公开报道中规模较大的物流场景人形机器人部署之一（数据为公司自报）。</div>
+  <div class="tags"><span class="tag">物流部署</span><span class="tag">星动纪元</span><span class="tag">规模化</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · Sina Tech</div>
+  <div class="title"><a href="https://finance.sina.com.cn/tech/digi/2026-11-27/doc-inkaesne5511181.shtml">智元精灵 G2 在龙旗科技产线从质检扩展到喇叭 BOX 装配</a></div>
+  <div class="summary">同一台 G2 不定制即可跨工序：此前做质检上下料，现在承担喇叭 BOX 安装并并线生产。「一机多岗」是 3C 产线最想要的属性，智元在往这个方向持续拿实证。</div>
+  <div class="tags"><span class="tag">3C 制造</span><span class="tag">智元</span><span class="tag">一机多岗</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · 24/7 Wall St.</div>
+  <div class="title"><a href="https://247wallst.com/investing/2026/11/28/tesla-files-to-buy-german-machine-maker-emags-a">特斯拉申报收购德国机床商 EMAG 资产，媒体指向 Optimus 齿轮</a></div>
+  <div class="summary">德国联邦卡特尔局 11 月 23 日登记特斯拉收购齿轮加工机床商 EMAG 资产一案。若属实，特斯拉在为人形机器人减速器/齿轮产能垂直整合落子——Optimus 量产供应链的又一块拼图。</div>
+  <div class="tags"><span class="tag">特斯拉</span><span class="tag">Optimus</span><span class="tag">供应链</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · Humanoid Guide</div>
+  <div class="title"><a href="https://humanoid.guide/ubtech-unveils-walker-s3-for-manufacturing-and-logistics/">优必选发布工业人形机器人 Walker S3</a></div>
+  <div class="summary">面向制造与物流，结构更轻、响应更快并开放 SDK，演示含速降动作。参数、客户与上市时间尚未披露，但 Walker 系列迭代节奏明显加快。</div>
+  <div class="tags"><span class="tag">优必选</span><span class="tag">工业人形</span><span class="tag">新品</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · WOL</div>
+  <div class="title"><a href="https://www.wol.com/2026/11/27/lg-chairman-koo-kwang-mos-nvidia-robot-deal-reaches-tenness">LG 轮式 CLOiD 登陆田纳西洗衣机产线，双足款定档 2027 年一季度</a></div>
+  <div class="summary">轮式 CLOiD 在 LG 克拉克斯维尔工厂搬运洗衣机顶盖、装排水泵；双足人形计划 2027 Q1 亮相，下半年先售往高校与研究机构，基于 Jetson Thor 与 Isaac GR00T。家电巨头的机器人路线选择先轮后足、先 B 后 C。</div>
+  <div class="tags"><span class="tag">LG</span><span class="tag">CLOiD</span><span class="tag">英伟达生态</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · Bastille Post</div>
+  <div class="title"><a href="https://www.bastillepost.com/hongkong/article/17275302">蚂蚁灵波开源 LingBot-Map 2.0 与 LingBot-Navi</a></div>
+  <div class="summary">流式三维重建模型 LingBot-Map 2.0 + 跨任务空间记忆导航模型 LingBot-Navi，权重、技术报告、代码与 511 个真实场景数据集一并放出。蚂蚁在具身智能感知层的开源布局继续加码。</div>
+  <div class="tags"><span class="tag">开源</span><span class="tag">空间智能</span><span class="tag">蚂蚁灵波</span></div>
+</div>
+</div><div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源与社区动态</div>
+  <div class="card">
+  <div class="source">GitHub Trending · +622 stars today</div>
+  <div class="title"><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything：让所有软件 Agent 原生化的 CLI 中枢</a></div>
+  <div class="summary">港大数据智能实验室出品，口号「Making ALL Software Agent-Native」，配套 CLI-Hub 已上线。Agent 调用传统软件的最短路径似乎正在收敛到 CLI 这一层。</div>
+  <div class="tags"><span class="tag">Agent 工具</span><span class="tag">CLI</span><span class="tag"> trending</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · +1,221 stars today</div>
+  <div class="title"><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter：85 个技能打包的 AI 红队装备库</a></div>
+  <div class="summary">面向漏洞挖掘与外部红队作业的 Claude Code 技能包：85 个技能、16 个斜杠命令、681 条判别规则。AI 安全攻防两侧的工具化都在加速。</div>
+  <div class="tags"><span class="tag">AI 安全</span><span class="tag">红队</span><span class="tag">Claude Code</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · +353 stars today</div>
+  <div class="title"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind：两小时从零训出你的 64M 小模型</a></div>
+  <div class="summary">中文社区老牌教学项目再回热榜：2 小时从 0 训练 64M 大模型，代码极简、注释友好，是理解 LLM 训练全流程的最佳入门材料之一。</div>
+  <div class="tags"><span class="tag">LLM 教学</span><span class="tag">从零训练</span><span class="tag">中文社区</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · +332 stars today</div>
+  <div class="title"><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills：谷歌官方 Agent Skills 库</a></div>
+  <div class="summary">配套 Stitch MCP server 的 Agent Skills 集合，遵循开放 Agent Skills 规范。大厂开始把「技能」当作 Agent 生态的标准分发单元，与 awesome-agent-skills 等社区列表形成呼应。</div>
+  <div class="tags"><span class="tag">Agent Skills</span><span class="tag">谷歌</span><span class="tag">MCP</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · +557 stars today</div>
+  <div class="title"><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip：开源 OpusClip 平替，本地优先的 AI 剪辑 + MCP server</a></div>
+  <div class="summary">一个链接自动出片：本地优先、零订阅、自带 MCP server 可被 Agent 直接调用。AI 视频工具的「去 SaaS 化」趋势代表。</div>
+  <div class="tags"><span class="tag">AI 剪辑</span><span class="tag">本地优先</span><span class="tag">MCP</span></div>
+</div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的两条线索值得放在一起看：一是「循环」——MoLT 把 KV 当记忆池做选择性复用，LoopTitan 则冷静拆解参数复访的真实收益，架构创新开始从「讲故事」进入「做消融」的成熟期；二是「落地」——小鹏给出人形机器人行业首个车企系明确量产节点，星动纪元、智元在物流与 3C 产线跑出可量化效率，而 Real2SimLab、DemoFoundry 这类基础设施论文的密集出现，说明学术界已在为「数据规模化」这一产业最大瓶颈修路。当量产时间表、真实部署数据、基础设施研究三者同周共振，具身智能正在从演示视频走向可验证的工程学科。「视觉推理写代码 vs 生成像素」的结论也提醒：在范式狂热里，显式推理的基本盘依然稳固。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · Generated 2026-11-30 · 小晴 × Hermes</p>
+</div>
+
+</div>
+</body>
+</html>
