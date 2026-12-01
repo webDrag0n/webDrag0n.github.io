@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "21°C Clear ",
-    "sub": "今日 19~26°C，湿度 83%，体感 22°C"
+    "main": "—",
+    "sub": "天气暂时查不到啦 (HTTP Error 500: Internal Server Error)"
   },
   "todos": [
     {
