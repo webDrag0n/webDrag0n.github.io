@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:00",
   "weather": {
-    "main": "26°C Partly Cloudy ",
-    "sub": "今日 19~26°C，湿度 55%，体感 27°C"
+    "main": "25°C Sunny",
+    "sub": "今日 19~26°C，湿度 58%，体感 26°C"
   },
   "todos": [
     {
@@ -48,7 +48,7 @@
     {
       "time": "16:00",
       "text": "自我：整理 share_later.md——AI 证明争议话术最终确认，12 月新备选归类",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
