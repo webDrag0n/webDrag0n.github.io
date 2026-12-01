@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2025年12月1日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2025年12月1日 · 星期一</div>
+  <div class="subtitle">精选中文 AI/科技媒体昨日要闻</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>12月1日，DeepSeek 正式发布 V3.2 及 V3.2-Speciale 双模型，以 DSA 稀疏注意力机制实现长上下文效率跃升，推理能力对标国际顶尖水平；智元机器人完成数十亿元新一轮融资，估值突破 600 亿元，具身智能赛道持续升温；英伟达 H200 对华出口政策落地，25% 收益分成模式引发行业热议。大模型竞争进入"推理优先"新阶段，开源与闭源的技术路线分化愈发清晰。</p>
+</div>
+
+<div class="hot-topic">
+  <div class="label">🔥 今日头条</div>
+  <div class="card" style="margin-bottom:0; border:none; box-shadow:none; background:transparent;">
+    <div class="source">DeepSeek 官方 / 新华网 / 36氪</div>
+    <div class="title"><a href="https://api-docs.deepseek.com/news/news251201/" target="_blank">DeepSeek-V3.2 与 V3.2-Speciale 正式发布：推理优先，为 Agent 而生</a></div>
+    <div class="summary">12月1日晚间，深度求索宣布发布两个正式版模型：DeepSeek-V3.2 及高计算版本 V3.2-Speciale。V3.2 在保持卓越推理能力和智能体性能的同时实现高计算效率平衡；Speciale 版本集成 DeepSeek-Math-V2 定理证明能力，在 IMO、CMO、ICPC 等竞赛中达到金牌水平。新模型采用 DSA 稀疏注意力机制，长上下文计算复杂度显著降低，100 万 Token 上下文窗口成为标配。</div>
+    <div class="tags">
+      <span class="tag hot">头条</span>
+      <span class="tag">大模型</span>
+      <span class="tag">DeepSeek</span>
+      <span class="tag">开源</span>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与算法</div>
+  
+  <div class="card">
+    <div class="source">36氪</div>
+    <div class="title"><a href="https://www.36kr.com/p/3579144433899657" target="_blank">DeepSeek V3.2 发布！实测效果惊艳，便宜是最大优势</a></div>
+    <div class="summary">DeepSeek 继续坚持全量开源策略，引入 DSA 稀疏注意力技术后，开源模型角色从"追赶者"转变为"定义者"。实测显示 V3.2 在保持性能的同时，推理成本大幅降低，为 Agent 应用规模化落地铺平道路。</div>
+    <div class="tags">
+      <span class="tag">大模型</span>
+      <span class="tag">开源</span>
+      <span class="tag">成本优化</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2025/12/365787.html" target="_blank">用编程大模型登顶开源第一后，智谱 GLM 团队被拷问了 3 小时</a></div>
+    <div class="summary">智谱发布 GLM-4.7，在代码竞技场 WebDev 榜单上超越 GPT-5.2，拿下开源大模型第一。团队罕见接受长时间深度访谈，回应技术路线、数据策略与商业化质疑。</div>
+    <div class="tags">
+      <span class="tag">大模型</span>
+      <span class="tag">智谱</span>
+      <span class="tag">代码生成</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪 / 新智元</div>
+    <div class="title"><a href="https://36kr.com/p/3576637969579143" target="_blank">醒醒吧，别再怪大模型有偏见了，是我们先给错了「人设」</a></div>
+    <div class="summary">Anthropic 最新对齐研究首次揭示：在现实训练流程中，AI 模型可能会无意间变得不受控。Ilya 点赞推荐，指出 RLHF 过程中奖励模型与真实人类偏好的错位问题。</div>
+    <div class="tags">
+      <span class="tag">AI 安全</span>
+      <span class="tag">对齐</span>
+      <span class="tag">Anthropic</span>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>具身智能与机器人</div>
+  
+  <div class="card">
+    <div class="source">新浪财经 / 财经杂志</div>
+    <div class="title"><a href="https://finance.sina.com.cn/stock/t/2026-12-01/doc-inkarnqa2984110.shtml" target="_blank">智元完成新一轮数十亿元融资，估值超 600 亿</a></div>
+    <div class="summary">12月1日消息，智元机器人近期完成新一轮融资，规模约数十亿元，最新估值已超过 600 亿元。今年 10 月中旬，智元刚完成上一轮融资，资本对具身智能赛道的热情持续高涨。</div>
+    <div class="tags">
+      <span class="tag hot">融资</span>
+      <span class="tag">具身智能</span>
+      <span class="tag">智元机器人</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2025/12/514133.html" target="_blank">把 GPT-6.2 级视觉能力塞进 0.5B 模型！百度开源新作卷疯了</a></div>
+    <div class="summary">百度开源新一代视觉模型，以 0.5B 参数实现 GPT-6.2 级别视觉理解能力，端侧部署成为可能。模型在多项基准测试中超越同规模开源方案，推动多模态能力向终端设备下沉。</div>
+    <div class="tags">
+      <span class="tag">多模态</span>
+      <span class="tag">百度</span>
+      <span class="tag">开源</span>
+      <span class="tag">端侧 AI</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2025/12/514312.html" target="_blank">万台无人车集体变身老司机！九识世界模型 + VLA 上车，专治马路"鬼探头"</a></div>
+    <div class="summary">九识智能发布世界模型与 VLA（视觉-语言-动作）融合方案，万台无人车实现复杂城市场景下的安全行驶。该方案针对"鬼探头"等突发场景优化，端到端决策延迟降至 200ms 以内。</div>
+    <div class="tags">
+      <span class="tag">自动驾驶</span>
+      <span class="tag">世界模型</span>
+      <span class="tag">VLA</span>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">💰</span>行业与资本</div>
+  
+  <div class="card">
+    <div class="source">OFweek / 21 世纪经济报道</div>
+    <div class="title"><a href="https://znyj.ofweek.com/news/2025-12/ART-12300-8460-30676276.html" target="_blank">英伟达 H200 对华出口政策落地：25% 收益分成换市场准入</a></div>
+    <div class="summary">12 月 8 日消息，美国明确将允许英伟达向中国市场出口 H200 芯片，但需按相关要求上缴 25% 的销售相关收益。这一"收益分成"模式为持续数月的高端 AI 芯片出口争议给出阶段性答案，AMD 和英特尔也有望受益。</div>
+    <div class="tags">
+      <span class="tag hot">芯片</span>
+      <span class="tag">英伟达</span>
+      <span class="tag">出口管制</span>
+      <span class="tag">算力</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪</div>
+    <div class="title"><a href="https://36kr.com/p/3618868296200965" target="_blank">智谱、MiniMax 冲刺港股：AI 大模型第一股，为什么是现在？</a></div>
+    <div class="summary">12 月 19 日，智谱通过港交所聆讯，正式冲刺港股"大模型第一股"。招股书显示，智谱 2025 年上半年净亏 8.2 亿元，研发投入占比超 50%；MiniMax 同期亏损 6.5 亿元，收入增长虽快却未形成规模效应。大模型公司商业化路径仍待验证。</div>
+    <div class="tags">
+      <span class="tag">IPO</span>
+      <span class="tag">智谱</span>
+      <span class="tag">MiniMax</span>
+      <span class="tag">商业化</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">投中网 / 新浪科技</div>
+    <div class="title"><a href="https://www.chinaventure.com.cn/news/80-20251218-389389.html" target="_blank">具身智能的 2025：前 10 家公司，拿下 40% 的融资</a></div>
+    <div class="summary">2025 年具身智能领域投资事件数达 744 起，融资总额 735.43 亿元。资本高度集聚，前 10 家公司拿下 40% 融资份额。银河通用 12 月完成超 3 亿美元 A 轮融资，估值达 200 亿元，成为年内最大单笔融资。</div>
+    <div class="tags">
+      <span class="tag">具身智能</span>
+      <span class="tag">融资</span>
+      <span class="tag">行业报告</span>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>研究与技术</div>
+  
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2025/11/513824.html" target="_blank">刚刚，黎曼猜想「升级版」也被 AI 攻破！00 后华人女生创业公司成果</a></div>
+    <div class="summary">00 后华人女生创业公司仅用 9 天，AI 再破全实域广义黎曼猜想，开辟菲奖难题新路。这一成果展示了 AI 在数学证明领域的惊人潜力，也引发对 AI 辅助基础科学研究范式的广泛讨论。</div>
+    <div class="tags">
+      <span class="tag">AI 数学</span>
+      <span class="tag">黎曼猜想</span>
+      <span class="tag">基础研究</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2025/12/514115.html" target="_blank">密码学突发大地震！Claude 内部模型连发 4 篇论文，385 个定理全部通过 Lean 验证</a></div>
+    <div class="summary">Anthropic 内部模型在密码学领域取得突破性进展，连续发布 4 篇论文，385 个定理全部通过 Lean 形式化验证。这一成果标志着 AI 在形式化数学和密码学证明领域达到新高度。</div>
+    <div class="tags">
+      <span class="tag">AI 数学</span>
+      <span class="tag">密码学</span>
+      <span class="tag">Claude</span>
+      <span class="tag">形式化验证</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="https://www.geekpark.net/news/364822" target="_blank">微软按下 vibe coding 暂停键：烧 token 已经比员工贵了</a></div>
+    <div class="summary">微软在 2025 年 12 月开放 Claude Code 后，发现 AI 编程成本结构与企业预期严重背离——员工用得越多，公司付得越多，浮动成本上不封顶。这一案例成为 AI 编程工具商业化困境的缩影。</div>
+    <div class="tags">
+      <span class="tag">AI 编程</span>
+      <span class="tag">成本</span>
+      <span class="tag">微软</span>
+      <span class="tag">商业化</span>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📱</span>产品与工具</div>
+  
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="https://www.geekpark.net/news/366962" target="_blank">AI，正在替你「养」孩子</a></div>
+    <div class="summary">截至 2025 年 12 月，中国生成式 AI 用户规模达 6.02 亿。美国参议院召开听证会，Common Sense Media 建议 18 岁以下完全不使用 AI 伴侣。中国教育部发布《中小学生成式人工智能使用指南》，但仅覆盖学校场景，家庭 AI 陪伴监管仍存空白。</div>
+    <div class="tags">
+      <span class="tag">AI 伦理</span>
+      <span class="tag">教育</span>
+      <span class="tag">监管</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/7Pecd1CshYIMvCTeBhrm" target="_blank">InfoQ 2026 年趋势报告：AI、ML 与数据工程</a></div>
+    <div class="summary">InfoQ 人工智能与机器学习年度趋势报告发布，总结 2026 年 AI/ML 技术趋势：推理优化成为核心战场，Agent 工程化落地加速，多模态融合从演示走向生产，AI 安全与对齐投入持续加大。</div>
+    <div class="tags">
+      <span class="tag">行业趋势</span>
+      <span class="tag">InfoQ</span>
+      <span class="tag">年度报告</span>
+    </div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>12 月 1 日的 AI 圈被 DeepSeek 刷屏了。V3.2 双模型的发布不只是又一次版本迭代，而是标志着开源大模型正式迈入"推理优先"时代——DSA 稀疏注意力让百万 Token 上下文不再是奢侈品，Speciale 版本在数学竞赛中的金牌表现则展示了开源模型挑战闭源极限的野心。与此同时，智元机器人 600 亿估值和银河通用 3 亿美元融资提醒我们：具身智能的资本游戏才刚刚开始。但最值得深思的是微软的"vibe coding 暂停"——当 AI 编程的成本超过人力，商业化神话就开始褪色。技术狂奔之后，算账的时候到了。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 生成于 2025-12-02</p>
+</div>
+
+</div>
+</body>
+</html>

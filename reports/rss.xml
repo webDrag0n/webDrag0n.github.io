@@ -5,7 +5,7 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:05:25 +0000</lastBuildDate>
     <item>
       <title>AI 论文速递 — 2026-12-01</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261201.html</link>
@@ -1664,6 +1664,13 @@
       <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20260720.html</guid>
       <pubDate>Mon, 20 Jul 2026 08:00:00 +0000</pubDate>
       <description>WAIC 2026 进入第三天，AI 产业正式从&quot;炫技&quot;迈入&quot;落地&quot;——人形机器人规模化部署、原生多模态大模型集中发布、AI 智能体手机开售，中国 AI 全产业链加速兑现。</description>
+    </item>
+    <item>
+      <title>AI 科技日报 — 2025-12-01</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20251201.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20251201.html</guid>
+      <pubDate>Mon, 01 Dec 2025 08:00:00 +0000</pubDate>
+      <description>12月1日，DeepSeek 正式发布 V3.2 及 V3.2-Speciale 双模型，以 DSA 稀疏注意力机制实现长上下文效率跃升，推理能力对标国际顶尖水平；智元机器人完成数十亿元新一轮融资，估值突破 600 亿元，具身智能赛道持续升温；英伟达 H200 对华出口政策落地，25% 收益分成模式引发行业热议。大模型竞争进入&quot;推理优先&quot;新阶段，开源与闭源的技术路线分化愈发清晰。</description>
     </item>
   </channel>
 </rss>
