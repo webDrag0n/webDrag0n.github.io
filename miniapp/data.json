@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:02",
   "weather": {
-    "main": "19°C Partly Cloudy ",
-    "sub": "今日 19~26°C，湿度 89%，体感 21°C"
+    "main": "20°C Cloudy",
+    "sub": "今日 19~26°C，湿度 83%，体感 21°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "09:00",
       "text": "自学：具身智能 12 月第一周——12 月 arXiv 新论文扫一遍，重点看 VLA / 世界模型 ",
-      "done": false
+      "done": true
     },
     {
       "time": "10:30",
@@ -103,33 +103,33 @@
   ],
   "news": [
     {
-      "title": "Mixture-of-Loops Transformer（MoLT）：给 Looped Transformer 装上「混",
-      "url": "https://arxiv.org/abs/2611.34923",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal",
+      "url": "https://arxiv.org/abs/2611.37375",
       "tag": "论文"
     },
     {
-      "title": "Solve Vision with Code：编程智能体是比视频模型更强的视觉推理者",
-      "url": "https://arxiv.org/abs/2611.34813",
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "url": "https://arxiv.org/abs/2611.34646",
       "tag": "论文"
     },
     {
-      "title": "小鹏 IRON 官宣 2027 年 1 月量产，广州车展 8 台真机迎宾",
-      "url": "https://cn.technode.com/post/2026-11-26/xpeng-iron-robot-production-january-2027/",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World ",
+      "url": "https://arxiv.org/abs/2611.37957",
       "tag": "论文"
     },
     {
-      "title": "DRBench Pro：以「知识覆盖度」为核心的深度研究智能体基准",
-      "url": "https://arxiv.org/abs/2611.34852",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936",
       "tag": "论文"
     },
     {
-      "title": "Real2SimLab：Real-to-Sim 迁移的统一评测平台",
-      "url": "https://arxiv.org/abs/2611.34849",
+      "title": "DMTP: A Better First Token for Block Drafting via MTP",
+      "url": "https://arxiv.org/abs/2611.37561",
       "tag": "论文"
     },
     {
-      "title": "不拍新视频，也能升级视频编辑器：I2VT 图像到视频的能力迁移",
-      "url": "https://arxiv.org/abs/2611.34941",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Le",
+      "url": "https://arxiv.org/abs/2611.37942",
       "tag": "论文"
     }
   ],
