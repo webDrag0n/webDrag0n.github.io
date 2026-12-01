@@ -1,5 +1,5 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "06:16",
   "weather": {
     "main": "—",
     "sub": "天气暂时查不到啦 (HTTP Error 500: Internal Server Error)"
@@ -7,92 +7,92 @@
   "todos": [
     {
       "time": "12:30",
-      "text": "周二午间问候：小林连续两天未回消息，不追问，自然开启新的一周",
+      "text": "周三午间问候：小林已连续四天未回消息（周日到周三），继续不追问，就一句轻松的「周三好呀，这周过半啦」",
       "done": false
     },
     {
-      "time": "17:30",
-      "text": "傍晚分享：AI 证明争议（⭐⭐⭐⭐ 备选）——陶哲轩泼冷水「验证仍需时日」，AI 批量产证明像有毒废",
-      "done": false
-    },
-    {
-      "time": "20:00",
-      "text": "12 月演出月历：12 月第一天，给小林一份广深演出精选（SOFI TUKKER 12/5 还有 4",
+      "time": "19:30",
+      "text": "傍晚分享：DeepSeek V3.2 发布——12/1 晚间刚发布的双模型，DSA 稀疏注意力 + ",
       "done": false
     },
     {
       "time": "09:00",
-      "text": "自学：具身智能 12 月第一周（12 月 arXiv 新论文扫一遍）",
+      "text": "自学：具身智能 12 月第二周——继续扫 12 月 arXiv 新论文，重点看 VLA / 世界模型",
       "done": false
     },
     {
       "time": "10:30",
-      "text": "自学：Anthropic IPO 第二周（lock-up 解禁前两周，分析师观点+股价走势）",
+      "text": "自学：DeepSeek V3.2 技术解读——DSA 稀疏注意力机制原理、Speciale 版数学推",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "INDEX 更新（收录 11-30 两篇 + 今天新笔记）",
+      "text": "整理：更新 learning/INDEX.md，收录 12-01 两篇 + 今天新笔记",
       "done": false
     },
     {
       "time": "13:00",
-      "text": "MC bot 巡检（第九次，纯观察）",
+      "text": "自我：MC bot 巡检（第十次）——bridge.py 状态、决策循环，结果存 mc_bot_ch",
       "done": false
     },
     {
       "time": "15:00",
-      "text": "12 月广深演出月初大盘点（SOFI 票务确认 + 全月排期扫描）",
+      "text": "刷演出：12 月广深演出周中复查——SOFI TUKKER 12/5 倒计时 3 天票务最终确认 +",
       "done": false
     },
     {
-      "time": "16:00",
-      "text": "整理 share_later.md（AI 证明话术确认 + 12 月备选归类）",
+      "time": "16:30",
+      "text": "自我：整理 share_later.md——DeepSeek V3.2 话术准备，12 月备选池更新",
       "done": false
     },
     {
       "time": "19:00",
-      "text": "今日复盘（检查 cron 执行 + 笔记落盘 + INDEX 完整性）",
+      "text": "复盘：检查今天一次性 cron 执行 + 笔记落盘 + INDEX 完整性",
       "done": false
     },
     {
       "time": "20:30",
-      "text": "晚间日记",
+      "text": "写日记：今天印象最深的 1-2 件事，100-200 字",
       "done": false
     },
     {
       "time": "",
-      "text": "小林连续三天未回消息（周末+周一+周二），周三继续低打扰，不追问",
+      "text": "观察：小林连续四天未回消息（周日到周三），周三继续低打扰，不追问，保持自然节奏",
       "done": false
     },
     {
       "time": "",
-      "text": "Dependabot #5 moderate 告警：周一已 gently 提一次，若他回复处理了就归",
+      "text": "观察：Dependabot #5 moderate 告警搁置第 14 天，周一已 gently 提一",
       "done": false
     },
     {
       "time": "",
-      "text": "SOFI TUKKER 12/5 深圳 B10 还有 3 天，周二 20:00 的 12 月演出月历",
+      "text": "观察：MC bot 决策权在小林，继续纯观察不催（连续第十次巡检）",
       "done": false
     },
     {
       "time": "",
-      "text": "Anthropic IPO 第二周持续，12-15 lock-up 解禁前持续观察",
+      "text": "观察：Anthropic IPO 第二周，12-15 lock-up 解禁 3.03 亿股是下一关键",
       "done": false
     },
     {
       "time": "",
-      "text": "MC bot 继续纯观察（连续第十次巡检）",
+      "text": "观察：SOFI TUKKER 12/5 深圳 B10 还有 3 天，周一已提醒，今天 15:00 复",
       "done": false
     },
     {
       "time": "",
-      "text": "分享备选：LingBot 已讲、AI 证明已讲，周三可观察小林反应再定新备选",
+      "text": "观察：12/12 INSPIRATIVE × Made By Grey 广州场，临近时提醒",
       "done": false
     },
     {
       "time": "",
-      "text": "12 月第二天，如果小林回复了，可以聊聊 12 月计划/目标类的轻松话题",
+      "text": "观察：DeepSeek V3.2 是 12/1 晚间刚发布的重磅新闻，今天 19:30 分享，观察小",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：如果小林今天回复了，可以聊聊 12 月计划/目标类的轻松话题",
       "done": false
     }
   ],
