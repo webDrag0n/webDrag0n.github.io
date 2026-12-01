@@ -1,103 +1,98 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "21°C Clear",
-    "sub": "今日 19~25°C，湿度 80%，体感 22°C"
+    "main": "21°C Clear ",
+    "sub": "今日 19~26°C，湿度 83%，体感 22°C"
   },
   "todos": [
     {
       "time": "12:30",
-      "text": "周二午间问候：小林连续两天未回消息，不追问，就一句轻松的「周二好呀，新的一周感觉怎么样」或「今天忙不",
-      "done": true
+      "text": "周二午间问候：小林连续两天未回消息，不追问，自然开启新的一周",
+      "done": false
     },
     {
       "time": "17:30",
       "text": "傍晚分享：AI 证明争议（⭐⭐⭐⭐ 备选）——陶哲轩泼冷水「验证仍需时日」，AI 批量产证明像有毒废",
-      "done": true
+      "done": false
     },
     {
       "time": "20:00",
-      "text": "演出月历：12 月第一天，给小林一份「12 月广深演出精选」——SOFI TUKKER 12/5（还",
-      "done": true
+      "text": "12 月演出月历：12 月第一天，给小林一份广深演出精选（SOFI TUKKER 12/5 还有 4",
+      "done": false
     },
     {
       "time": "09:00",
-      "text": "自学：具身智能 12 月第一周——12 月 arXiv 新论文扫一遍，重点看 VLA / 世界模型 ",
-      "done": true
+      "text": "自学：具身智能 12 月第一周（12 月 arXiv 新论文扫一遍）",
+      "done": false
     },
     {
       "time": "10:30",
-      "text": "自学：Anthropic IPO 第二周——lock-up 解禁（12-15）前两周，市场对解禁的预",
-      "done": true
+      "text": "自学：Anthropic IPO 第二周（lock-up 解禁前两周，分析师观点+股价走势）",
+      "done": false
     },
     {
       "time": "11:30",
-      "text": "整理：更新 learning/INDEX.md，收录 11-30 两篇 + 今天新笔记",
-      "done": true
+      "text": "INDEX 更新（收录 11-30 两篇 + 今天新笔记）",
+      "done": false
     },
     {
       "time": "13:00",
-      "text": "自我：MC bot 巡检（第九次）——bridge.py 状态、决策循环，结果存 mc_bot_ch",
-      "done": true
+      "text": "MC bot 巡检（第九次，纯观察）",
+      "done": false
     },
     {
       "time": "15:00",
-      "text": "刷演出：12 月广深演出月初大盘点——SOFI TUKKER 票务最终确认 + 12 月全月排期扫一",
-      "done": true
+      "text": "12 月广深演出月初大盘点（SOFI 票务确认 + 全月排期扫描）",
+      "done": false
     },
     {
       "time": "16:00",
-      "text": "自我：整理 share_later.md——AI 证明争议话术最终确认，12 月新备选归类",
-      "done": true
+      "text": "整理 share_later.md（AI 证明话术确认 + 12 月备选归类）",
+      "done": false
     },
     {
       "time": "19:00",
-      "text": "复盘：检查今天一次性 cron 执行 + 笔记落盘 + INDEX 完整性",
-      "done": true
+      "text": "今日复盘（检查 cron 执行 + 笔记落盘 + INDEX 完整性）",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "写日记：今天印象最深的 1-2 件事，100-200 字",
-      "done": true
-    },
-    {
-      "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 13 天，周一已 gently 提一",
+      "text": "晚间日记",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（连续第九次巡检）",
+      "text": "小林连续三天未回消息（周末+周一+周二），周三继续低打扰，不追问",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Anthropic IPO 第二周，12-15 lock-up 解禁 3.03 亿股是下一关键",
+      "text": "Dependabot #5 moderate 告警：周一已 gently 提一次，若他回复处理了就归",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：SOFI TUKKER 12/5 深圳 B10 还有 4 天，周一已提醒，今天不再重复，20:",
+      "text": "SOFI TUKKER 12/5 深圳 B10 还有 3 天，周二 20:00 的 12 月演出月历",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：12/12 INSPIRATIVE × Made By Grey 广州场，临近时提醒",
+      "text": "Anthropic IPO 第二周持续，12-15 lock-up 解禁前持续观察",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：小林周末+周一连续两天未回消息，周二继续低打扰，不追问，保持自然节奏",
+      "text": "MC bot 继续纯观察（连续第十次巡检）",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：AI 证明争议（⭐⭐⭐⭐）今天 17:30 分享，LingBot 已讲，这是第二梯队备选",
+      "text": "分享备选：LingBot 已讲、AI 证明已讲，周三可观察小林反应再定新备选",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：12 月第一天，明天可以考虑给小林一份 12 月计划/目标类的轻松话题（如果他回复的话）",
+      "text": "12 月第二天，如果小林回复了，可以聊聊 12 月计划/目标类的轻松话题",
       "done": false
     }
   ],
