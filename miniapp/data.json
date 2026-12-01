@@ -1,5 +1,5 @@
 {
-  "updated_at": "14:31",
+  "updated_at": "15:03",
   "weather": {
     "main": "26°C Partly Cloudy ",
     "sub": "今日 19~26°C，湿度 55%，体感 27°C"
@@ -43,7 +43,7 @@
     {
       "time": "15:00",
       "text": "刷演出：12 月广深演出月初大盘点——SOFI TUKKER 票务最终确认 + 12 月全月排期扫一",
-      "done": false
+      "done": true
     },
     {
       "time": "16:00",
