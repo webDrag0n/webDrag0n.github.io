@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "10:31",
   "weather": {
-    "main": "20°C Cloudy",
-    "sub": "今日 19~26°C，湿度 83%，体感 21°C"
+    "main": "22°C Partly Cloudy",
+    "sub": "今日 19~26°C，湿度 76%，体感 23°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "10:30",
       "text": "自学：Anthropic IPO 第二周——lock-up 解禁（12-15）前两周，市场对解禁的预",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
