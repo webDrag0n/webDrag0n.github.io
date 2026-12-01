@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 论文速递 — 2026年12月1日 星期二</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+
+  .hot-topic .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .hot-topic .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .hot-topic .title a { color: var(--accent); text-decoration: none; }
+  .hot-topic .title a:hover { text-decoration: underline; }
+  .hot-topic .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .hot-topic .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hot-topic .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .hot-topic .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 论文速递</h1>
+  <div class="date">2026年12月1日 星期二</div>
+  <div class="subtitle">ArXiv + HuggingFace + GitHub + Robot Overflow 精选</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今日主线落在「具身智能的轻量化和大脑化」：HuggingFace 日榜被一篇 46 票的开放词表决策模型 LightDecision-1 领跑，机器人侧则有 990 万参数、100Hz 实时操控的 Parvulus 与仅 2.4B 的简洁 VLA CogACT2 同日登场，「小模型、强落地」正在替代「堆参数」成为操控研究的新共识。Agent 侧，多轮工具调用评测 MultiVerse 与「AI  Agent 能否调试神经网络权重」的 Bench the Weights 把评测边界推向更真实的工程场景。产业侧，Embo 发布 350 亿参数人形机器人大脑 Cortex，逐际动力上线机器人技能商店，赛道热度不减。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日焦点</div>
+<div class="hot-topic">
+  <div class="label">HuggingFace 日榜 Top 1 · 46 upvotes</div>
+  <div class="source">arXiv 2611.37375 · cs.CV</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37375">LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model</a></div>
+  <div class="summary">面向视觉智能体的 System-1 决策模型：4B/27B 两个规格，单次前向即可对一组开放词表的自然语言选项输出概率分布，避免复用词表 token 破坏视觉-语义表征，也消除了选项顺序敏感性。对需要逐步观察、快速落地决策的 GUI/具身智能体，这类「免推理链、直接出动作分布」的模型可能成为低延迟控制层的新标配——它把「决策」从生成问题重新表述为一次校准的前向打分。</div>
+  <div class="tags"><span class="tag hot">多模态决策</span><span class="tag">System-1</span><span class="tag">开放词表</span><span class="tag">GUI Agent</span></div>
+</div>
+<div class="hot-topic">
+  <div class="label">HuggingFace 日榜 Top 2 · 29 upvotes</div>
+  <div class="source">arXiv 2611.34646 · cs.AI</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34646">REE: A Scientific Research Entrance Exam for AI Agents</a></div>
+  <div class="summary">为自主科研智能体设计的「入学考试」：100 个开放式研究问题覆盖 5 大学科、23 个领域，每题取自活跃研究一线并经领域专家逐一评审，要求 Agent 在既定科学方法基线上持续改进解。它把科研 Agent 的评估从「复现已知结果」推进到「在未知问题上做出可度量的增量」，为衡量 AI 是否具备真正的研究品味提供了第一把统一的尺子。</div>
+  <div class="tags"><span class="tag hot">科研 Agent</span><span class="tag">Benchmark</span><span class="tag">AI4Science</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>Agent 评测与推理效率</div>
+<div class="card">
+  <div class="source">arXiv 2611.37957 · cs.CL · HF 16↑</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37957">MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</a></div>
+  <div class="summary">工具调用评测的「真实性」补课：用户在 Hermes、OpenClaw 这类真实 harness 中委托多轮、跨服务的任务，请求往往不完整且带有行为约束。MultiVerse 用真实服务接口、多轮用户交互和指令级行为引导来评测，并把「Agent 的失败」与「环境/评测器本身的错误」区分开——这正是当前 Agent benchmark 最缺的可信度设计。</div>
+  <div class="tags"><span class="tag">Agent 评测</span><span class="tag">工具调用</span><span class="tag">Harness</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2611.37936 · cs.CL</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37936">Bench the Weights: Can AI Agents Debug Neural Networks?</a></div>
+  <div class="summary">权重空间编程能力的首个系统评测：42 个问题取自 7 个领域、最大 2.3 亿参数的公开预训练网络，由 bug 注入 Agent 埋入 2-3 个只触及 3% 权重、难以察觉且可精确逆转的缺陷；求解 Agent 只有 25 分钟和 50 次前向传播预算。直接考察「读权重、改权重、不用梯度」这一新兴工程能力，是 coding agent 走向模型手术台前的体检表。</div>
+  <div class="tags"><span class="tag">Agent 评测</span><span class="tag">权重空间</span><span class="tag">模型调试</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2611.37561 · cs.CL · HF 22↑</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37561">DMTP: A Better First Token for Block Drafting via MTP</a></div>
+  <div class="summary">投机解码的「接力」方案：块草稿（DFlash）单次前向产多候选，但首 token 被拒就整批作废；原生 MTP 首 token 准却串行慢。DMTP 让 MTP 负责每块开头、DFlash 接续生成，协同兼顾首 token 命中率与并行吞吐。推理加速的优化正从「换更大的草稿模型」转向「让两种草稿机制各展所长」的精细编排。</div>
+  <div class="tags"><span class="tag">推理加速</span><span class="tag">投机解码</span><span class="tag">MTP</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2611.37942 · cs.CL · HF 4↑</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37942">PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</a></div>
+  <div class="summary">单卡 RTX 5090 上完成 7B 模型的 RLVR 后训练、4 卡训 27B，无需 CPU offload。核心 ActGRA 把每层梯度与优化器状态投影到由层输入激活 QR 分解拟合的小基底上，保留的梯度信息远超随机投影。RL 后训练的显存门槛被进一步削平，个人实验室复现前沿 RL 配方正在变得可行。</div>
+  <div class="tags"><span class="tag">RLVR</span><span class="tag">训练效率</span><span class="tag">消费级硬件</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">👁️</span>多模态与世界模型</div>
+<div class="card">
+  <div class="source">arXiv 2611.37359 · cs.CV · HF 17↑</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37359">MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory</a></div>
+  <div class="summary">代码驱动世界模型的「记忆」方案：引擎提供的法线/实例图约束场景结构，世界坐标图与实例级规范坐标图建立跨视角、跨物体运动的表面对应，代码 Agent 据此检索历史 patch 作为视觉记忆。解决了流式渲染器上下文有限导致的外观不一致问题，让世界模型在长时间演化后仍「记得」物体原来的样子。</div>
+  <div class="tags"><span class="tag">世界模型</span><span class="tag">代码生成</span><span class="tag">视觉记忆</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2611.37943 · cs.CV</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37943">Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding</a></div>
+  <div class="summary">针对「截图→网站」长程视觉编码任务：SFT 只学最终成功的轨迹、RL 只给轨迹级奖励，都无法分辨中间步骤哪些该强化、哪些该纠正。Bowerbird 引入步骤级评估与反馈引导的策略进化，并把进化出的策略内化回模型。 outcome 监督粒度过粗的问题在长程 Agent 任务中普遍存在，步骤级信用分配是通用的解法方向。</div>
+  <div class="tags"><span class="tag">视觉编码</span><span class="tag">步骤级 RL</span><span class="tag">长程 Agent</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>具身智能研究</div>
+<div class="card">
+  <div class="source">arXiv 2611.37870 · cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37870">Parvulus: A 10M-Scale World Action Model for Robot Manipulation</a></div>
+  <div class="summary">「小模型、强落地」的极端样本：990 万参数的策略在 LIBERO 上从零训练即达 90-92% 成功率，推理超 100Hz、延迟低于 10ms，匹配体积大它 100 倍以上的模型。秘诀是训练时用辅助生成解码器把表征锚定到空间几何与动力学，推理时整体摘除。它把操控模型的帕累托前沿显著推向「低成本实时」一侧，对边缘部署意义重大。</div>
+  <div class="tags"><span class="tag hot">轻量 VLA</span><span class="tag">实时操控</span><span class="tag">边缘部署</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2611.37948 · cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37948">CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</a></div>
+  <div class="summary">对 VLA「军备竞赛」的反向提问：一个刻意简单的架构（VLM + action transformer，共 2.4B 参数）靠有效的监督与预训练能走多远？作者统一异构机器人演示的动作表示并系统扩展预训练，结果显示简洁模型仍能取得强且可泛化的操控能力。当社区竞相堆叠先验与框架时，这项工作重新校准了「复杂度」与「监督质量」的相对贡献。</div>
+  <div class="tags"><span class="tag hot">VLA</span><span class="tag">预训练</span><span class="tag">简洁架构</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2611.37941 · cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37941">COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</a></div>
+  <div class="summary">把 VLM Agent 的推理「编译」成可供实时策略消费的场：执行前，Agent 先理解模糊指令、区分干扰物、规划空间布局，将这些推理产物编译为任务场，再由视觉运动策略进行高频控制。它正面回应了「会推理的太慢、会控制的太粗」这一操控系统经典矛盾，为分层 Agent 架构提供了清晰的接口范式。</div>
+  <div class="tags"><span class="tag">分层控制</span><span class="tag">VLM Agent</span><span class="tag">灵巧操控</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>机器人产业动态</div>
+<div class="card">
+  <div class="source">Embo · 2026-11-30 · Robot Overflow imp=2</div>
+  <div class="title"><a href="https://embo.com/cortex">Embo 发布 Cortex：350 亿参数人形机器人大脑，可自主完成长序列家务</a></div>
+  <div class="summary">单一 Transformer 用互联网视频预训练、再以自有人形机器机队数据后训练，云端 30Hz 推理，在自家测试厨房完成 40 多项任务、每小时最多成功 700 次；官方称成功率随算力呈幂律提升、跨度达 400 倍。目前仅有未剪辑演示视频，未开放权重或 API——「规模定律」是否适用于机器人大脑，仍待第三方验证。</div>
+  <div class="tags"><span class="tag hot">机器人大脑</span><span class="tag">人形机器人</span><span class="tag">规模定律</span></div>
+</div>
+<div class="card">
+  <div class="source">逐际动力 · 2026-11-30 · Robot Overflow imp=2</div>
+  <div class="title"><a href="https://chinacompass.substack.com/p/limx-dynamics-zhang-wei-for-robots">逐际动力在 LIMX DAY 2026 推出机器人技能商店</a></div>
+  <div class="summary">用户先选岗位角色、再给机器人添加技能，把「机器人应用」做成应用商店模式；创始人张巍称关键硬件自研率已由 30% 提升至 93%。技能货架化与硬件垂直整合同时推进，是国内人形厂商从技术展示走向商业闭环的典型路径。</div>
+  <div class="tags"><span class="tag">技能商店</span><span class="tag">人形机器人</span><span class="tag">商业化</span></div>
+</div>
+<div class="card">
+  <div class="source">众擎机器人 EngineAI · 2026-11-29 · Robot Overflow imp=2</div>
+  <div class="title"><a href="https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html">众擎详解 Awaken-HI 人形 VLA 与 BFM 模型，宣布 1.5 亿美元生态支持</a></div>
+  <div class="summary">Awaken-HI 用 5 万小时人体动作预训练，在未见指令组合上成功率达 90%；EngineAI-BFM 可在 35 公斤以上负载下稳定行走。公司计划开放 BFM 与 RSI 权重——国内人形厂商开始以「开放权重 + 生态基金」争夺开发者，与宇树、智元的平台化竞争进入新阶段。</div>
+  <div class="tags"><span class="tag">VLA</span><span class="tag">开放权重</span><span class="tag">生态基金</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源与 Awesome 生态</div>
+<div class="card">
+  <div class="source">GitHub Trending · 今日 +1,516⭐</div>
+  <div class="title"><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a></div>
+  <div class="summary">Claude Code 的漏洞挖掘技能包：85 个技能、16 个斜杠命令、681 条已披露漏洞报告模式。Agent 技能货架化的最新样本——安全红队这类高度专业化的工作流正被打包成可复用技能，与学术侧 Bench the Weights 考察的「Agent 权重调试」形成有趣互文：Agent 既能审代码，也开始能审模型。</div>
+  <div class="tags"><span class="tag hot">Agent 技能</span><span class="tag">安全</span><span class="tag">Claude Code</span></div>
+</div>
+<div class="card">
+  <div class="source">GitHub Trending · 今日 +723⭐ / +911⭐</div>
+  <div class="title"><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything 与 obra/superpowers 持续霸榜</a></div>
+  <div class="summary">「让所有软件 Agent-Native」的 CLI-Anything 与 Agent 技能框架 superpowers 连日位居 trending 前列；同日还有 google-labs-code/stitch-skills（遵循 Agent Skills 开放标准）、Tracer-Cloud/opensre（CI/CD 可靠性 Agent）上榜。开源社区的主线已非常清晰：Agent 基础设施与技能生态正在接管 trending 榜单。</div>
+  <div class="tags"><span class="tag">Agent 基建</span><span class="tag">技能框架</span><span class="tag">Trending</span></div>
+</div>
+<div class="card">
+  <div class="source">Awesome 生态 · sindresorhus/awesome PR 待审区</div>
+  <div class="title"><a href="https://github.com/sindresorhus/awesome/pulls">AI Agent Tools、AI Tokenomics 等清单排队待合并</a></div>
+  <div class="summary">主仓库仍处剪枝维护模式（最新合并停留在 9 月初），但待审区持续积压 AI 相关清单：#4396 AI Agent Tools（633 条目、带机器可读 catalog.json）、#4394 AI Tokenomics（token 成本观测）、#4339 Loop Engineering、#4345 AI Search Readiness 等。知识清单生态位正从「链接合集」迁移到「可被 Agent 直接查询的结构化目录」。</div>
+  <div class="tags"><span class="tag">Awesome</span><span class="tag">生态观察</span><span class="tag">Agent 目录</span></div>
+</div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>本日学术与产业信号罕见地同频：研究界在操纵智能上集体转向「轻量、可部署」——990 万参数的 Parvulus 以百分之一的体量匹配百亿级模型的成功率，CogACT2 用 2.4B 证明简洁架构加高质量监督仍能逼近通用操控，这与产业侧 Embo 350 亿参数机器人大脑、逐际技能商店的「平台化」路线形成有趣张力。评测体系也在向真实工程场景下沉：MultiVerse 把工具调用评测放进真实 harness 环境，Bench the Weights 直接考察 Agent 读写网络权重调试模型的能力，科研入口考试 REE 则试图衡量开放式科研改进能力。值得关注的中期趋势是：当模型能力与评测都贴近真实部署，「参数规模叙事」正让位于「系统效率叙事」。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 生成于 2026-12-01 08:00 CST</p>
+</div>
+
+</div>
+</body>
+</html>
