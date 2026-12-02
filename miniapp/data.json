@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:00",
+  "updated_at": "19:30",
   "weather": {
     "main": "25°C Smog",
     "sub": "今日 20~27°C，湿度 69%，体感 27°C"
@@ -13,7 +13,7 @@
     {
       "time": "19:30",
       "text": "傍晚分享：DeepSeek V3.2 发布——12/1 晚间刚发布的双模型，DSA 稀疏注意力 + ",
-      "done": false
+      "done": true
     },
     {
       "time": "09:00",
