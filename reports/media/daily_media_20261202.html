@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2026年12月2日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2026年12月2日 · 星期二</div>
+  <div class="subtitle">聚合机器之心 / 量子位 / 新智元 / 极客公园 / 智东西 / InfoQ / 36氪 等来源</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>OpenAI 发布 GPT-6.2 网络安全模型，同时被曝 2026 年支出将超预期 80% 至 450 亿美元；英伟达在 GTC 大会前发布旗舰开源模型更新，并与 SpaceX 合作开发太空计算平台；国内方面，阶跃星辰 Step 5 以万亿参数内 AA 榜全球第一的成绩引发关注，百度开源 0.5B 视觉模型实现 GPT-6.2 级能力，字节 PICO 发布 13499 元旗舰 MR 头显。具身智能与 Agent 工程化成为行业落地的主线叙事。</p>
+</div>
+
+<!-- 大模型与基础研究 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与基础研究</div>
+
+  <div class="card">
+    <div class="source">智东西 · 新智元</div>
+    <div class="title"><a href="https://zhidx.com/p/616467.html">GPT-6.2新模型官宣，奥尔特曼称史上最强，网友吐槽用不了</a></div>
+    <div class="summary">OpenAI 发布网络安全专用模型 GPT-6.2 Cyber，相较前代在网络安全任务上表现更好、Token 使用效率更高。奥尔特曼称其为"史上最强"，但用户实测反馈与宣传存在差距。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">OpenAI</span><span class="tag">GPT-6.2</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD4R9A9M0511ABV6.html">比黎曼猜想更轰动？！OpenAI 86页论文神作炸场，AI首次跳出人类「凸包」</a></div>
+    <div class="summary">OpenAI 发布 86 页论文，提出 AI 在数学推理上首次跳出人类预设的"凸包"边界，被学界视为比黎曼猜想更具轰动性的突破。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">OpenAI</span><span class="tag">数学推理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 智东西</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/514193.html">阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片</a></div>
+    <div class="summary">阶跃星辰发布新一代旗舰模型 Step 5，面向真实工作场景强化 Coding、知识工作、视觉设计等能力，万亿参数内 AA 榜全球第一，Token 用量降低 53%。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">阶跃星辰</span><span class="tag">国产大模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 智东西</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/514133.html">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了</a></div>
+    <div class="summary">百度开源轻量级矢量图生成模型文心 Unlimited SVG，0.5B 激活参数即可实现 GPT-6.2 级视觉能力，支持梗图、论文、CAD 工程图的全能重绘与编辑。</div>
+    <div class="tags"><span class="tag">百度</span><span class="tag">开源</span><span class="tag">视觉模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5">黑粉头子都表示"Gemini真香"，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗</a></div>
+    <div class="summary">DeepMind 后训练负责人透露，Gemini 的显著进步源于 10 万级人类实战反馈数据的持续投喂，标志着谷歌在 RLHF 工程化上的系统性翻身。</div>
+    <div class="tags"><span class="tag">Google</span><span class="tag">Gemini</span><span class="tag">RLHF</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD68IB6V0511AQHO.html">openPangu首发昇腾950低精度训练，全面解锁国产算力潜力</a></div>
+    <div class="summary">华为 openPangu 在昇腾 950 芯片上实现低精度训练首发，为国产算力生态的大模型训练效率树立新标杆。</div>
+    <div class="tags"><span class="tag">华为</span><span class="tag">昇腾</span><span class="tag">国产算力</span></div>
+  </div>
+</div>
+
+<!-- 行业与商业 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">💼</span>行业与商业</div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://zhidx.com/p/616243.html">曝OpenAI开支超预期80%！投资人已"感到厌倦"</a></div>
+    <div class="summary">The Information 报道 OpenAI 2026 年下半年支出急剧加速，预计全年烧掉 450 亿美元，远超此前预期，部分投资人已表现出明显疲态。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">OpenAI</span><span class="tag">融资</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/514331.html">黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent</a></div>
+    <div class="summary">英伟达在 GTC 大会期间发布旗舰开源模型更新，重点强化 Coding 与 Agent 能力，同时宣布与 SpaceX 合作开发太空计算平台，计划 2027 年发射。</div>
+    <div class="tags"><span class="tag">英伟达</span><span class="tag">开源</span><span class="tag">Agent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://zhidx.com/p/616496.html">13499元！字节"豆包头显"炸场：实测一句话生成3D世界！对话PICO一把手李晓凯</a></div>
+    <div class="summary">字节跳动 PICO 发布高端旗舰 MR 头显 Space Pro，售价 13499 元，支持一句话生成 3D 世界，标志着空间计算与 AI 生成能力的深度融合。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">字节跳动</span><span class="tag">PICO</span><span class="tag">MR</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD67O9GJ0511ABV6.html">全行业被GPT-6掀翻，国产黑马带队硬刚！量产万台把成本打穿</a></div>
+    <div class="summary">具身智能赛道风向巨变，国产企业以量产万台的成本优势硬刚 GPT-6 的技术冲击，行业进入规模化落地与成本控制的竞速阶段。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">机器人</span><span class="tag">国产化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪</div>
+    <div class="title"><a href="https://36kr.com/p/4094747167146753">千行百业，没有同一个AI | 36氪 2026WISE商业之王大会</a></div>
+    <div class="summary">36氪 WISE 大会指出，AI 落地已进入"千行百业"的碎片化阶段，没有通用解，只有场景化的深度适配，行业 Know-how 成为核心竞争力。</div>
+    <div class="tags"><span class="tag">36氪</span><span class="tag">行业落地</span><span class="tag">WISE</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD5JMEQJ0511ABV6.html">96岁巴菲特陨落！他说AI像核武器，却在临终前重仓谷歌苹果</a></div>
+    <div class="summary">巴菲特逝世引发对 AI 投资逻辑的重新审视。其生前将 AI 比作核武器，却重仓谷歌、苹果等 AI 基础设施巨头，体现对技术长期价值的矛盾与共识。</div>
+    <div class="tags"><span class="tag">投资</span><span class="tag">巴菲特</span><span class="tag">AI基建</span></div>
+  </div>
+</div>
+
+<!-- 产品与应用 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🚀</span>产品与应用</div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://zhidx.com/p/616345.html">刚刚，Claude上手表了，Apple Watch直接开聊</a></div>
+    <div class="summary">Anthropic 宣布 Claude 接入 Apple Watch，支持双向语音对话，用户可直接抬腕提问并收听回复，AI 助手向可穿戴场景进一步渗透。</div>
+    <div class="tags"><span class="tag">Anthropic</span><span class="tag">Claude</span><span class="tag">可穿戴</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://zhidx.com/p/616576.html">实测Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做</a></div>
+    <div class="summary">Qoder 推出多 Agent 协作编程功能，多个 Bot 互相审查代码、发现问题直接打回重做，7×24 小时云端虚拟机支持持续开发，代码质量保障机制显著升级。</div>
+    <div class="tags"><span class="tag">AI编程</span><span class="tag">多Agent</span><span class="tag">代码审查</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/RyGJNOKyhxROuw17mjb8">Anthropic 详解 Claude Code 如何利用 AI 实现代码评审自动化</a></div>
+    <div class="summary">Anthropic 技术团队详解 Claude Code 的自动化代码评审架构，通过多轮对话与上下文理解实现高质量代码审查，为 AI 编程工具的工程化落地提供参考范式。</div>
+    <div class="tags"><span class="tag">Claude</span><span class="tag">代码评审</span><span class="tag">工程实践</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD5SVE550511ABV6.html">阿里重磅祭出QBot，一键拉起整支AI团队！一群AI自主接力干活</a></div>
+    <div class="summary">阿里推出 QBot 多智能体协作平台，支持一键拉起完整 AI 团队，多个 Agent 自主分工、接力完成任务，标志着 Agent 编排从单点走向系统化。</div>
+    <div class="tags"><span class="tag">阿里</span><span class="tag">多Agent</span><span class="tag">QBot</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="http://www.geekpark.net/news/374815">鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者</a></div>
+    <div class="summary">鸿蒙操作系统设备量突破一亿台，开发者、企业与用户生态进入网络效应加速期，"梅特卡夫时刻"意味着平台价值随节点数呈指数级增长。</div>
+    <div class="tags"><span class="tag">华为</span><span class="tag">鸿蒙</span><span class="tag">操作系统</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://zhidx.com/p/615952.html">实测音频版Seedance！6分钟影视级声景直出，已上线即梦</a></div>
+    <div class="summary">字节跳动音频生成模型 Seedance 上线即梦平台，6 分钟即可生成影视级声景，支持从环境音到配乐的完整音频制作链条。</div>
+    <div class="tags"><span class="tag">字节跳动</span><span class="tag">音频生成</span><span class="tag">AIGC</span></div>
+  </div>
+</div>
+
+<!-- 机器人与具身智能 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>机器人与具身智能</div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/514312.html">万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路"鬼探头"</a></div>
+    <div class="summary">九识智能将世界模型与 VLA（视觉-语言-动作）架构结合，实现万台无人车的规模化部署，在复杂城市场景中展现出类人的预判与决策能力。</div>
+    <div class="tags"><span class="tag">自动驾驶</span><span class="tag">VLA</span><span class="tag">世界模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD4VORHI0511AQHO.html">GPT-6做机器人靠的是空间智能？MMLab提出Embo-Harness，拆解背后的秘密</a></div>
+    <div class="summary">MMLab 提出 Embo-Harness 框架，系统拆解 GPT-6 在机器人任务中的空间智能机制，为理解大模型的物理世界交互能力提供可解释性路径。</div>
+    <div class="tags"><span class="tag">GPT-6</span><span class="tag">空间智能</span><span class="tag">可解释性</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD59N6TJ0511AQHO.html">不训练、不用梯度：首个靠改写自身权重自我升级的机器人</a></div>
+    <div class="summary">研究者提出无需梯度训练的机器人自我升级方法，通过直接改写权重实现能力进化，为资源受限场景下的机器人自适应提供了全新思路。</div>
+    <div class="tags"><span class="tag">机器人</span><span class="tag">自进化</span><span class="tag">无梯度训练</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="http://www.geekpark.net/news/374784">机器人开始求签了，年轻人还想让它干点什么？</a></div>
+    <div class="summary">具身智能正从实验室走向大众娱乐场景，年轻人通过黑客松探索机器人的趣味应用，"赛博求签"等创意项目反映出技术民主化的新趋势。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">黑客松</span><span class="tag">技术民主化</span></div>
+  </div>
+</div>
+
+<!-- 研究与技术 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>研究与技术</div>
+
+  <div class="card">
+    <div class="source">新智元 · 智东西</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD67NO0T0511ABV6.html">2027 IEEE Fellow放榜：华人占比41%创历史新高！</a></div>
+    <div class="summary">2027 年 IEEE Fellow 名单中华人学者占比达 41%，创历史新高，反映出华人科研群体在 AI 与工程领域的持续崛起。</div>
+    <div class="tags"><span class="tag">学术</span><span class="tag">IEEE</span><span class="tag">华人学者</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LD67J4Q10511ABV6.html">成功率仅26%！从屏幕到机器人，Agent从上下文中学会新规则了吗？</a></div>
+    <div class="summary">最新研究表明，当前 Agent 从屏幕操作迁移到机器人控制的成功率仅 26%，上下文学习与跨域迁移仍是具身智能的核心瓶颈。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">具身智能</span><span class="tag">迁移学习</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro">影视飓风给大模型出了一道调色题，11 个顶尖模型集体翻车</a></div>
+    <div class="summary">影视飓风对 11 个顶尖多模态模型进行专业调色能力测试，结果集体翻车，暴露出当前大模型在精细化视觉控制上的显著短板。</div>
+    <div class="tags"><span class="tag">多模态</span><span class="tag">评测</span><span class="tag">视觉控制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://zhidx.com/p/615905.html">虚惊一场？Anthropic揭晓AI密码学研究，主攻后量子，现行加密没"破防"</a></div>
+    <div class="summary">Anthropic 公布四篇格密码学论文，主攻后量子密码安全，确认现行加密体系尚未被 AI 破解，但结构化格密码存在潜在弱点。</div>
+    <div class="tags"><span class="tag">Anthropic</span><span class="tag">密码学</span><span class="tag">后量子</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh">云计算的客户，正在从人变成 Agent</a></div>
+    <div class="summary">云计算服务对象正从人类开发者转向 AI Agent，基础设施的 API 设计、计费模式与交互协议都需要围绕 Agent 的自主调用进行重构。</div>
+    <div class="tags"><span class="tag">云计算</span><span class="tag">Agent</span><span class="tag">基础设施</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的 AI 叙事呈现出鲜明的「双向加速」特征：一方面，OpenAI 以 GPT-6.2 和 86 页数学论文继续刷新能力上限，但 450 亿美元的年度支出预期也让投资人开始算这笔账的 ROI；另一方面，国产模型在性价比和场景落地上展现出惊人效率——阶跃 Step 5 用 53% 的 Token 削减拿下万亿参数内全球第一，百度 0.5B 小模型实现 GPT-6.2 级视觉能力，这种「以小博大」的工程智慧正在重塑竞争格局。更值得玩味的是行业重心的迁移：云计算的客户从人变成 Agent，机器人开始「求签」娱乐大众，鸿蒙设备破亿迎来梅特卡夫时刻——AI 的叙事不再只是参数竞赛，而是如何嵌入真实世界的毛细血管。当巴菲特在临终前重仓谷歌苹果，当 96 岁的投资智慧遇上 26% 成功率的 Agent 迁移，我们或许正在见证一个技术范式与商业范式同时重构的临界点。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-03 01:00 CST</p>
+</div>
+
+</div>
+</body>
+</html>
