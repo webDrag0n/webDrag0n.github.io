@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:03:24 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-02</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261202.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261202.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <description>今日焦点集中在具身智能与 Agent 基础设施两端：机器人赛道迎来智元数十亿元融资、中国对高性能足式机器人实施出口许可两大重磅消息；研究侧，世界模型与流式视频理解持续升温，HF 热榜前三被 AAAWorld、LoopTitan 与具身评测环境 EmbodiedExploreGym 占据；开源社区则被各类「Agent Skill」项目刷屏，技能生态正成为新的竞争焦点。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-01</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261201.html</link>

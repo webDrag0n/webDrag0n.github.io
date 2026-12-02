@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026 年 12 月 2 日 星期三</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px; padding: 2px 10px; border-radius: 12px;
+    background: var(--tag-bg); color: var(--tag-text);
+  }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px; font-weight: 700; color: #e17055;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center; font-size: 12px; color: #b2bec3;
+    margin-top: 40px; padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 日报 · 论文与开源动态</h1>
+  <div class="date">2026 年 12 月 2 日 星期三</div>
+  <div class="subtitle">arXiv · HuggingFace · GitHub · 机器人产业情报</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今日焦点集中在具身智能与 Agent 基础设施两端：机器人赛道迎来智元数十亿元融资、中国对高性能足式机器人实施出口许可两大重磅消息；研究侧，世界模型与流式视频理解持续升温，HF 热榜前三被 AAAWorld、LoopTitan 与具身评测环境 EmbodiedExploreGym 占据；开源社区则被各类「Agent Skill」项目刷屏，技能生态正成为新的竞争焦点。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>机器人 · 具身智能</div>
+  <div class="hot-topic">
+  <div class="label">🔥 热点 · PEDaily 投资界</div>
+  <div class="title" style="font-size:16px;font-weight:600;margin-bottom:6px;"><a href="https://news.pedaily.cn/202612/572660.shtml" style="color:var(--accent);text-decoration:none;">消息称智元完成数十亿元融资，估值超 600 亿元</a></div>
+  <div class="summary" style="font-size:14px;color:var(--text-secondary);margin-bottom:8px;">多家媒体报道智元完成数十亿元新一轮融资，国家人工智能产业基金及多家金融、产业方入股，估值超 600 亿元。编辑点评：国内具身智能单笔融资规模再上台阶，「国家队」入场意味着赛道正式进入重资产军备竞赛阶段。</div>
+  <div class="tags" style="display:flex;gap:6px;flex-wrap:wrap;"><span class="tag hot">融资</span><span class="tag hot">智元机器人</span><span class="tag hot">具身智能</span></div>
+</div><div class="hot-topic">
+  <div class="label">🔥 热点 · The Next Web</div>
+  <div class="title" style="font-size:16px;font-weight:600;margin-bottom:6px;"><a href="https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software" style="color:var(--accent);text-decoration:none;">中国自 12 月 29 日起对高性能足式机器人实施出口许可</a></div>
+  <div class="summary" style="font-size:14px;color:var(--text-secondary);margin-bottom:8px;">商务部、海关总署第 63 号公告：超过指标（80 公斤、时速 20 公里、跳跃 60 厘米等）的足式及轮足机器人、相关软件和 200 N·m 以上关节须办出口许可。宇树盘中最多跌 9.2%。编辑点评：出口管制首次精准落到足式机器人整机与关节模组，实质是把「高性能机器人」列入战略物项，短期影响出海节奏，长期倒逼国产供应链自主。</div>
+  <div class="tags" style="display:flex;gap:6px;flex-wrap:wrap;"><span class="tag hot">政策</span><span class="tag hot">出口管制</span><span class="tag hot">宇树</span></div>
+</div><div class="card">
+  <div class="source">Hugging Face Blog</div>
+  <div class="title"><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">HF 秋季报告：机器人升至第二大任务，数据集一年增长 15 倍</a></div>
+  <div class="summary">机器人任务在 Hub 约 50 个模型任务中由第 40 升至第 2，机器人数据集一年增长约 15 倍，AgiBotWorld2026 与 Open-HumanWAM-50K 近 30 天下载均超 90 万。编辑点评：开源社区的数据飞轮已经转起来了，机器人正在成为 LLM 之后最大的模型任务类目。</div>
+  <div class="tags"><span class="tag">开源</span><span class="tag">数据集</span><span class="tag">HuggingFace</span></div>
+</div><div class="card">
+  <div class="source">Embo</div>
+  <div class="title"><a href="https://embo.com/cortex">Embo 发布 Cortex：350 亿参数人形机器人大脑</a></div>
+  <div class="summary">单一 Transformer 用互联网视频预训练、自有人形机队数据后训练，云端 30 Hz 推理，在测试厨房完成 40 多项任务、每小时最多成功 700 次；成功率随算力呈幂律提升，跨度 400 倍。编辑点评：「成功率随算力幂律提升」若属实，等于把机器人大脑拉进了 scaling law 叙事——但目前仅未剪辑视频，无权重无 API，宜观望。</div>
+  <div class="tags"><span class="tag">机器人大脑</span><span class="tag">Scaling Law</span><span class="tag">VLA</span></div>
+</div><div class="card">
+  <div class="source">Gasgoo</div>
+  <div class="title"><a href="https://autonews.gasgoo.com/articles/news/horizon-robotics-yu-kai-responds-to-bis-new-rules-2127785502480465921">地平线余凯回应 BIS 新规：备货 4-6 个月，转向 IP 授权</a></div>
+  <div class="summary">余凯称部分芯片已处于 BIS 审批最后阶段，现有备货可支撑 4 至 6 个月；公司转向 IP 授权模式，客户可自研芯片以对冲风险。编辑点评：从卖芯片到卖 IP，地平线把地缘风险转化成了商业模式调整，这条路径值得所有硬科技公司参考。</div>
+  <div class="tags"><span class="tag">芯片</span><span class="tag">BIS</span><span class="tag">地平线</span></div>
+</div><div class="card">
+  <div class="source">China Compass</div>
+  <div class="title"><a href="https://chinacompass.substack.com/p/limx-dynamics-zhang-wei-for-robots">逐际动力 LIMX DAY 2026：推出机器人技能商店</a></div>
+  <div class="summary">用户选岗位角色、再给机器人添加技能；张巍称关键硬件自研率由 30% 升至 93%。编辑点评：「技能商店」把机器人能力封装成可插拔商品，是具身智能走向规模化部署的关键产品形态。</div>
+  <div class="tags"><span class="tag">逐际动力</span><span class="tag">技能商店</span><span class="tag">产品化</span></div>
+</div><div class="card">
+  <div class="source">PR Newswire</div>
+  <div class="title"><a href="https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html">众擎发布 Awaken-HI 与 BFM 模型，设 1.5 亿美元生态支持</a></div>
+  <div class="summary">Awaken-HI 用 5 万小时人体动作预训练，未见指令组合成功率 90%；EngineAI-BFM 可在 35 公斤以上负载下稳定行走，计划开放 BFM 与 RSI 权重。编辑点评：人形 VLA 开始卷「未见指令泛化率」，开源权重 + 生态基金是抢开发者的标准打法。</div>
+  <div class="tags"><span class="tag">众擎</span><span class="tag">VLA</span><span class="tag">开源</span></div>
+</div><div class="card">
+  <div class="source">NVIDIA / GlobeNewswire</div>
+  <div class="title"><a href="https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research/2480854">英伟达 GTC 华盛顿：Agility、波士顿动力、Skild AI 基于其平台开发</a></div>
+  <div class="summary">英伟达称多家机器人公司基于其 Isaac 与 Halos 平台开发，IGX Thor 获 IEC 61508 认证；Agility 的 Digit 在 GXO 已搬运超 10 万个容器。编辑点评：10 万个容器是少见的真实部署数据，人形机器人正在从 demo 走向可计量的生产力。</div>
+  <div class="tags"><span class="tag">英伟达</span><span class="tag">部署</span><span class="tag">Isaac</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.RO</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.38170">RT²C：在实时分块执行中闭合灵巧操作的触觉反馈回路</a></div>
+  <div class="summary">针对 VLA 模型分块执行时无法在动作块内响应触觉反馈的问题，提出实时分块 + 每步触觉修正机制。编辑点评：VLA 的「chunked execution」与高频触觉之间的矛盾是落地硬伤，这篇给出了工程上可行的折中方案。</div>
+  <div class="tags"><span class="tag">VLA</span><span class="tag">触觉</span><span class="tag">灵巧操作</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型 · 架构与效率</div>
+  <div class="card">
+  <div class="source">HuggingFace Daily · 热榜 #2</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.34821">LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?</a></div>
+  <div class="summary">Looped MoE 通过在深度上复用层参数，在不增加参数的情况下提升有效深度。作者拆解了参数复用本身的贡献，剥离网络形状、残差缩放等混杂因素。编辑点评：在参数预算受限的边缘场景，loop 结构可能是 MoE 之外另一条提深路径，值得做消融参考。</div>
+  <div class="tags"><span class="tag">MoE</span><span class="tag">架构</span><span class="tag">效率</span></div>
+</div><div class="card">
+  <div class="source">HuggingFace Daily</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37432">Native Scalable Memory Models with Transformers (MeT)</a></div>
+  <div class="summary">提出 Memory Transformer，层级记忆维护从空间特征更新的循环状态，记忆容量由独立隐藏宽度控制，与主干宽度深度解耦。编辑点评：把「记忆」做成独立于主干宽深的缩放维度，为长上下文视觉模型提供了新的扩展轴。</div>
+  <div class="tags"><span class="tag">记忆机制</span><span class="tag">Transformer</span><span class="tag">长上下文</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CL</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.38285">Sparse Attention with Entropy-Triggered KV Refresh</a></div>
+  <div class="summary">发现稀疏注意力的错误集中在全注意力熵较高的步，提出按熵触发 KV 刷新，避免稀疏化拉长生成、抵消省算力的问题。编辑点评：稀疏注意力的收益常被生成变长吃掉，熵触发刷新是个简单有效的补丁，工程可迁移性强。</div>
+  <div class="tags"><span class="tag">稀疏注意力</span><span class="tag">KV Cache</span><span class="tag">推理优化</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CL</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37970">Time in the Residual Stream: How Language Models Encode Temporal Horizon</a></div>
+  <div class="summary">在 1.7B–14B 的 7 个 LLM 上研究时间视野的表征，揭示模型如何在残差流中编码时间跨度。编辑点评：可解释性研究里少见的「时间感」主题，对做规划类 Agent 的时序推理有直接启发。</div>
+  <div class="tags"><span class="tag">可解释性</span><span class="tag">时间推理</span><span class="tag">LLM</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🕹️</span>Agent · 评测与基准</div>
+  <div class="card">
+  <div class="source">HuggingFace Daily · 热榜 #3</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.36464">EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory</a></div>
+  <div class="summary">基于 UnrealZoo 的可配置 3D 交互环境，用于构建和评测「探索—信息获取—决策」闭环的具身任务。编辑点评：MLLM 当「具身大脑」的评测一直缺统一执行接口，这个 Gym 把探索、交互、记忆串成一条链，是具身 Agent 评测的重要补件。</div>
+  <div class="tags"><span class="tag">具身智能</span><span class="tag">评测</span><span class="tag">MLLM</span></div>
+</div><div class="card">
+  <div class="source">HuggingFace Daily · 热榜 #4</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.38132">Skill-Venus: Towards Agent-Oriented Skill Search</a></div>
+  <div class="summary">面向 Agent 的技能搜索框架，针对执行过程中动态演化的能力需求检索技能，而非仅依赖初始请求。编辑点评：与 GitHub 上 Skill 生态的爆发呼应——当技能库大到一定程度，「搜得到、搜得准」就成了 Agent 系统的核心瓶颈。</div>
+  <div class="tags"><span class="tag">Agent</span><span class="tag">技能检索</span><span class="tag">工具使用</span></div>
+</div><div class="card">
+  <div class="source">HuggingFace Daily · 热榜 #1</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.38800">AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?</a></div>
+  <div class="summary">1001 个游戏、15 类的人类 grounded 基准，评估 LLM 单 prompt 生成复杂游戏的「玩家体验」而不仅是可运行性。编辑点评：把游戏生成从「能跑」拉到「好玩」的评测维度，代码生成模型的下一个试炼场。</div>
+  <div class="tags"><span class="tag">代码生成</span><span class="tag">游戏</span><span class="tag">Benchmark</span></div>
+</div><div class="card">
+  <div class="source">HuggingFace Daily</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.40933">LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant</a></div>
+  <div class="summary">不依赖专门流式训练，挖掘通用 VLM 在流式场景下主动判断「何时报告、报告什么」的潜力。编辑点评：流式视频助手的「主动性」不一定靠专门训练，通用 VLM 的潜力被低估了，这对部署成本敏感的场景是好消息。</div>
+  <div class="tags"><span class="tag">VLM</span><span class="tag">流式视频</span><span class="tag">主动交互</span></div>
+</div><div class="card">
+  <div class="source">arXiv cs.CL</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.38050">NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature</a></div>
+  <div class="summary">面向生产级规模代码库、按功能点逐个评测的多语言基准，覆盖从需求到完整仓库构建。编辑点评：Coding Agent 的评测终于从「修 issue」卷到「从零建库」，更贴近真实软件工程。</div>
+  <div class="tags"><span class="tag">Coding Agent</span><span class="tag">Benchmark</span><span class="tag">软件工程</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🌍</span>世界模型 · 视频生成</div>
+  <div class="card">
+  <div class="source">HuggingFace Daily</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.37932">Mundo: Towards Customizable World Models</a></div>
+  <div class="summary">把物体及其物理属性表示为可编辑、可执行的场景程序，视觉模块从上下文视图反解，实现可控世界模型。编辑点评：「可编辑场景程序」让世界模型从黑盒视频预测走向可组合、可干预，是通往机器人训练场的关键一步。</div>
+  <div class="tags"><span class="tag">世界模型</span><span class="tag">可编辑</span><span class="tag">场景程序</span></div>
+</div><div class="card">
+  <div class="source">HuggingFace Daily</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.41909">Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation</a></div>
+  <div class="summary">在流式交互视频生成中引入高层语义演化建模，解决跨事件转换不合理、事件内行为重复的问题。编辑点评：流式视频生成的瓶颈正在从「画质」转向「叙事连贯性」，语义层面的规划是下一个竞争点。</div>
+  <div class="tags"><span class="tag">视频生成</span><span class="tag">流式</span><span class="tag">扩散模型</span></div>
+</div><div class="card">
+  <div class="source">TensorWorld</div>
+  <div class="title"><a href="https://www.tensorworld.com/blog/orbit/v1.0/">物原科技发布物理世界模拟器 TensorOrbit</a></div>
+  <div class="summary">凭一张照片或一段视频即可预测机器人三路相机画面，10 秒生成一个世界；编程智能体在其中学到的策略零样本迁移真实机械臂成功率超 80%。编辑点评：「照片生世界」把 Real2Sim 的成本打到极低，若 80% 零样本成功率可复现，将是具身数据瓶颈的一剂猛药。</div>
+  <div class="tags"><span class="tag">世界模型</span><span class="tag">Real2Sim</span><span class="tag">机器人训练</span></div>
+</div><div class="card">
+  <div class="source">HuggingFace Daily</div>
+  <div class="title"><a href="https://arxiv.org/abs/2611.28878">Eidetic Code World Model (Paintress)</a></div>
+  <div class="summary">代码条件世界模型：可执行几何代理 + 3D 高斯外观记忆，解决视频渲染器「离开视野就改样」的一致性问题。编辑点评：用代码保结构、用 3DGS 保外观，这种解耦思路对长时一致的视频生成很有参考价值。</div>
+  <div class="tags"><span class="tag">世界模型</span><span class="tag">3DGS</span><span class="tag">一致性</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源 · GitHub 动态</div>
+  <div class="card">
+  <div class="source">GitHub Trending · 周榜 +4.9k</div>
+  <div class="title"><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a></div>
+  <div class="summary">跨 Reddit、X、YouTube、HN、Polymarket 等平台调研任意话题并合成有据摘要的 Agent Skill，周增近 5k 星。编辑点评：「Agent Skill」正在成为新的分发格式——比 prompt 更可复用、比插件更轻量，生态爆发就在眼前。</div>
+  <div class="tags"><span class="tag">Agent Skill</span><span class="tag">开源</span><span class="tag">研究助手</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · 周榜 +2.6k</div>
+  <div class="title"><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a></div>
+  <div class="summary">Google Labs 出品的 Agent Skills 库，遵循开放 Agent Skills 标准，兼容 Antigravity、Gemini CLI、Claude Code 等。编辑点评：大厂开始下场定标准，Skill 生态从社区自发走向平台级竞争。</div>
+  <div class="tags"><span class="tag">Google</span><span class="tag">Agent Skill</span><span class="tag">标准</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · 周榜 +2.5k</div>
+  <div class="title"><a href="https://github.com/n8n-io/nod">n8n-io/nod</a></div>
+  <div class="summary">n8n 团队的开源个人 Agent：有自己的电脑，能追发票、备会、在真实网站上取消试用，行动前先询问；本地运行、模型自选。编辑点评：「有电脑的 Agent」+「行动前询问」是 personal agent 的正确打开方式，n8n 的工作流基因让它比纯聊天 Agent 更能干活。</div>
+  <div class="tags"><span class="tag">Personal Agent</span><span class="tag">n8n</span><span class="tag">本地优先</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · 周榜 +1.8k</div>
+  <div class="title"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></div>
+  <div class="summary">阿里开源的混合架构代码评审工具：确定性流水线 + LLM Agent，行级精准评论，内置多语言规则集，经阿里规模验证。编辑点评：「确定性规则兜底 + LLM 补充」是代码评审落地的务实路线，大厂背书下值得企业参考。</div>
+  <div class="tags"><span class="tag">代码评审</span><span class="tag">阿里</span><span class="tag">LLM Agent</span></div>
+</div><div class="card">
+  <div class="source">GitHub Trending · 周榜 +1.9k</div>
+  <div class="title"><a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a></div>
+  <div class="summary">Obsidian 官方 skills 仓库，把笔记软件能力封装为 Agent 可调用的技能。编辑点评：笔记软件纷纷技能化，个人知识库正在成为 Agent 的长期记忆外设。</div>
+  <div class="tags"><span class="tag">Obsidian</span><span class="tag">Agent Skill</span><span class="tag">知识库</span></div>
+</div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天最值得玩味的信号是「技能化」正在同时发生在软件与硬件两侧：软件侧，GitHub 周榜几乎被 Agent Skill 类项目包揽——从 last30days-skill 到 Google 的 stitch-skills，「给智能体装技能」已经取代「调提示词」成为新的工程范式；硬件侧，逐际动力的技能商店和众擎的 Awaken-HI 则把同样的思路搬进了机器人世界，让机器人像手机装 App 一样加载岗位技能。另一条暗线是出口管制与国产替代的张力：中国对高性能足式机器人实施出口许可，地平线因 BIS 新规转向 IP 授权模式，说明具身智能的供应链博弈已经从芯片蔓延到整机。学术上，世界模型依旧是顶流——从可编辑场景程序的 Mundo 到照片生成训练场的 TensorOrbit，「先造世界、再练策略」的路线正在收敛。值得关注。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-02</p>
+</div>
+
+</div>
+</body>
+</html>

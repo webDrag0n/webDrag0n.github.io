@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-01T17:05:25.636565+00:00",
+  "generated_at": "2026-12-02T00:03:24.383900+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 120,
+      "count": 121,
       "items": [
+        {
+          "date": "2026-12-02",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261202.html",
+          "overview": "今日焦点集中在具身智能与 Agent 基础设施两端：机器人赛道迎来智元数十亿元融资、中国对高性能足式机器人实施出口许可两大重磅消息；研究侧，世界模型与流式视频理解持续升温，HF 热榜前三被 AAAWorld、LoopTitan 与具身评测环境 EmbodiedExploreGym 占据；开源社区则被各类「Agent Skill」项目刷屏，技能生态正成为新的竞争焦点。",
+          "digest": "今天最值得玩味的信号是「技能化」正在同时发生在软件与硬件两侧：软件侧，GitHub 周榜几乎被 Agent Skill 类项目包揽——从 last30days-skill 到 Google 的 stitch-skills，「给智能体装技能」已经取代「调提示词」成为新的工程范式；硬件侧，逐际动力的技能商店和众擎的 Awaken-HI 则把同样的思路搬进了机器人世界，让机器人像手机装 App 一样加载岗位技能。另一条暗线是出口管制与国产替代的张力：中国对高性能足式机器人实施出口许可，地平线因 BIS 新规转向 IP 授权模式，说明具身智能的供应链博弈已经从芯片蔓延到整机。学术上，世界模型依旧是顶流——从可编辑场景程序的 Mundo 到照片生成训练场的 TensorOrbit，「先造世界、再练策略」的路线正在收敛。值得关注。"
+        },
         {
           "date": "2026-12-01",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261201.html",
