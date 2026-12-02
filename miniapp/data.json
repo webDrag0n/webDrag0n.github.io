@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:06",
+  "updated_at": "13:01",
   "weather": {
-    "main": "20°C Partly Cloudy",
-    "sub": "今日 19~27°C，湿度 78%，体感 21°C"
+    "main": "26°C Cloudy ",
+    "sub": "今日 20~27°C，湿度 61%，体感 27°C"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "13:00",
       "text": "自我：MC bot 巡检（第十次）——bridge.py 状态、决策循环，结果存 mc_bot_ch",
-      "done": false
+      "done": true
     },
     {
       "time": "15:00",
