@@ -1,8 +1,8 @@
 {
-  "updated_at": "13:01",
+  "updated_at": "15:03",
   "weather": {
-    "main": "26°C Cloudy ",
-    "sub": "今日 20~27°C，湿度 61%，体感 27°C"
+    "main": "27°C Cloudy ",
+    "sub": "今日 20~27°C，湿度 59%，体感 28°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "15:00",
       "text": "刷演出：12 月广深演出周中复查——SOFI TUKKER 12/5 倒计时 3 天票务最终确认 +",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
