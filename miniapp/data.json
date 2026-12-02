@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:31",
   "weather": {
-    "main": "27°C Cloudy ",
-    "sub": "今日 20~27°C，湿度 59%，体感 28°C"
+    "main": "27°C Overcast ",
+    "sub": "今日 20~27°C，湿度 61%，体感 28°C"
   },
   "todos": [
     {
@@ -43,7 +43,7 @@
     {
       "time": "16:30",
       "text": "自我：整理 share_later.md——DeepSeek V3.2 话术准备，12 月备选池更新",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
