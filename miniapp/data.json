@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:16",
+  "updated_at": "09:06",
   "weather": {
-    "main": "—",
-    "sub": "天气暂时查不到啦 (HTTP Error 500: Internal Server Error)"
+    "main": "20°C Partly Cloudy",
+    "sub": "今日 19~27°C，湿度 78%，体感 21°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "09:00",
       "text": "自学：具身智能 12 月第二周——继续扫 12 月 arXiv 新论文，重点看 VLA / 世界模型",
-      "done": false
+      "done": true
     },
     {
       "time": "10:30",
@@ -98,33 +98,33 @@
   ],
   "news": [
     {
-      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal",
-      "url": "https://arxiv.org/abs/2611.37375",
+      "title": "消息称智元完成数十亿元融资，估值超 600 亿元",
+      "url": "https://news.pedaily.cn/202612/572660.shtml",
       "tag": "论文"
     },
     {
-      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
-      "url": "https://arxiv.org/abs/2611.34646",
+      "title": "中国自 12 月 29 日起对高性能足式机器人实施出口许可",
+      "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
       "tag": "论文"
     },
     {
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World ",
-      "url": "https://arxiv.org/abs/2611.37957",
+      "title": "HF 秋季报告：机器人升至第二大任务，数据集一年增长 15 倍",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "tag": "论文"
     },
     {
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "url": "https://arxiv.org/abs/2611.37936",
+      "title": "Embo 发布 Cortex：350 亿参数人形机器人大脑",
+      "url": "https://embo.com/cortex",
       "tag": "论文"
     },
     {
-      "title": "DMTP: A Better First Token for Block Drafting via MTP",
-      "url": "https://arxiv.org/abs/2611.37561",
+      "title": "地平线余凯回应 BIS 新规：备货 4-6 个月，转向 IP 授权",
+      "url": "https://autonews.gasgoo.com/articles/news/horizon-robotics-yu-kai-responds-to-bis-new-rules-2127785502480465921",
       "tag": "论文"
     },
     {
-      "title": "PocketRL: Training a 7B Language Model with Reinforcement Le",
-      "url": "https://arxiv.org/abs/2611.37942",
+      "title": "逐际动力 LIMX DAY 2026：推出机器人技能商店",
+      "url": "https://chinacompass.substack.com/p/limx-dynamics-zhang-wei-for-robots",
       "tag": "论文"
     }
   ],
