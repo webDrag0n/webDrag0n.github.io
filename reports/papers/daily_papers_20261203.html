@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速递 — 2026-12-03</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .hot-topic {
+    background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px;
+    padding: 18px 22px; margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px; font-weight: 700; color: #e17055;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .insights {
+    background: var(--card-bg); border-radius: 12px; padding: 24px;
+    margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center; font-size: 12px; color: #b2bec3;
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 每日前沿速递</h1>
+  <div class="date">2026 年 12 月 3 日 · 星期四</div>
+  <div class="subtitle">arXiv · HuggingFace Daily · GitHub Trending · RobotOverflow</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>具身智能成为今日绝对主线——中国对高性能足式机器人实施出口许可管制，宇树股价应声下跌；智元被曝完成数十亿元融资、估值超 600 亿元；小米开源首个具身智能通用多视角生成编辑模型 Robotics-U1。学术侧，off-policy LLM 强化学习的稳定性修正、世界动作模型（WAM）的"写作智能体"控制接口、以及交互式世界模型的 RL 后训练框架值得关注。GitHub 上 Agent 工具链持续霸榜，「技能（Skills）」生态正在成型。</p>
+</div>
+
+<!-- ================= 机器人 / 具身智能 ================= -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>具身智能与机器人</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 政策 · 产业</div>
+    <div class="card" style="background:transparent;border:none;box-shadow:none;padding:8px 0;">
+      <div class="title"><a href="https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software">中国对高性能足式机器人实施出口许可，12 月 29 日生效</a></div>
+      <div class="summary">商务部、海关总署第 63 号公告将超出指标（80 公斤、时速 20 公里、跳跃 60 厘米等）的足式及轮足机器人、相关软件和 200 N·m 以上关节纳入出口许可管理。宇树盘中最多跌 9.2%，其 2025 年境外收入占主营 43.65%；小鹏称 IRON 不受影响。这是具身智能赛道首次迎来国家级出口管制，标志着人形/足式机器人已被视作战略技术资产。</div>
+      <div class="tags"><span class="tag hot">出口管制</span><span class="tag">宇树</span><span class="tag">政策</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 融资</div>
+    <div class="card" style="background:transparent;border:none;box-shadow:none;padding:8px 0;">
+      <div class="title"><a href="https://news.pedaily.cn/202612/572660.shtml">智元被曝完成数十亿元融资，估值超 600 亿元</a></div>
+      <div class="summary">多家媒体报道智元机器人完成新一轮数十亿元融资，估值超 600 亿元，国家人工智能产业基金及多家金融、产业方入股——这是不到两个月内的第二次融资。RobotOverflow 估值曲线显示其估值从 2026 年 10 月的约 70 亿美元级跳升至 12 月的 84.5 亿美元级。2025 年营收 10.5 亿元、2026 上半年约 20 亿元的收入增速，是资本持续加码的底气。</div>
+      <div class="tags"><span class="tag hot">智元 AgiBot</span><span class="tag">融资</span><span class="tag">Pre-IPO</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">小米 · 2026-12-02 · 开源</div>
+    <div class="title"><a href="https://www.ifastdata.com/2026/12/02/%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83xiaomi-robotics-u1/">小米发布 Xiaomi-Robotics-U1：具身智能首个通用多视角生成与编辑模型</a></div>
+    <div class="summary">一句指令即可同时编辑头部与腕部相机画面，小米称已开源；未见场景的真机成功率由 11.1% 升至 82.2%。多视角一致性生成正是当下 WAM/世界模型落地的关键瓶颈，大厂开源入场会显著拉低具身数据增广的门槛。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">开源</span><span class="tag">小米</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Embo · 2026-11-30 · 模型发布</div>
+    <div class="title"><a href="https://embo.com/cortex">Embo 发布 Cortex：350 亿参数人形机器人大脑</a></div>
+    <div class="summary">单一 Transformer 架构，互联网视频预训练 + 自有机队数据后训练，云端 30 Hz 推理，在测试厨房完成 40 多项长序列家务、每小时最多成功 700 次；官方称成功率随算力呈幂律提升（跨度 400 倍）。目前仅有未剪辑演示视频，未开放权重或 API，实际水平待第三方验证。</div>
+    <div class="tags"><span class="tag">机器人基础模型</span><span class="tag">VLA</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Hugging Face · 2026-11-30 · 生态报告</div>
+    <div class="title"><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">HF 秋季报告：机器人升至 Hub 第二大任务，数据集一年增长 15 倍</a></div>
+    <div class="summary">机器人任务在 Hub 约 50 个模型任务中从第 40 名跃居第 2；AgiBotWorld2026 与 Open-HumanWAM-50K 近 30 天下载均超 90 万。开源具身数据生态的爆发速度远超预期，数据瓶颈正在被社区力量快速填平。</div>
+    <div class="tags"><span class="tag">开源生态</span><span class="tag">数据集</span><span class="tag">HuggingFace</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">波士顿动力 · 2026-12-02 · 商业化</div>
+    <div class="title"><a href="https://www.financialcontent.com/article/bizwire-2026-12-2-boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes">Stretch 累计自主卸载 5000 万个箱子</a></div>
+    <div class="summary">覆盖北美和欧洲，每周约 80 万箱，客户含 DHL、Gap、马士基。仓储物流仍是专用机器人最坚实的现金流场景；同期英伟达在 GTC 华盛顿披露 Agility Digit 已在 GXO 搬运超 10 万个容器，物流人形化在稳步推进。</div>
+    <div class="tags"><span class="tag">商业化</span><span class="tag">物流</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02446 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02446">WASD: Writing Agents Steer Dreams —— 用"写作智能体" steer 世界动作模型</a></div>
+    <div class="summary">通用智能体空间推理强但太慢、无法闭环控制；机器人基础模型（RFM）能实时动作却怕分布外状态。WASD 让 LLM 智能体通过选择性改写 WAM 想象中的未来画面来 steer 底层策略，接口跨 WAM 通用，显著提升 OOD 状态恢复能力。「慢思考指挥快反射」的分层架构正在收敛成主流范式。</div>
+    <div class="tags"><span class="tag">WAM</span><span class="tag">Agent</span><span class="tag">世界模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02452 · cs.CV</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02452">CohereWorld：用 RL 后训练强化交互式世界模型的空间与长程一致性</a></div>
+    <div class="summary">针对交互式视频世界模型在视角切换和长程探索中"场景崩坏"的问题，提出跨动作分支一致性奖励与长程循环一致性奖励。世界模型的 RL 后训练开始补齐一致性短板，这对具身策略训练场（如物原 TensorOrbit 路线）是直接利好。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">RL 后训练</span></div>
+  </div>
+</div>
+
+<!-- ================= 大模型 / Agent ================= -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与 Agent</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02448 · cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02448">序列级 Score Centering 稳定 off-policy LLM 强化学习</a></div>
+    <div class="summary">rollout 与训练引擎之间的数值差异会给策略梯度引入漂移。token 级 score centering 无法完全抵消，本文提出序列级修正，配合有界重要性比重的整段加权，使 MoE 训练无需 routing replay 也能稳定。对正在大规模做 off-policy RL（尤其 MoE 模型 RLHF）的团队是直接可用的工程修正。</div>
+    <div class="tags"><span class="tag">RL</span><span class="tag">MoE</span><span class="tag">训练稳定性</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02442 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02442">Freehand：苦涩教训降临 Agent 脚手架</a></div>
+    <div class="summary">主流 agent harness 替模型做了太多决定：提示词规定解题路径、工具集和超时限定行为方式、阈值压缩决定记忆内容——这些预设对弱模型是拐杖，对强模型却是枷锁。文章论证 harness 设计正在重演"苦涩教训"：手工知识终将被通用方法淘汰。对所有在做 agent 框架的人是值得读三遍的警示。</div>
+    <div class="tags"><span class="tag hot">Agent 架构</span><span class="tag">观点</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02436 · cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02436">Budget Forcing 失效了吗？强制"Wait"延长的收益 mostly 是噪声</a></div>
+    <div class="summary">s1 提出的 budget forcing 中，真正起作用的是 token 上限（cap），而被广泛引用的"强制 Wait 延长"带来的 AIME 提升，在扣除运行间噪声后所剩无几。对推理时扩展（test-time scaling）的盲目跟风浇了盆冷水——cap 才是主干，extension 更像玄学。</div>
+    <div class="tags"><span class="tag">推理时扩展</span><span class="tag">实证研究</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02432 · cs.CV · 开源</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02432">OpenEmbed：数据、代码、权重全开放的前沿多模态 Embedding 家族</a></div>
+    <div class="summary">业界领先的多模态 embedding 要么只给 API（Google/字节），要么只放权重（阿里/腾讯/NVIDIA）。OpenEmbed 基于 Qwen3.5、122 个数据集 5100 万精选 query-target 对，0.8B–9B 全尺寸，后训练配方完全公开，性能对标前沿。RAG 和多模态检索社区苦"黑盒 embedding"久矣。</div>
+    <div class="tags"><span class="tag">Embedding</span><span class="tag">开源</span><span class="tag">多模态</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02425 · cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02425">刻画 LLM 潜在推理动力学：token 推理即 KV-cache 前缀上的状态转移</a></div>
+    <div class="summary">将离散的 token 推理形式化为连续状态空间上的动力学过程，直接观测现成模型的推理轨迹。为"推理到底在隐空间里发生了什么"提供了可测量的框架，对理解 CoT 为何有效、何时失效有基础意义。</div>
+    <div class="tags"><span class="tag">可解释性</span><span class="tag">推理机制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02437 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02437">用 LLM-as-Environment 评估开放式决策能力</a></div>
+    <div class="summary">职业选择、商业战略这类"模糊决策问题"无法用硬编码规则评估。本文让 LLM 模拟决策后果的演化环境，为长程、开放式决策提供了可扩展的评估范式——agent 评估正从"答题正确率"走向"人生模拟器"。</div>
+    <div class="tags"><span class="tag">评估</span><span class="tag">Agent</span></div>
+  </div>
+</div>
+
+<!-- ================= 多模态 / 生成 ================= -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🎬</span>多模态与生成模型</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02428 · cs.CV · 综述</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02428">视频模型即生成式渲染器：基础、接口、系统与未来</a></div>
+    <div class="summary">计算机图形学把"建场景"和"渲染像素"分开，早期文生视频却把两者揉在一起；新系统正在重新分离——内容经由详细提示词、参考素材、游戏引擎/模拟器的空间代理在上游指定，视频模型只负责保持指定内容并补全视觉细节。生成式渲染器（Generative Renderer）的定位让视频模型与 3D 管线的关系豁然开朗。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">综述</span><span class="tag">3D</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02454 · cs.CV</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02454">GaussianDiT：空间潜扩散快速生成室内 3D 高斯场景</a></div>
+    <div class="summary">基于预训练 3DGS 基础模型构建结构化全场景 Gaussian 编码器，实现场景级（而非单物体级）高保真 3D 高斯生成的快速扩散采样。场景级 3D 生成的质量与速度 balance 又往前推了一步，对具身仿真资产生产有直接价值。</div>
+    <div class="tags"><span class="tag">3D 生成</span><span class="tag">Gaussian Splatting</span><span class="tag">Diffusion</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.02444 · cs.CV</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02444">What if…? 从视频出发对物理交互做干预式重模拟</a></div>
+    <div class="summary">人类能在脑中倒带物理场景并想象不同结局；本文端到端地在视频域直接生成"替代物理结果"与新视角，无需测试时 3D 重建或外部模拟器。可控视频生成从"控制运动"迈向"干预因果"，是通往可交互世界模型的关键一步。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">物理模拟</span><span class="tag">世界模型</span></div>
+  </div>
+</div>
+
+<!-- ================= 开源与工具 ================= -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与社区动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 日榜</div>
+    <div class="title"><a href="https://github.com/elementalsouls/Claude-BugHunter">Claude-BugHunter 单日 +1.6k stars，Agent 安全工具链爆发</a></div>
+    <div class="summary">今日 GitHub 日榜被 Agent 相关项目屠榜：Claude-BugHunter（+1,595）、obra/superpowers（+973，Agent 技能框架）、mvanhorn/last30days-skill（+693）、google-labs-code/stitch-skills（+400）、cursor/plugins（+232）。「Skills/插件」正在成为 Agent 生态的标准扩展单元，安全审计类工具需求随 Agent 落地同步激增。</div>
+    <div class="tags"><span class="tag hot">Agent 工具链</span><span class="tag">Skills 生态</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 日榜</div>
+    <div class="title"><a href="https://github.com/jingyaogong/minimind">minimind 持续上榜（+557）：从零训练超小语言模型</a></div>
+    <div class="summary">中文社区明星项目，3 块钱 2 小时从零训练 26M 小模型的教学级仓库持续高热，反映"理解 LLM  internals"的学习需求依然旺盛。同期 firecrawl（+839）作为 AI 数据采集基础设施稳定吸星。</div>
+    <div class="tags"><span class="tag">LLM 教学</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily · 高赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.01153">Visual In-Context RL：通用预训练回归器实现视觉上下文强化学习（+15 赞）</a></div>
+    <div class="summary">游戏与具身控制等交互式视觉环境需要高维观测上的长程决策，逐任务训练策略代价高昂。In-context RL 免去了逐任务训练，本文用通用预训练回归器将其实现推进到视觉域，是 HF 日榜今日最高赞论文。</div>
+    <div class="tags"><span class="tag">In-context RL</span><span class="tag">具身</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.00750">Agentic Group Evolution：多智能体同行评审驱动前沿科学发现（+11 赞）</a></div>
+    <div class="summary">每个 agent 既提成果又评审他人成果，一项提议须通过机器检查加三位盲审 agent 才能存活。把学术同行评审机制搬进多智能体系统，为"AI 自动做科研"提供了质量控制的制度设计样本。</div>
+    <div class="tags"><span class="tag">AI4Science</span><span class="tag">多智能体</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的信号非常集中：具身智能正在同时经历「政策定价」与「资本定价」。出口管制把足式机器人抬进了战略物资的行列，而智元 600 亿估值、不到两月两轮融资说明资本并未因管制却步，反而在抢 Pre-IPO 船票。技术侧的暗线同样清晰：世界模型正在从"生成好看视频"转向"可干预、可训练策略的模拟器"——小米开源多视角编辑、CohereWorld 的 RL 一致性后训练、WASD 的 agent-steer-WAM 接口，三件事指向同一个终局：世界模型即训练场。大模型侧，"苦涩教训"蔓延到 agent 脚手架是个值得警惕的范式信号：当 harness 替模型做的决定越多，强模型被束缚得越狠。做框架的人该开始学着"放手"了。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 生成于 2026-12-03 · 数据来源：arXiv / HuggingFace / GitHub / RobotOverflow</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-02T17:03:42.575113+00:00",
+  "generated_at": "2026-12-03T00:05:57.979275+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 121,
+      "count": 122,
       "items": [
+        {
+          "date": "2026-12-03",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261203.html",
+          "overview": "具身智能成为今日绝对主线——中国对高性能足式机器人实施出口许可管制，宇树股价应声下跌；智元被曝完成数十亿元融资、估值超 600 亿元；小米开源首个具身智能通用多视角生成编辑模型 Robotics-U1。学术侧，off-policy LLM 强化学习的稳定性修正、世界动作模型（WAM）的\"写作智能体\"控制接口、以及交互式世界模型的 RL 后训练框架值得关注。GitHub 上 Agent 工具链持续霸榜，「技能（Skills）」生态正在成型。",
+          "digest": "今天的信号非常集中：具身智能正在同时经历「政策定价」与「资本定价」。出口管制把足式机器人抬进了战略物资的行列，而智元 600 亿估值、不到两月两轮融资说明资本并未因管制却步，反而在抢 Pre-IPO 船票。技术侧的暗线同样清晰：世界模型正在从\"生成好看视频\"转向\"可干预、可训练策略的模拟器\"——小米开源多视角编辑、CohereWorld 的 RL 一致性后训练、WASD 的 agent-steer-WAM 接口，三件事指向同一个终局：世界模型即训练场。大模型侧，\"苦涩教训\"蔓延到 agent 脚手架是个值得警惕的范式信号：当 harness 替模型做的决定越多，强模型被束缚得越狠。做框架的人该开始学着\"放手\"了。"
+        },
         {
           "date": "2026-12-02",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261202.html",
