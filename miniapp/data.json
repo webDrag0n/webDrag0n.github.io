@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "10:31",
   "weather": {
-    "main": "21°C Haze",
-    "sub": "今日 21~29°C，湿度 86%，体感 23°C"
+    "main": "26°C Sunny",
+    "sub": "今日 21~29°C，湿度 67%，体感 27°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "10:30",
       "text": "补做：更新 learning/INDEX.md（顺延自 12-02，昨天 429 被杀）——收录 1",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
