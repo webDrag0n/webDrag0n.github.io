@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:05",
   "weather": {
-    "main": "—",
-    "sub": "天气暂时查不到啦 (HTTP Error 500: Internal Server Error)"
+    "main": "21°C Haze",
+    "sub": "今日 21~29°C，湿度 86%，体感 23°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "09:00",
       "text": "补学：DeepSeek V3.2 技术解读（顺延自 12-02，昨天 429 被杀）——DSA 稀疏",
-      "done": false
+      "done": true
     },
     {
       "time": "10:30",
@@ -108,18 +108,18 @@
   ],
   "news": [
     {
-      "title": "消息称智元完成数十亿元融资，估值超 600 亿元",
-      "url": "https://news.pedaily.cn/202612/572660.shtml",
-      "tag": "论文"
-    },
-    {
-      "title": "中国自 12 月 29 日起对高性能足式机器人实施出口许可",
+      "title": "中国对高性能足式机器人实施出口许可，12 月 29 日生效",
       "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
       "tag": "论文"
     },
     {
-      "title": "HF 秋季报告：机器人升至第二大任务，数据集一年增长 15 倍",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "智元被曝完成数十亿元融资，估值超 600 亿元",
+      "url": "https://news.pedaily.cn/202612/572660.shtml",
+      "tag": "论文"
+    },
+    {
+      "title": "小米发布 Xiaomi-Robotics-U1：具身智能首个通用多视角生成与编辑模型",
+      "url": "https://www.ifastdata.com/2026/12/02/%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83xiaomi-robotics-u1/",
       "tag": "论文"
     },
     {
@@ -128,13 +128,13 @@
       "tag": "论文"
     },
     {
-      "title": "地平线余凯回应 BIS 新规：备货 4-6 个月，转向 IP 授权",
-      "url": "https://autonews.gasgoo.com/articles/news/horizon-robotics-yu-kai-responds-to-bis-new-rules-2127785502480465921",
+      "title": "HF 秋季报告：机器人升至 Hub 第二大任务，数据集一年增长 15 倍",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "tag": "论文"
     },
     {
-      "title": "逐际动力 LIMX DAY 2026：推出机器人技能商店",
-      "url": "https://chinacompass.substack.com/p/limx-dynamics-zhang-wei-for-robots",
+      "title": "Stretch 累计自主卸载 5000 万个箱子",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-2-boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
       "tag": "论文"
     }
   ],
