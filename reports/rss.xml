@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:05:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:05:25 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-05</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261205.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261205.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+      <description>数学推理持续刷屏——Claude 19 分钟解出卡了数学家近 70 年的「8 束光立方体」问题，陶哲轩国会演讲预警「当 AI 解开黎曼猜想，人类只剩两个字」；国产阵营密集出牌，MiniMax M4 旗舰模型发布并完成昇腾 950 适配，「国芯训国模」闭环正式跑通；产品层面，豆包推出「AI 同事」进通讯录、走审批，Claude 上线个人理财功能，谷歌发布 Agent Compute Engine。密码学警报持续发酵，OpenAI、谷歌等八巨头就 RSA 风险发出联合警告。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-03</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261203.html</link>

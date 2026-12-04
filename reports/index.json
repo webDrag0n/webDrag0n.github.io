@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-03T00:05:57.979275+00:00",
+  "generated_at": "2026-12-04T17:05:25.488484+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -742,8 +742,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 119,
+      "count": 120,
       "items": [
+        {
+          "date": "2026-12-05",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261205.html",
+          "overview": "数学推理持续刷屏——Claude 19 分钟解出卡了数学家近 70 年的「8 束光立方体」问题，陶哲轩国会演讲预警「当 AI 解开黎曼猜想，人类只剩两个字」；国产阵营密集出牌，MiniMax M4 旗舰模型发布并完成昇腾 950 适配，「国芯训国模」闭环正式跑通；产品层面，豆包推出「AI 同事」进通讯录、走审批，Claude 上线个人理财功能，谷歌发布 Agent Compute Engine。密码学警报持续发酵，OpenAI、谷歌等八巨头就 RSA 风险发出联合警告。",
+          "digest": "12 月 4 日的 AI 叙事被两条主线牵引：一是数学推理的「军备竞赛」——Claude 连续攻克数十年悬案、陶哲轩在国会发出预警，AI 正在从「解题工具」变成「数学共同体」的正式成员，人类数学家的角色被重新定义为「品味与方向感」。二是国产 AI 的「全栈闭环」——MiniMax M4 在昇腾上跑出 3T 开源天花板，「国芯训国模」从口号变为可复用的工程范式。与此同时，八巨头就密码学风险联合预警、Claude Code 密钥泄露、Anthropic 认知影响报告，提醒我们：当 AI 能力指数级跃迁时，安全与治理的「刹车片」也必须同步升级。工具越强大，越需要清醒的使用者。"
+        },
         {
           "date": "2026-12-02",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261202.html",
