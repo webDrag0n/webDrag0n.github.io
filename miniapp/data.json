@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:16",
+  "updated_at": "03:16",
   "weather": {
-    "main": "24°C Cloudy ",
-    "sub": "今日 23~27°C，湿度 78%，体感 24°C"
+    "main": "24°C Patchy rain nearby",
+    "sub": "今日 24~28°C，湿度 85%，体感 26°C"
   },
   "todos": [
     {
@@ -81,7 +81,38 @@
       "done": false
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "title": "8束光照亮立方体！数学家卡了近70年，Claude 19分钟交卷",
+      "url": "https://www.163.com/dy/article/LDB0CLBI0511ABV6.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "陶哲轩国会演讲预警！当AI解开黎曼猜想，人类最后只剩这两个字",
+      "url": "https://www.163.com/dy/article/LDB0G8PD0511ABV6.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "昇腾扛起3T大模型，国产芯上跑出开源「天花板」！MiniMax M4首发实测",
+      "url": "https://www.163.com/dy/article/LD9742PQ0511ABV6.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "中国纯血AI已闭环！「国芯训国模」太火了，国产算力「喂」出超强大脑",
+      "url": "https://www.163.com/dy/article/LDAG81R90511ABV6.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "Claude开始克隆大脑了！三夜造出「数字鼠」，黑客帝国既视感",
+      "url": "https://www.163.com/dy/article/LDA70GDN0511ABV6.html",
+      "tag": "媒体"
+    }
+  ],
   "diary": "今天还没写日记，晚上 23:00 再说～",
   "profile": {
     "groups": [
