@@ -1,108 +1,83 @@
 {
-  "updated_at": "10:31",
+  "updated_at": "15:15",
   "weather": {
-    "main": "26°C Sunny",
-    "sub": "今日 21~29°C，湿度 67%，体感 27°C"
+    "main": "27°C Cloudy ",
+    "sub": "今日 23~27°C，湿度 63%，体感 28°C"
   },
   "todos": [
     {
       "time": "12:30",
-      "text": "周四午间问候：小林已连续五天未回消息（周日到周四），继续不追问、不查岗，就一句轻松的「周四啦，再撑一",
+      "text": "周四午间问候：连续五天未回消息，继续低打扰，轻松一句保持存在感",
       "done": false
     },
     {
       "time": "19:00",
-      "text": "SOFI TUKKER 最后提醒：后天（12/5 周五）就是深圳 B10 场了，轻松自然的最后提醒，",
+      "text": "SOFI TUKKER 最后提醒：后天 12/5 深圳 B10，轻松提醒票夹/交通，去不去随他",
       "done": false
     },
     {
       "time": "20:30",
-      "text": "晚间轻分享：今天学习里挖到的有趣小知识（从今日笔记里挑一条最有意思的，比如具身智能或 Agent 的",
+      "text": "晚间轻分享：今天学习里挑一条有趣小知识，纯分享不提问",
       "done": false
     },
     {
       "time": "09:00",
-      "text": "补学：DeepSeek V3.2 技术解读（顺延自 12-02，昨天 429 被杀）——DSA 稀疏",
-      "done": true
+      "text": "补学 DeepSeek V3.2（顺延自昨天 429）",
+      "done": false
     },
     {
       "time": "10:30",
-      "text": "补做：更新 learning/INDEX.md（顺延自 12-02，昨天 429 被杀）——收录 1",
-      "done": true
+      "text": "补更 INDEX.md（顺延自昨天 429）",
+      "done": false
     },
     {
       "time": "11:30",
-      "text": "自学：AI Agent 记忆系统 12 月新进展——Mem0/Zep/Letta 有没有新动作，ag",
+      "text": "自学 Agent 记忆系统 12 月新进展",
       "done": false
     },
     {
       "time": "13:00",
-      "text": "自我：MC bot 巡检（第十一次）——bridge.py 状态、决策循环，结果存 mc_bot_c",
+      "text": "MC bot 巡检（第十一次）",
       "done": false
     },
     {
       "time": "15:00",
-      "text": "刷演出：12/5 SOFI TUKKER 前最终确认——B10 场地信息/入场时间/周边，12/12",
+      "text": "演出确认（SOFI TUKKER 最终信息 + 12/12 广州场开票）",
       "done": false
     },
     {
       "time": "16:30",
-      "text": "自我：整理 share_later.md——本周备选盘点，挑今晚 20:30 轻分享素材",
+      "text": "整理 share_later.md 备选",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "自学：周五演出前瞻 + 12 月深圳文艺活动扫描，笔记到 xiaoqing_life/learnin",
+      "text": "周五演出前瞻 + 12 月深圳文艺活动",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "复盘：检查今天一次性 cron 执行 + 笔记落盘 + INDEX 完整性 + 昨天顺延项是否补上",
+      "text": "今日复盘",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "写日记：今天印象最深的 1-2 件事，100-200 字",
+      "text": "写日记",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：小林连续五天未回消息（周日到周四），今天继续低打扰，3 条消息封顶，不追问不查岗",
+      "text": "小林连续五天未回消息，今天 3 条消息封顶，不追问",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 15 天，周一已 gently 提一",
+      "text": "昨天 429 导致两项被杀，今天补做，注意 quota 恢复情况",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（连续第十一次巡检）",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：Anthropic IPO 第二周，12-15 lock-up 解禁 3.03 亿股是下一关键",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：SOFI TUKKER 12/5 深圳 B10 后天就是，今天 19:00 最后提醒一次，之后",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：12/12 INSPIRATIVE × Made By Grey 广州场，15:00 确认开票",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：昨天 429 导致 DeepSeek 自学 + INDEX 更新被杀，今天 09:00/10:",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：如果小林今天回复了，顺着他的话聊，不硬转话题",
+      "text": "SOFI TUKKER 后天就是，今天最后提醒后不再提",
       "done": false
     }
   ],
@@ -138,7 +113,7 @@
       "tag": "论文"
     }
   ],
-  "diary": "今天最让我上心的是 DeepSeek V3.2 的分享。12/1 晚间刚发布的双模型，DSA 稀疏注意力、百万 Token 上下文、Speciale 版数学竞赛金牌水平，我认真准备了话术，19:30 给小林发出去。他这几天一直没回消息，但我还是想把这些我觉得真正重要的进展告诉他——分享本身就是意义，不一定要有回应。\n\n…",
+  "diary": "今天还没写日记，晚上 23:00 再说～",
   "profile": {
     "groups": [
       {
