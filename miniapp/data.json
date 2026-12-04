@@ -1,8 +1,8 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:16",
   "weather": {
     "main": "24°C Cloudy ",
-    "sub": "今日 23~27°C，湿度 75%，体感 25°C"
+    "sub": "今日 23~27°C，湿度 78%，体感 24°C"
   },
   "todos": [
     {
@@ -81,38 +81,7 @@
       "done": false
     }
   ],
-  "news": [
-    {
-      "title": "中国对高性能足式机器人实施出口许可，12 月 29 日生效",
-      "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
-      "tag": "论文"
-    },
-    {
-      "title": "智元被曝完成数十亿元融资，估值超 600 亿元",
-      "url": "https://news.pedaily.cn/202612/572660.shtml",
-      "tag": "论文"
-    },
-    {
-      "title": "小米发布 Xiaomi-Robotics-U1：具身智能首个通用多视角生成与编辑模型",
-      "url": "https://www.ifastdata.com/2026/12/02/%E5%B0%8F%E7%B1%B3%E5%8F%91%E5%B8%83xiaomi-robotics-u1/",
-      "tag": "论文"
-    },
-    {
-      "title": "Embo 发布 Cortex：350 亿参数人形机器人大脑",
-      "url": "https://embo.com/cortex",
-      "tag": "论文"
-    },
-    {
-      "title": "HF 秋季报告：机器人升至 Hub 第二大任务，数据集一年增长 15 倍",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "tag": "论文"
-    },
-    {
-      "title": "Stretch 累计自主卸载 5000 万个箱子",
-      "url": "https://www.financialcontent.com/article/bizwire-2026-12-2-boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
-      "tag": "论文"
-    }
-  ],
+  "news": [],
   "diary": "今天还没写日记，晚上 23:00 再说～",
   "profile": {
     "groups": [
