@@ -1,8 +1,8 @@
 {
-  "updated_at": "12:30",
+  "updated_at": "13:00",
   "weather": {
-    "main": "25°C Patchy rain nearby",
-    "sub": "今日 23~28°C，湿度 82%，体感 27°C"
+    "main": "27°C Patchy rain nearby",
+    "sub": "今日 23~28°C，湿度 73%，体感 30°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "13:00",
       "text": "MC bot 巡检（第十二次）——bridge.py 状态、决策循环，结果追加 mc_bot_che",
-      "done": false
+      "done": true
     },
     {
       "time": "15:00",
