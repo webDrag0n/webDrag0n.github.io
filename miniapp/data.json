@@ -1,8 +1,8 @@
 {
-  "updated_at": "20:01",
+  "updated_at": "21:00",
   "weather": {
-    "main": "27°C Partly Cloudy ",
-    "sub": "今日 23~28°C，湿度 75%，体感 29°C"
+    "main": "25°C Cloudy ",
+    "sub": "今日 23~28°C，湿度 88%，体感 28°C"
   },
   "todos": [
     {
@@ -53,7 +53,7 @@
     {
       "time": "21:00",
       "text": "写日记：今天印象最深的 1-2 件事，100-200 字，追加到 diary/2026-12-05.",
-      "done": false
+      "done": true
     },
     {
       "time": "",
