@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "24°C Partly Cloudy ",
-    "sub": "今日 23~28°C，湿度 91%，体感 28°C"
+    "main": "24°C Cloudy ",
+    "sub": "今日 24~28°C，湿度 94%，体感 27°C"
   },
   "todos": [
     {
@@ -83,33 +83,33 @@
   ],
   "news": [
     {
-      "title": "8束光照亮立方体！数学家卡了近70年，Claude 19分钟交卷",
-      "url": "https://www.163.com/dy/article/LDB0CLBI0511ABV6.html",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
       "tag": "媒体"
     },
     {
-      "title": "陶哲轩国会演讲预警！当AI解开黎曼猜想，人类最后只剩这两个字",
-      "url": "https://www.163.com/dy/article/LDB0G8PD0511ABV6.html",
+      "title": "刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了",
+      "url": "https://www.163.com/dy/article/LDD8Q7DI0511AQHO.html",
       "tag": "媒体"
     },
     {
-      "title": "昇腾扛起3T大模型，国产芯上跑出开源「天花板」！MiniMax M4首发实测",
-      "url": "https://www.163.com/dy/article/LD9742PQ0511ABV6.html",
+      "title": "刚刚，谷歌隐藏版Gemini 4 攻破菲奖级数论难题！261页论文通过Lean验证",
+      "url": "https://www.163.com/dy/article/LDD76MTU0511ABV6.html",
       "tag": "媒体"
     },
     {
-      "title": "中国纯血AI已闭环！「国芯训国模」太火了，国产算力「喂」出超强大脑",
-      "url": "https://www.163.com/dy/article/LDAG81R90511ABV6.html",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
       "tag": "媒体"
     },
     {
-      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
       "tag": "媒体"
     },
     {
-      "title": "Claude开始克隆大脑了！三夜造出「数字鼠」，黑客帝国既视感",
-      "url": "https://www.163.com/dy/article/LDA70GDN0511ABV6.html",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
       "tag": "媒体"
     }
   ],
