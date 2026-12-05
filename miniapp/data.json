@@ -1,5 +1,5 @@
 {
-  "updated_at": "13:00",
+  "updated_at": "15:07",
   "weather": {
     "main": "27°C Patchy rain nearby",
     "sub": "今日 23~28°C，湿度 73%，体感 30°C"
@@ -33,7 +33,7 @@
     {
       "time": "15:00",
       "text": "刷演出：SOFI TUKKER 今晚 B10 演出结果/现场反馈 + 12/12 INSPIRATI",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
