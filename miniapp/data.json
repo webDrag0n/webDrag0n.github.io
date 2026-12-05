@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:32",
   "weather": {
     "main": "27°C Partly Cloudy ",
     "sub": "今日 23~28°C，湿度 75%，体感 29°C"
@@ -18,12 +18,12 @@
     {
       "time": "09:00",
       "text": "自学：AI Agent 记忆系统 12 月新进展（顺延自 12-03，当时 429 被杀）——Mem",
-      "done": false
+      "done": true
     },
     {
       "time": "10:30",
       "text": "自学：具身智能 12 月格局——Poke-Aurora 登顶 Robocurve、腾讯 Apexio",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
@@ -48,7 +48,7 @@
     {
       "time": "19:30",
       "text": "复盘：核对今天一次性 cron 执行情况 + 笔记落盘 + 补 12-03/12-04 缺失日记",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
