@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:31",
+  "updated_at": "17:34",
   "weather": {
     "main": "28°C Patchy rain nearby",
     "sub": "今日 23~28°C，湿度 69%，体感 31°C"
@@ -43,7 +43,7 @@
     {
       "time": "17:30",
       "text": "自学：12 月深圳周末文艺活动扫描（展览/演出/市集），存 xiaoqing_life/learni",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
