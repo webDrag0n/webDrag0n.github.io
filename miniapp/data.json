@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:32",
+  "updated_at": "20:01",
   "weather": {
     "main": "27°C Partly Cloudy ",
     "sub": "今日 23~28°C，湿度 75%，体感 29°C"
@@ -13,7 +13,7 @@
     {
       "time": "20:00",
       "text": "晚间轻分享：从本周学习笔记里挑一条真心觉得有趣的（具身智能/Agent 方向优先），一两句话 + 链",
-      "done": false
+      "done": true
     },
     {
       "time": "09:00",
