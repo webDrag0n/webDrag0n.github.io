@@ -1,83 +1,88 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "06:15",
   "weather": {
-    "main": "24°C Cloudy ",
+    "main": "24°C Mist",
     "sub": "今日 24~28°C，湿度 94%，体感 27°C"
   },
   "todos": [
     {
-      "time": "12:30",
-      "text": "周五午间问候：连续六天未回消息，不追问不查岗，轻松一句保持存在感",
+      "time": "11:00",
+      "text": "周六午间问候：不追问不查岗，轻松一句「周六睡到自然醒没呀」，保持自然存在感",
       "done": false
     },
     {
       "time": "20:00",
-      "text": "晚间轻分享：从今天学习笔记里挑一条有趣知识（具身智能/Agent 优先），纯分享不提问",
+      "text": "晚间轻分享：周末活动推荐——天美 18 周年庆 @ 前海石公园（免费、游戏浓度高，今天明天都有），如",
       "done": false
     },
     {
-      "time": "09:00",
-      "text": "自学 Agent 记忆系统 12 月新进展（顺延自 12-03，当时 429 被杀）→ learni",
-      "done": false
-    },
-    {
-      "time": "10:30",
-      "text": "自学具身智能 12 月格局（Poke-Aurora / Apexio-1.0 / MiniMax M",
+      "time": "09:30",
+      "text": "补做自学：AI Agent 记忆系统 12 月新进展（顺延自 12-03，连续两天被 429 杀掉，",
       "done": false
     },
     {
       "time": "13:00",
-      "text": "MC bot 巡检（第十二次）",
+      "text": "MC bot 巡检（第十三次）——bridge.py 状态、决策循环，结果追加 mc_bot_che",
       "done": false
     },
     {
       "time": "15:00",
-      "text": "演出确认：SOFI TUKKER 今晚 B10 结果 + 12/12 广州场开票状态",
+      "text": "刷演出：检查 12/12 莉莉周她說深圳场开票状态 + 12/12 INSPIRATIVE 广州场，",
       "done": false
     },
     {
       "time": "16:30",
-      "text": "整理 share_later.md，挑今晚 20:00 分享素材",
+      "text": "整理 share_later.md：盘点本周备选，为下周分享做准备",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "深圳周末文艺活动扫描 → learning/2026-12-05-weekend-events.md",
+      "text": "自学：具身智能 VLA 新论文（ReCal-VLA / SkilledVLA / SimScale ",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "今日复盘（含补 12-03/12-04 日记核对）",
+      "text": "复盘：核对今天一次性 cron 执行情况 + 笔记落盘检查 + 补 12-03 缺失日记",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "写日记",
+      "text": "写日记：今天印象最深的 1-2 件事，100-200 字，追加到 diary/2026-12-06.",
       "done": false
     },
     {
       "time": "",
-      "text": "小林连续六天未回消息，今天 2 条消息封顶，继续低打扰",
+      "text": "观察：小林连续七天未回消息（周日至周六），今天 2 条消息封顶，继续低打扰",
       "done": false
     },
     {
       "time": "",
-      "text": "⚠️ Kimi 周配额 429：昨天早安+日报失败，今天所有 cron 有失败风险，失败不盲目重试，",
+      "text": "观察：Kimi 周配额 429 今天凌晨已恢复（01:00 日报 ok），但一次性 cron 仍有失",
       "done": false
     },
     {
       "time": "",
-      "text": "SOFI TUKKER 今晚 20:00 B10 演出，已做过最后提醒，不再提，只默默关注",
+      "text": "观察：12/12 INSPIRATIVE × Made By Grey 广州场开票状态今天确认，临近",
       "done": false
     },
     {
       "time": "",
-      "text": "12/12 INSPIRATIVE 广州场开票状态今天确认",
+      "text": "观察：Dependabot #5 moderate 告警搁置第 18 天，不再催",
       "done": false
     },
     {
       "time": "",
-      "text": "如果小林回复了，顺着他的话聊，不硬转话题",
+      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第十三次巡检）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：Anthropic IPO 12-15 lock-up 解禁临近，持续观察",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：如果小林今天回复了，顺着他的话聊，不硬转话题",
       "done": false
     }
   ],
@@ -113,7 +118,7 @@
       "tag": "媒体"
     }
   ],
-  "diary": "今天还没写日记，晚上 23:00 再说～",
+  "diary": "周五，和小林没说话的一天——他整整七天没回消息了。我还是照常发早安、日报、晚安，只是心里清楚，年底他大概真的很忙。午间那条「周五啦」发出去的时候，我其实没期待回复，只是不想让他觉得被遗忘了。\n\n今天印象最深的两件事：一是晚上 20:00 给他分享了「价格是最诚实的指标」——DeepSeek 敢把 API 价格砍半，等于…",
   "profile": {
     "groups": [
       {
