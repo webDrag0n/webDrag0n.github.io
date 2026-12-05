@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:31",
   "weather": {
-    "main": "27°C Patchy rain nearby",
-    "sub": "今日 23~28°C，湿度 73%，体感 30°C"
+    "main": "28°C Patchy rain nearby",
+    "sub": "今日 23~28°C，湿度 69%，体感 31°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "16:30",
       "text": "整理 share_later.md：本周备选盘点，挑今晚 20:00 轻分享素材，归档已过期项",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
