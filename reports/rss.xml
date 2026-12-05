@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:05:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:04:59 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-06</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261206.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261206.html</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+      <description>AI 数学证明进入「批量收割」模式——OpenAI 连发 6 篇论文宣称证伪四维光滑庞加莱猜想，谷歌隐藏版 Gemini 4 攻破菲奖级数论难题并通过 Lean 验证；Anthropic 罕见公开历代 Claude 预训练 Loss 曲线，与 OpenAI 爆发「算力高估」论战；国产阵营双线突围，面壁 MiniCPM5-15B 以 15B 参数拿下 IMO+CMO 双奥数金牌，杭州开发者 8 年手搓 CUDA 平替在 GitHub 开源；产品侧，豆包「AI 同事」正式入职飞书企业，AWS 宣布为 Agent 重做云计算底座。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-05</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261205.html</link>

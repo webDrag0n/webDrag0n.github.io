@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2026年12月5日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px; padding: 2px 10px; border-radius: 12px;
+    background: var(--tag-bg); color: var(--tag-text);
+  }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .insights {
+    background: var(--card-bg); border-radius: 12px; padding: 24px;
+    margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center; font-size: 12px; color: #b2bec3;
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2026年12月5日 · 星期六</div>
+  <div class="subtitle">聚合量子位 / 新智元 / 机器之心 / 极客公园 / 智东西 / InfoQ / 36氪 等来源</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>AI 数学证明进入「批量收割」模式——OpenAI 连发 6 篇论文宣称证伪四维光滑庞加莱猜想，谷歌隐藏版 Gemini 4 攻破菲奖级数论难题并通过 Lean 验证；Anthropic 罕见公开历代 Claude 预训练 Loss 曲线，与 OpenAI 爆发「算力高估」论战；国产阵营双线突围，面壁 MiniCPM5-15B 以 15B 参数拿下 IMO+CMO 双奥数金牌，杭州开发者 8 年手搓 CUDA 平替在 GitHub 开源；产品侧，豆包「AI 同事」正式入职飞书企业，AWS 宣布为 Agent 重做云计算底座。</p>
+</div>
+
+<!-- 大模型与研究 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与基础研究</div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515507.html">刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！</a></div>
+    <div class="summary">OpenAI 在 GitHub 连发 6 篇论文，用两条独立数学路线证伪四维光滑庞加莱猜想，并给出无穷多反例的 Lean 形式化证明。操刀者是一个尚未公开名称的内部模型——继三维庞加莱猜想之后，低维拓扑学的又一座高峰被 AI 标记。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">OpenAI</span><span class="tag">数学证明</span><span class="tag">Lean</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDD8Q7DI0511AQHO.html">刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了</a></div>
+    <div class="summary">从三维到四维，从拓扑到光滑，庞加莱猜想的最后空白被填补。机器之心梳理了 6 篇论文的技术脉络：AI 不仅给出反例，还自建了可供计算机逐步检验的形式化证明体系。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">OpenAI</span><span class="tag">庞加莱猜想</span><span class="tag">AI4Math</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDD76MTU0511ABV6.html">刚刚，谷歌隐藏版Gemini 4 攻破菲奖级数论难题！261页论文通过Lean验证</a></div>
+    <div class="summary">谷歌一款未公开的 Gemini 4 隐藏版本攻克菲奖级数论难题，261 页证明全部通过 Lean 形式化验证。头部实验室的「内部模型」正在形成一个远超公开旗舰的能力梯队。</div>
+    <div class="tags"><span class="tag">Google</span><span class="tag">Gemini 4</span><span class="tag">数论</span><span class="tag">Lean验证</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515539.html">Claude预训练loss曲线公开！烧掉的算力远低预期</a></div>
+    <div class="summary">Anthropic 联合创始人、Scaling Law 奠基人 Jared Kaplan 公开历代 Claude（含未发布内部模型）的预训练 Loss 曲线，与 OpenAI 首席科学家 Jakub Pachocki 隔空论战：外界严重高估了最强模型的训练算力，给 Scaling 设错红线可能把行业推向更危险的路线。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">Anthropic</span><span class="tag">Scaling Law</span><span class="tag">OpenAI</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515552.html">DeepSeek爆改成循环Transformer！4张GPU就能循环8轮</a></div>
+    <div class="summary">UCSD、清华、南大等团队把 DeepSeek V4.1-Flash 的 18 层编码器改造成 Loop Transformer，循环 8 轮后单 token 全局 KV 占用降至 1/36.8，4 张 GB200 可并发承载 38 个 128K 请求，峰值吞吐达传统方案 3.6 倍——不增参数，只改循环。</div>
+    <div class="tags"><span class="tag">DeepSeek</span><span class="tag">Loop Transformer</span><span class="tag">推理优化</span><span class="tag">KV Cache</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515458.html">刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑</a></div>
+    <div class="summary">面壁智能 MiniCPM5-15B-A2.5B 以 15B 总参、2.5B 激活的稀疏 MoE 架构，在 CMO 拿到 123/126 分（仅次人类唯一满分选手），IMO 得分超过金牌线，端侧数学推理正式跨过「金牌门槛」。</div>
+    <div class="tags"><span class="tag">面壁智能</span><span class="tag">MiniCPM</span><span class="tag">奥数</span><span class="tag">端侧模型</span></div>
+  </div>
+</div>
+
+<!-- 行业与商业 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">💼</span>行业与商业</div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515097.html">屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了</a></div>
+    <div class="summary">杭州开发者历时 8 年、近 8000 次提交、60 万行代码，在 GitHub 开源兼容 CUDA 的 KUDA 框架，英伟达、高通、博通 GPU 原生通用，实测大模型推理速度反超官方 TensorRT Edge-LLM 近 50%。CUDA 护城河出现第一道实质性裂缝。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">CUDA</span><span class="tag">英伟达</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515393.html">Claude之父：黄仁勋是个贪婪的人</a></div>
+    <div class="summary">黄仁勋复职之际，《华盛顿邮报》翻出旧账：Anthropic CEO Dario Amodei 曾在全员会上直斥黄仁勋「贪婪」。从离线写稿到每两周一场「Vision Quest」，Dario 的「不合群」恰是 Anthropic 在安全路线上与算力巨头保持距离的注脚。</div>
+    <div class="tags"><span class="tag">Anthropic</span><span class="tag">Dario Amodei</span><span class="tag">黄仁勋</span><span class="tag">AI安全</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq">再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意</a></div>
+    <div class="summary">连以内存安全著称的 Rust 也兜不住 AI 时代的漏洞洪流，大厂纷纷把 AI 漏洞修复做成对外产品。安全叙事正在从「语言层面防御」转向「AI 自动修复」的新生意。</div>
+    <div class="tags"><span class="tag">Rust</span><span class="tag">AI安全</span><span class="tag">漏洞修复</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN">连评判 AI 的 AI 都不可靠！如何将"天生不确定"的大模型装进金融级生产系统？</a></div>
+    <div class="summary">当连「评判 AI 的 AI」都不可靠，金融级系统如何驯服大模型的非确定性？文章给出评估、事实溯源与发布门禁的组合方案，为可疑活动报告生成等高危场景提供工程范式。</div>
+    <div class="tags"><span class="tag">金融AI</span><span class="tag">大模型评估</span><span class="tag">生产系统</span></div>
+  </div>
+</div>
+
+<!-- 产品与应用 -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🚀</span>产品与应用</div>
+
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="http://www.geekpark.net/news/374935">豆包工作 AI 同事发布：Agent 进企业，换了一种方式</a></div>
+    <div class="summary">豆包「AI 同事」正式向飞书企业客户全量开放：AI 拥有工牌、部门和直属上级，入职需管理员审批，已入职元气森林、韵达、名创优品、博世中国等千余家企业。国内首个拥有独立身份的团队智能体，把 Agent 从「个人工具」变成「组织成员」。</div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">豆包</span><span class="tag">AI同事</span><span class="tag">飞书</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="http://www.geekpark.net/news/374937">20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云</a></div>
+    <div class="summary">re:Invent 2026 上，AWS 把从开发工具、数据库到模型推理、安全治理的整个技术栈重做了一遍——核心判断是：过去 20 年围绕人类开发者建立的云体系，如今的主语已经变成 Agent。云计算的「 Agent 原生」改造正式开始。</div>
+    <div class="tags"><span class="tag">AWS</span><span class="tag">Agent</span><span class="tag">云计算</span><span class="tag">re:Invent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ</div>
+    <div class="title"><a href="https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh">Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用</a></div>
+    <div class="summary">Anthropic 为 Claude Code 推出实验性 Code Mode：模型不再逐个发起工具调用，而是编写 JavaScript 统一编排 Bash、读取、编辑等操作，显著降低复杂任务的往返延迟与 token 消耗。</div>
+    <div class="tags"><span class="tag">Claude Code</span><span class="tag">Code Mode</span><span class="tag">AI编程</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">智东西</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDCE14O1051180F7.html">8B模型，11项视觉能力超GPT-6 Astra，化身看猫神器</a></div>
+    <div class="summary">一款仅 8B 参数的视觉模型在 11 项视觉能力上超越 GPT-6 Astra，从「看猫神器」到工业质检，小参数视觉模型正在证明：垂直场景的深度优化可以击穿大模型的规模优势。</div>
+    <div class="tags"><span class="tag">视觉模型</span><span class="tag">8B</span><span class="tag">GPT-6 Astra</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515122.html">给机器人算时薪、给skill建工厂，逐际动力又爆非共识了</a></div>
+    <div class="summary">逐际动力创始人张巍在 LIMX DAY 抛出两个非共识：机器人能力越强未必越值钱，具身智能的本质不是 AI 产业而是制造业。给机器人算时薪、给技能建工厂，人形机器人的估值逻辑正在被重写。</div>
+    <div class="tags"><span class="tag">逐际动力</span><span class="tag">具身智能</span><span class="tag">人形机器人</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">极客公园</div>
+    <div class="title"><a href="http://www.geekpark.net/news/374938">刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27</a></div>
+    <div class="summary">当 AI 几分钟就能生成以假乱真的视频，相机还有存在的必要吗？影石刘靖康与 Tim 的对话给出新视角：影像的价值正从「给人看」转向「给 AI 理解物理世界」，空间影像将成为 Agent 的上下文基础设施。</div>
+    <div class="tags"><span class="tag">影石</span><span class="tag">空间影像</span><span class="tag">AI影像</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>12 月 5 日的 AI 叙事有三条暗线值得并读。第一条是「数学证明的工业化」：OpenAI 用 6 篇论文证伪四维光滑庞加莱猜想，谷歌隐藏版 Gemini 4 攻破菲奖级数论难题，Lean 形式化验证成为标配——AI 不再解单题，而是在批量改写数学共同体的工作流。第二条是「算力叙事的祛魅」：Anthropic 公开预训练 Loss 曲线，直言外界高估了最强模型的算力消耗，Scaling Law 奠基人开始给 Scaling 踩刹车，这对所有囤积 GPU 的玩家都是一次预期管理。第三条是「CUDA 神话的松动」：杭州开发者 8 年手搓的 KUDA 在 GitHub 开源，实测反超 TensorRT 近 50%，国产算力生态第一次在软件层看到替代路径。三条线交汇处的信号很明确：当能力、算力、生态的稀缺性同时被稀释，AI 竞争的焦点正在从「拥有什么」转向「如何编排」。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-06 生成</p>
+</div>
+
+</div>
+</body>
+</html>
