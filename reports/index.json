@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-05T17:04:59.201965+00:00",
+  "generated_at": "2026-12-06T00:02:21.743364+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 122,
+      "count": 123,
       "items": [
+        {
+          "date": "2026-12-06",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261206.html",
+          "overview": "本期焦点集中在「Agent 化」的全面渗透：Agentic Geometric Perception 用智能体范式重做几何感知并以 77 赞登顶 HuggingFace 日榜；PrismGuard 提出面向工具调用 Agent 的有状态运行时防护；Lumine 2 在单张 RTX 5090 上实时通关 3A 大作。世界模型与视频生成持续升温——ABot-World-0.5 强调物理因果链的可靠性，AnyFlow 2.0 刷新视频扩散蒸馏的多样性保持。机器人赛道方面，智元双足 A3 Ultra 与轮式 G2 进入三菱地所东京总部实测，Agility Robotics 完成 4.65 亿美元 SPAC 合并，行业商业化节奏明显加快。",
+          "digest": "今天的日报有一条清晰的主线：AI 正在从「单点能力」走向「系统化的自主」。学术侧，Agentic Geometric Perception 把智能体范式引入几何感知并登顶 HuggingFace 日榜，PrismGuard 则为工具调用 Agent 补上运行时安全这块关键拼图——一个管「更自主」，一个管「自主得安全」，恰好构成同一枚硬币的两面。世界模型赛道也在换挡：ABot-World-0.5 把评价标准从视觉逼真转向物理因果可靠，SpecWAM 则用投机解码把世界动作模型推进实时区间，一「质」一「速」都在为机器人落地铺路。产业侧的呼应更为直接：智元双足+轮式机器人进入三菱地所东京总部实测，Agility 完成 4.65 亿美元 SPAC 合并，OpenAI 新一轮首批交割 110 亿美元——资本、场景、技术三条曲线在这个冬天罕见地同步上扬。值得关注的是，当发布预期被资本市场提前定价（Rainbow Robotics 一个月涨 72% 后急跌 12.6%），行业的每一次技术发布都不再只是技术事件。对研究者而言，Agent 安全与物理可靠性是当下投入产出比最高的两个方向；对从业者而言，数据资产（如免穿戴人体动作采集）正在成为比模型本身更稀缺的护城河。"
+        },
         {
           "date": "2026-12-03",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261203.html",

@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:04:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:02:21 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-06</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261206.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261206.html</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+      <description>本期焦点集中在「Agent 化」的全面渗透：Agentic Geometric Perception 用智能体范式重做几何感知并以 77 赞登顶 HuggingFace 日榜；PrismGuard 提出面向工具调用 Agent 的有状态运行时防护；Lumine 2 在单张 RTX 5090 上实时通关 3A 大作。世界模型与视频生成持续升温——ABot-World-0.5 强调物理因果链的可靠性，AnyFlow 2.0 刷新视频扩散蒸馏的多样性保持。机器人赛道方面，智元双足 A3 Ultra 与轮式 G2 进入三菱地所东京总部实测，Agility Robotics 完成 4.65 亿美元 SP</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-06</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261206.html</link>

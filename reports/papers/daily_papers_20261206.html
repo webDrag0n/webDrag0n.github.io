@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 领域每日精选 — 2026-12-06</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .comment {
+    font-size: 13px;
+    color: var(--text);
+    background: #f1f7fd;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+  }
+  .card .comment::before { content: "💬 "; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 领域每日精选</h1>
+  <div class="date">2026 年 12 月 6 日 · 星期日</div>
+  <div class="subtitle">论文 · 开源 · 具身智能 · 行业动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>本期焦点集中在「Agent 化」的全面渗透：Agentic Geometric Perception 用智能体范式重做几何感知并以 77 赞登顶 HuggingFace 日榜；PrismGuard 提出面向工具调用 Agent 的有状态运行时防护；Lumine 2 在单张 RTX 5090 上实时通关 3A 大作。世界模型与视频生成持续升温——ABot-World-0.5 强调物理因果链的可靠性，AnyFlow 2.0 刷新视频扩散蒸馏的多样性保持。机器人赛道方面，智元双足 A3 Ultra 与轮式 G2 进入三菱地所东京总部实测，Agility Robotics 完成 4.65 亿美元 SPAC 合并，行业商业化节奏明显加快。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>头条热点</div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · HuggingFace 日榜第一（77 赞）</div>
+    <div class="card" style="background:transparent; border:none; box-shadow:none; padding:0; margin:0;">
+      <div class="title"><a href="https://arxiv.org/abs/2612.06322">Agentic Geometric Perception</a></div>
+      <div class="summary">将 Agent 范式引入几何感知：智能体动态组合工具、检查中间结果、自适应调整策略，从野外拍摄的图像与视频中恢复 3D 结构与运动，突破了传统前馈/优化方法「推理流程预先固定」的局限。</div>
+      <div class="comment">几何感知是 3D 视觉的底座，把它交给 Agent 自由编排工具，意味着感知系统第一次具备了「遇到意外输入时自己想办法」的能力——这条路线值得持续跟踪。</div>
+      <div class="tags"><span class="tag hot">Agent</span><span class="tag">3D 视觉</span><span class="tag">cs.CV</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · 世界模型</div>
+    <div class="card" style="background:transparent; border:none; box-shadow:none; padding:0; margin:0;">
+      <div class="title"><a href="https://arxiv.org/abs/2612.05986">ABot-World-0.5: Reliable Physical Intelligence via Scaling</a></div>
+      <div class="summary">交互式世界模型的下一个前沿不是视觉逼真，而是「物理后果可依赖」：以不间断的因果链（Chain of Causation）保证每个动作都真实改变场景状态，并通过规模化训练实现可靠物理智能。</div>
+      <div class="comment">从「看起来真」转向「算得准」，世界模型的评价标准正在被重写。物理因果一致性正是机器人落地最缺的那块拼图。</div>
+      <div class="tags"><span class="tag hot">世界模型</span><span class="tag">物理智能</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · 机器人落地</div>
+    <div class="card" style="background:transparent; border:none; box-shadow:none; padding:0; margin:0;">
+      <div class="source">Robot Overflow · Interesting Engineering · 2026-12-04</div>
+      <div class="title"><a href="https://interestingengineering.com/ai-robotics/agibot-humanoids-take-on-office-duties">三菱地所在东京总部测试智元 A3 Ultra 与 G2</a></div>
+      <div class="summary">三菱地所自 11 月 16 日起在东京总部测试智元的双足 A3 Ultra 和轮式 G2，承担搬运和送件工作，测试持续到 2027 年 2 月下旬，之后可能扩展到仓库场景。</div>
+      <div class="comment">中国具身智能公司进入日本顶级商业地产的总部大楼做真实业务测试，这是「出海验证」的标志性一步——双足+轮式混编部署的策略也很务实。</div>
+      <div class="tags"><span class="tag hot">具身智能</span><span class="tag">智元机器人</span><span class="tag">商业化</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>论文精选</div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · HuggingFace 日榜（34 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06310">Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing</a></div>
+    <div class="summary">现代视频编辑模型建立在预训练视频生成模型之上，继承了其巨大的计算开销。本文利用源视频与目标视频之间的非对称性，将编辑过程拆解加速，显著降低推理成本。</div>
+    <div class="comment">视频编辑的推理成本一直是商用落地的拦路虎，「分而治之」的非对称利用思路简单有效，工程价值很高。</div>
+    <div class="tags"><span class="tag">视频编辑</span><span class="tag">扩散模型</span><span class="tag">推理加速</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · HuggingFace 日榜（49 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05524">AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression</a></div>
+    <div class="summary">单阶段视频扩散蒸馏框架，提出分布式轨迹回归（DTR）：让轨迹监督与分布监督作用于同一状态，解决此前联合蒸馏中多样性丢失的问题，在少步生成下同时保持教师模型的动态与多样性。</div>
+    <div class="comment">少步蒸馏最大的痛点就是「越蒸越平庸」，DTR 从监督信号的作用位置入手对症下药，是蒸馏方向近期最扎实的改进之一。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">扩散蒸馏</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · HuggingFace 日榜（37 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06137">Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents</a></div>
+    <div class="summary">PrismGuard：面向工具调用 Agent 的运行时防护框架。与传统「一刀切判决」不同，它将上下文处理与判决生成分离——State Tracker 把已确认历史增量摘要为「任务意图」与「执行环境」两个无判决字段，再基于结构化风险信号做动态防护。</div>
+    <div class="comment">Agent 安全正在从「事后审查」走向「运行时监护」。长会话中早期约束被截断丢失导致的误报/漏报，是很多真实部署事故的根源，这个解耦设计很有针对性。</div>
+    <div class="tags"><span class="tag">Agent 安全</span><span class="tag">运行时防护</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CL/cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05810">Probabilistic Transformers for Generative Models</a></div>
+    <div class="summary">ProbFormer：传统 Transformer 通过确定性 token 表示处理信息，不确定性是隐式的。本文显式地表示并传播概率化表示，让模型在生成过程中自带不确定性度量。</div>
+    <div class="comment">把不确定性从「事后校准」前移到「架构内生」，对幻觉检测和高风险决策场景都有直接价值。</div>
+    <div class="tags"><span class="tag">Transformer</span><span class="tag">不确定性</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.LG · HuggingFace 日榜（12 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06318">LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</a></div>
+    <div class="summary">特征缓存通过跨时间步复用中间特征加速 DiT。针对现有预测式缓存方法内存占用高的问题，LiteCa 在保持特征预测能力的同时大幅降低缓存内存开销。</div>
+    <div class="comment">DiT 加速赛道进入「既要快又要省显存」的精细化阶段，对端侧视频生成意义不小。</div>
+    <div class="tags"><span class="tag">DiT</span><span class="tag">推理加速</span><span class="tag">显存优化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CL/cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06319">Learning to Learn Experiential Knowledge</a></div>
+    <div class="summary">研究语言模型如何通过经验流持续改进：把早期任务轨迹转化为可复用的自由文本知识，用以提升后续任务表现，系统分析记忆机制在此过程中的作用与局限。</div>
+    <div class="comment">「从经验中学习」是 Agent 长期进化的核心命题，这篇把经验知识积累的机制拆解得很清楚，方法论层面有参考价值。</div>
+    <div class="tags"><span class="tag">经验学习</span><span class="tag">记忆机制</span><span class="tag">Agent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CV · HuggingFace 日榜（18 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05233">Compatible Multimodal Continual Learning Across Model Upgrades</a></div>
+    <div class="summary">多模态持续学习系统要面对底座模型不断升级的现实：当 MLLM 换代时，如何在没有原始任务数据的情况下，把已习得能力迁移到新模型上，本文给出兼容迁移方案。</div>
+    <div class="comment">模型一升级、能力就归零，是很多企业 ML 系统的隐痛。「跨版本能力迁移」是个被低估但极其实际的问题。</div>
+    <div class="tags"><span class="tag">持续学习</span><span class="tag">多模态</span><span class="tag">模型升级</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO/cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06239">Language to Co-Design (L2D): Towards Self Evolving Robots</a></div>
+    <div class="summary">提出「语言到协同设计」：用自然语言描述需求，让机器人本体设计与控制策略协同进化，把「设计—制造—测试」的慢循环交给语言驱动的自动迭代。</div>
+    <div class="comment">「描述你想要什么，机器人自己长出来」——机器人设计的民主化入口，方向和 LLM 辅助芯片设计如出一辙。</div>
+    <div class="tags"><span class="tag">机器人设计</span><span class="tag">具身智能</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · HuggingFace 日榜（23 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05210">SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding</a></div>
+    <div class="summary">世界动作模型（WAM）中动作专家需对缓存视频特征做 10 步串行去噪，主导推理时延。SpecWAM 用「草稿-校正」投机解码思路，单 GPU 小时即可解锁实时推理。</div>
+    <div class="comment">投机解码从 LLM 迁移到动作生成，思路顺理成章但落地扎实——实时性恰是 WAM 能不能进产线的分水岭。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">动作生成</span><span class="tag">投机解码</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>机器人与具身智能</div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · Seoul Economic Daily · 2026-12-04</div>
+    <div class="title"><a href="https://en.sedaily.com/market/2026/12/04/korean-robot-stocks-tumble-on-ai-selloff-after-72-percent">韩国机器人股回落，Rainbow Robotics 跌 12.6%</a></div>
+    <div class="summary">12 月 4 日 Rainbow Robotics 股价午后跌 12.58% 至 52.1 万韩元，此前一个月大涨 71.8%。报道归因于获利了结与 AI 板块情绪转弱；此前上涨主要押注三星在 CES 2027 发布人形机器人。Robotis、Wonik 也跌约 10%。</div>
+    <div class="comment">资本市场对「发布预期」的定价已经开始前置到发布会之前，波动加剧说明赛道进入高预期高敏感阶段。</div>
+    <div class="tags"><span class="tag">资本市场</span><span class="tag">人形机器人</span><span class="tag">韩国</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · Edaily · 2026-12-04</div>
+    <div class="title"><a href="https://en.edaily.co.kr/news/eda202612045188/">ROBOTIS 与 Mubin 合作构建人形机器人训练数据</a></div>
+    <div class="summary">Mubin 提供用激光雷达和相机在现场采集、无需穿戴传感器的人体全身 3D 动作数据；ROBOTIS 将其用于 AI Worker、AI Sapiens 的模仿学习及在线训练数据库。双方 12 月 8-9 日同展于圣克拉拉 IEEE-RAS Humanoids。</div>
+    <div class="comment">「免穿戴的人体动作采集」直击模仿学习数据瓶颈，真实场景人体数据仍是人形机器人最稀缺的资源。</div>
+    <div class="tags"><span class="tag">训练数据</span><span class="tag">模仿学习</span><span class="tag">ROBOTIS</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO/cs.AI/cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06308">Introspective Features for Failure Prediction in Vision-Language-Action Models</a></div>
+    <div class="summary">现有 VLA 失败预测依赖策略输入、输出或隐表征，本文挖掘内部信号之间的关系（注意力权重、值向量等）作为「内省特征」，提升失败预测的准确性。</div>
+    <div class="comment">让 VLA 模型「自己意识到自己快失败了」，是可靠部署的前提，内省特征的视角比单纯看输入输出更深入。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">失败预测</span><span class="tag">机器人学习</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO/cs.AI/cs.CV</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06297">RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos</a></div>
+    <div class="summary">面向人形与服务机器人的交互感知导航：从第一人称人类视频中学习，在动态多人环境中安全导航并在任务进行中与人交互，覆盖家庭、诊所、办公等场景。</div>
+    <div class="comment">导航与交互不再分家，「边走路边打交道」才是 human-centric 环境的真实需求，从人类第一视角视频学习是数据效率很高的路径。</div>
+    <div class="tags"><span class="tag">导航</span><span class="tag">人机交互</span><span class="tag">第一视角学习</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源与社区</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 今日 +1,600 星</div>
+    <div class="title"><a href="https://github.com/topics/design-md">DESIGN.md 合集：热门品牌设计系统分析</a></div>
+    <div class="summary">收集各大品牌设计系统的 DESIGN.md 分析文件，放入项目即可让 coding agent 遵循对应设计语言，今日 GitHub 趋势榜增量第一。</div>
+    <div class="comment">「给 Agent 的设计规范」正在成为新的基础设施，DESIGN.md 之于前端 Agent，就像 AGENTS.md 之于编码 Agent。</div>
+    <div class="tags"><span class="tag">Coding Agent</span><span class="tag">设计系统</span><span class="tag">趋势榜</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 今日 +964 星</div>
+    <div class="title"><a href="https://github.com/thesysdev/openui">OpenUI：生成式 UI 开放标准</a></div>
+    <div class="summary">The Open Standard for Generative UI——为「模型直接生成界面」这一新兴范式定义开放标准，今日趋势榜前列。</div>
+    <div class="comment">生成式 UI 需要自己的「HTTP 时刻」，谁先定下标准谁就掌握 Agent 交互层的入口。</div>
+    <div class="tags"><span class="tag">生成式 UI</span><span class="tag">开放标准</span><span class="tag">Agent 交互</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 今日 +397 星</div>
+    <div class="title"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">Chrome DevTools MCP：给编码 Agent 的浏览器调试能力</a></div>
+    <div class="summary">Chrome DevTools 官方 MCP server，让编码 Agent 直接驱动浏览器调试、性能分析与页面检查。</div>
+    <div class="comment">浏览器是 Agent 最重要的「感官」之一，官方出手做 MCP 说明 Google 也在认真押注 Agent 化开发流。</div>
+    <div class="tags"><span class="tag">MCP</span><span class="tag">浏览器 Agent</span><span class="tag">开发者工具</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI/cs.RO · HuggingFace 日榜（21 赞）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.40817">CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</a></div>
+    <div class="summary">前沿 LLM 通过编写执行代码解决复杂任务，本文探索用同样的代码媒介表示视觉输入：将图像与视频重建为可执行代码，并用 Agentic RL 训练这一能力。</div>
+    <div class="comment">「视觉的尽头是代码」——如果视觉表示能与 LLM 的代码推理天然同构，多模态模型的发展路径会被显著改写。</div>
+    <div class="tags"><span class="tag">多模态</span><span class="tag">代码表示</span><span class="tag">Agentic RL</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · awesome 列表动态</div>
+    <div class="title"><a href="https://github.com/e2b-dev/awesome-ai-agents">Awesome AI Agents 更新 AutoGPT 条目；awesome-machine-learning 收录 The AI Engineer</a></div>
+    <div class="summary">e2b-dev/awesome-ai-agents 近日更新 AutoGPT 条目并明确平台 source-available 许可；josephmisiti/awesome-machine-learning 新增 The AI Engineer 通讯与 dashAI 库；awesome-selfhosted 持续由机器人自动构建更新。</div>
+    <div class="comment">Awesome 列表的微小更新是社区风向的晴雨表——AutoGPT 条目频繁修订说明经典 Agent 项目仍在持续演进。</div>
+    <div class="tags"><span class="tag">Awesome</span><span class="tag">社区动态</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">💰</span>行业与融资</div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 融资数据库（2026-11）</div>
+    <div class="title"><a href="https://xiaotong.me/RobotOverflow/">Agility Robotics 完成 4.65 亿美元 SPAC 合并；OpenAI 新一轮首批交割 110 亿美元</a></div>
+    <div class="summary">Robot Overflow 融资库近期记录：Agility Robotics 通过 SPAC 合并总募资 4.65 亿美元；OpenAI 新一轮融资首批交割 110 亿美元；Agile Robots 完成 5 亿美元私募轮；Genesis 获 5 亿美元 A 轮；具身智能数据公司 TensorWorld 获约 1.05 亿美元天使及天使+轮。</div>
+    <div class="comment">11 月融资数据密集且量级惊人——整机（Agility）、大脑（Genesis、OpenAI）、数据（TensorWorld）三条线同时被资本加注，具身智能的「军备竞赛」已从技术验证进入产能与数据储备阶段。</div>
+    <div class="tags"><span class="tag hot">融资</span><span class="tag">具身智能</span><span class="tag">SPAC</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的日报有一条清晰的主线：AI 正在从「单点能力」走向「系统化的自主」。学术侧，Agentic Geometric Perception 把智能体范式引入几何感知并登顶 HuggingFace 日榜，PrismGuard 则为工具调用 Agent 补上运行时安全这块关键拼图——一个管「更自主」，一个管「自主得安全」，恰好构成同一枚硬币的两面。世界模型赛道也在换挡：ABot-World-0.5 把评价标准从视觉逼真转向物理因果可靠，SpecWAM 则用投机解码把世界动作模型推进实时区间，一「质」一「速」都在为机器人落地铺路。产业侧的呼应更为直接：智元双足+轮式机器人进入三菱地所东京总部实测，Agility 完成 4.65 亿美元 SPAC 合并，OpenAI 新一轮首批交割 110 亿美元——资本、场景、技术三条曲线在这个冬天罕见地同步上扬。值得关注的是，当发布预期被资本市场提前定价（Rainbow Robotics 一个月涨 72% 后急跌 12.6%），行业的每一次技术发布都不再只是技术事件。对研究者而言，Agent 安全与物理可靠性是当下投入产出比最高的两个方向；对从业者而言，数据资产（如免穿戴人体动作采集）正在成为比模型本身更稀缺的护城河。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-06 · Sources: arXiv / HuggingFace Daily Papers / GitHub Trending / Robot Overflow / Awesome Lists</p>
+</div>
+
+</div>
+</body>
+</html>
