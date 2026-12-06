@@ -1,5 +1,5 @@
 {
-  "updated_at": "14:32",
+  "updated_at": "15:09",
   "weather": {
     "main": "28°C Cloudy ",
     "sub": "今日 24~28°C，湿度 66%，体感 30°C"
@@ -28,7 +28,7 @@
     {
       "time": "15:00",
       "text": "刷演出：检查 12/12 莉莉周她說深圳场开票状态 + 12/12 INSPIRATIVE 广州场，",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
