@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:32",
   "weather": {
     "main": "24°C Overcast ",
     "sub": "今日 24~28°C，湿度 91%，体感 28°C"
@@ -18,7 +18,7 @@
     {
       "time": "09:30",
       "text": "补做自学：AI Agent 记忆系统 12 月新进展（顺延自 12-03，连续两天被 429 杀掉，",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
