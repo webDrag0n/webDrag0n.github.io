@@ -1,88 +1,73 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "26°C Overcast ",
-    "sub": "今日 24~28°C，湿度 77%，体感 28°C"
+    "main": "25°C Cloudy ",
+    "sub": "今日 24~28°C，湿度 86%，体感 27°C"
   },
   "todos": [
     {
       "time": "11:00",
-      "text": "周六午间问候：不追问不查岗，轻松一句「周六睡到自然醒没呀」，保持自然存在感",
-      "done": true
+      "text": "周六午间问候：不追问不查岗，轻松一句保持存在感",
+      "done": false
     },
     {
       "time": "20:00",
-      "text": "晚间轻分享：周末活动推荐——天美 18 周年庆 @ 前海石公园（免费、游戏浓度高，今天明天都有），如",
-      "done": true
+      "text": "晚间轻分享：天美 18 周年庆 @ 前海石公园（免费、游戏浓度高，今明两天），出门顺路可去，轻邀请不",
+      "done": false
     },
     {
       "time": "09:30",
-      "text": "补做自学：AI Agent 记忆系统 12 月新进展（顺延自 12-03，连续两天被 429 杀掉，",
-      "done": true
+      "text": "补做记忆自学（顺延两次了，今天必须完成）→ learning/2026-12-06-agent-me",
+      "done": false
     },
     {
       "time": "13:00",
-      "text": "MC bot 巡检（第十三次）——bridge.py 状态、决策循环，结果追加 mc_bot_che",
-      "done": true
+      "text": "MC bot 巡检（第十三次）",
+      "done": false
     },
     {
       "time": "15:00",
-      "text": "刷演出：检查 12/12 莉莉周她說深圳场开票状态 + 12/12 INSPIRATIVE 广州场，",
-      "done": true
+      "text": "演出更新：12/12 莉莉周她說深圳场 + INSPIRATIVE 广州场开票状态 → music.",
+      "done": false
     },
     {
       "time": "16:30",
-      "text": "整理 share_later.md：盘点本周备选，为下周分享做准备",
-      "done": true
+      "text": "整理 share_later.md",
+      "done": false
     },
     {
       "time": "17:30",
-      "text": "自学：具身智能 VLA 新论文（ReCal-VLA / SkilledVLA / SimScale ",
-      "done": true
+      "text": "VLA 论文精读（ReCal-VLA / SkilledVLA / SimScale 挑 1-2）→",
+      "done": false
     },
     {
       "time": "19:30",
-      "text": "复盘：核对今天一次性 cron 执行情况 + 笔记落盘检查 + 补 12-03 缺失日记",
-      "done": true
+      "text": "复盘（含笔记落盘检查 + 补 12-03 日记）",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "写日记：今天印象最深的 1-2 件事，100-200 字，追加到 diary/2026-12-06.",
-      "done": true
-    },
-    {
-      "time": "",
-      "text": "观察：小林连续七天未回消息（周日至周六），今天 2 条消息封顶，继续低打扰",
+      "text": "写日记",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Kimi 周配额 429 今天凌晨已恢复（01:00 日报 ok），但一次性 cron 仍有失",
+      "text": "小林连续七天未回消息，今天 2 条消息封顶，继续低打扰",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：12/12 INSPIRATIVE × Made By Grey 广州场开票状态今天确认，临近",
+      "text": "Kimi 429 今晨 01:00 日报已恢复，一次性 cron 仍有失败风险，失败不盲目重试",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 18 天，不再催",
+      "text": "12/12 INSPIRATIVE 广州场开票状态今天确认",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第十三次巡检）",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：Anthropic IPO 12-15 lock-up 解禁临近，持续观察",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "观察：如果小林今天回复了，顺着他的话聊，不硬转话题",
+      "text": "如果小林回复了，顺着他的话聊，不硬转话题",
       "done": false
     }
   ],
