@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2026年12月7日 · 星期一</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<!--
+  TEMPLATE STRUCTURE:
+  Replace {{PLACEHOLDERS}} with actual content.
+  
+  Sections:
+  - .header: icon, title, date, subtitle
+  - .summary-banner: one-paragraph overview of today's hot topics
+  - .section: grouped news (Headlines / Research / Industry / Open Source)
+  - .card: individual news item (source, title link, summary, tags)
+  - .hot-topic: highlighted breaking news
+  - .insights: editorial summary
+  - .footer: generation info
+-->
+
+<div class="header">
+  <div class="icon">📰</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2026年12月7日 · 星期一</div>
+  <div class="subtitle">聚合机器之心 / 量子位 / 新智元 / 智东西 / 少数派 / InfoQ 等昨日精选</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>12月5日至6日，AI 圈焦点集中在「模型效率与开源突围」：DeepSeek 被爆改成循环 Transformer，4 张 GPU 即可循环 8 轮；Claude 预训练 loss 曲线罕见公开，实际算力消耗远低于外界预期；国产 15B 奥数金牌模型开源，手机即可运行。行业侧，英伟达 CUDA 在 GitHub 遭「开源」、OpenAI 被曝融资遇冷、黄仁勋陷入「古典 CEO」争议；MSRA 开源 Agent 框架以极简 bash 方案跑赢御三家官方 Harness，Agent 工程化竞争进入新阶段。</p>
+</div>
+
+<div class="section"><div class="section-title"><span class="emoji">🧠</span>大模型与研究</div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515552.html" target="_blank">DeepSeek 爆改成循环 Transformer：4 张 GPU 就能循环 8 轮</a></div><div class="summary">研究者将 DeepSeek 架构改造为循环 Transformer，仅用 4 张 GPU 即可实现 8 轮循环计算，以极低成本探索推理深度与参数效率的新平衡。</div><div class="tags"><span class="tag hot">循环Transformer</span><span class="tag">DeepSeek</span><span class="tag">效率</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515539.html" target="_blank">Claude 预训练 loss 曲线公开！烧掉的算力远低预期</a></div><div class="summary">Anthropic 罕见披露 Claude 预训练 loss 曲线，数据显示其达到同等能力所消耗的算力显著低于外界估算，为「规模法则」的效率边界提供了新参照。</div><div class="tags"><span class="tag">Claude</span><span class="tag">预训练</span><span class="tag">Scaling Law</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515458.html" target="_blank">奥数金牌正式进入 15B 模型时代：国产开源，手机就能跑</a></div><div class="summary">国产开源 15B 推理模型在数学奥赛级任务上达到金牌水平，且可在手机端运行，端侧高性能推理的门槛被再次拉低。</div><div class="tags"><span class="tag">开源</span><span class="tag">推理模型</span><span class="tag">端侧</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515507.html" target="_blank">OpenAI 宣称证伪四维光滑庞加莱猜想</a></div><div class="summary">OpenAI 宣布其模型在四维光滑庞加莱猜想上给出证伪性结果，AI 在顶级数学猜想研究中的辅助能力再受关注。</div><div class="tags"><span class="tag">AI for Math</span><span class="tag">OpenAI</span><span class="tag">数学猜想</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515109.html" target="_blank">克雷数学研究所：当初没说 100 万难题大奖必须发给人</a></div><div class="summary">克雷研究所回应 AI 解数学难题的归属问题，千禧年大奖的「人类中心」条款成为 AI 数学能力爆发后的新议题。</div><div class="tags"><span class="tag">千禧年难题</span><span class="tag">AI数学</span><span class="tag">行业观点</span></div></div></div><div class="section"><div class="section-title"><span class="emoji">🤖</span>Agent 与工程实践</div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515599.html" target="_blank">MSRA 全新开源 Agent 框架：一个 bash 跑赢御三家官方 Harness</a></div><div class="summary">微软亚研院开源极简 Agent 框架，仅凭 bash 脚本即在多项基准上超越 OpenAI、Anthropic、Google 官方评测脚手架，重新引发「复杂框架是否必要」的讨论。</div><div class="tags"><span class="tag hot">MSRA</span><span class="tag">Agent框架</span><span class="tag">开源</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/514978.html" target="_blank">豆包工作 AI 同事来了：进通讯录、走审批，团队共用的领先形态</a></div><div class="summary">豆包推出「AI 同事」形态，深度嵌入企业通讯录与审批流，团队级 AI 协作产品进入实用化阶段。</div><div class="tags"><span class="tag">豆包</span><span class="tag">AI同事</span><span class="tag">企业协作</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515122.html" target="_blank">给机器人算时薪、给 skill 建工厂，逐际动力再抛非共识</a></div><div class="summary">逐际动力提出机器人「时薪」计量与技能工厂模式，将具身智能的规模化落地拆解为可复制的工业流程。</div><div class="tags"><span class="tag">具身智能</span><span class="tag">机器人</span><span class="tag">商业化</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515519.html" target="_blank">上世纪国产 Agent 论文火了：满篇当今 AI 热词，武汉理工出品</a></div><div class="summary">一篇上世纪的国产 Agent 论文因精准预言多智能体、工具调用等当下热词而走红，AI 学术脉络的传承引发社区热议。</div><div class="tags"><span class="tag">Agent</span><span class="tag">学术史</span><span class="tag">多智能体</span></div></div></div><div class="section"><div class="section-title"><span class="emoji">🌐</span>行业与生态</div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515097.html" target="_blank">屋漏偏逢暴雨：英伟达 CUDA 在 GitHub 被「开源」</a></div><div class="summary">CUDA 相关代码在 GitHub 被公开传播，英伟达生态护城河遭遇开源社区的非预期「渗透」，算力软件栈的开放与封闭之争升温。</div><div class="tags"><span class="tag hot">英伟达</span><span class="tag">CUDA</span><span class="tag">开源争议</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515585.html" target="_blank">黄仁勋：硅谷最后的古典 CEO，站在二次出局路口</a></div><div class="summary">文章复盘黄仁勋在 AI 算力霸权下的战略处境，讨论其在技术范式快速切换中面临的「古典管理」挑战。</div><div class="tags"><span class="tag">英伟达</span><span class="tag">黄仁勋</span><span class="tag">行业观察</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515022.html" target="_blank">坏了，现在连 OpenAI 也融不到钱了</a></div><div class="summary">报道称 OpenAI 新一轮融资遇冷，大模型头部公司的资本热度出现拐点信号，行业进入估值重估阶段。</div><div class="tags"><span class="tag">OpenAI</span><span class="tag">融资</span><span class="tag">行业周期</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/515393.html" target="_blank">Claude 之父：黄仁勋是个贪婪的人</a></div><div class="summary">Anthropic 创始人在访谈中直言英伟达在算力定价上的强势姿态，芯片供需矛盾下的产业链张力公开化。</div><div class="tags"><span class="tag">Anthropic</span><span class="tag">英伟达</span><span class="tag">算力</span></div></div></div><div class="section"><div class="section-title"><span class="emoji">🛠️</span>工具与效率</div><div class="card"><div class="source">少数派</div><div class="title"><a href="https://sspai.com/post/119330" target="_blank">OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求</a></div><div class="summary">开源截图工具 OhMyShot 覆盖滚动截图、贴图、标注等高频场景，为 macOS 用户提供 CleanShot X 的免费替代方案。</div><div class="tags"><span class="tag">开源</span><span class="tag">截图工具</span><span class="tag">macOS</span></div></div><div class="card"><div class="source">少数派</div><div class="title"><a href="https://sspai.com/post/120069" target="_blank">具透 Plus：向后量子密码学的提前迁移；Android 推进侧载应用身份验证</a></div><div class="summary">后量子密码学迁移进入工程准备期，Android 生态则通过侧载身份验证收紧应用分发安全。</div><div class="tags"><span class="tag">后量子密码</span><span class="tag">Android</span><span class="tag">安全</span></div></div><div class="card"><div class="source">量子位</div><div class="title"><a href="https://www.qbitai.com/2026/12/514773.html" target="_blank">小鹏用世界模型搭建了一座虚拟城市：有时空记忆</a></div><div class="summary">小鹏将世界模型用于构建具备时空记忆的虚拟城市，自动驾驶与具身智能的场景仿真能力再进一步。</div><div class="tags"><span class="tag">小鹏</span><span class="tag">世界模型</span><span class="tag">仿真</span></div></div></div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>当「更大」不再是唯一叙事，效率与开放成为昨日 AI 圈的主线。DeepSeek 的循环 Transformer 用 4 张 GPU 撬动 8 轮推理，Claude 公开的 loss 曲线则暗示顶级模型的算力消耗远低于外界想象——规模法则的边际成本正在被重新定价。与此同时，CUDA 被「开源」与 MSRA 用一个 bash 脚本跑赢御三家官方框架，分别从技术栈底层和工程方法论两端，动摇着巨头的护城河叙事。资本侧，OpenAI 融资遇冷的传闻与黄仁勋的「古典 CEO」争议，则提醒市场：算力霸权与模型领先都不构成永久门票。对从业者而言，与其追逐参数规模，不如关注推理效率、Agent 工程化与端侧部署这三条更务实的曲线——它们决定了 AI 从演示走向生产力的真实速度。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · Generated on 2026-12-07 · Sources: qbitai / zhidx / sspai / infoq</p>
+</div>
+
+</div>
+</body>
+</html>

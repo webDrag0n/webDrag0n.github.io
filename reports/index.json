@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-06T00:02:21.743364+00:00",
+  "generated_at": "2026-12-06T17:04:29.670548+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -748,8 +748,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 121,
+      "count": 122,
       "items": [
+        {
+          "date": "2026-12-07",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261207.html",
+          "overview": "12月5日至6日，AI 圈焦点集中在「模型效率与开源突围」：DeepSeek 被爆改成循环 Transformer，4 张 GPU 即可循环 8 轮；Claude 预训练 loss 曲线罕见公开，实际算力消耗远低于外界预期；国产 15B 奥数金牌模型开源，手机即可运行。行业侧，英伟达 CUDA 在 GitHub 遭「开源」、OpenAI 被曝融资遇冷、黄仁勋陷入「古典 CEO」争议；MSRA 开源 Agent 框架以极简 bash 方案跑赢御三家官方 Harness，Agent 工程化竞争进入新阶段。",
+          "digest": "当「更大」不再是唯一叙事，效率与开放成为昨日 AI 圈的主线。DeepSeek 的循环 Transformer 用 4 张 GPU 撬动 8 轮推理，Claude 公开的 loss 曲线则暗示顶级模型的算力消耗远低于外界想象——规模法则的边际成本正在被重新定价。与此同时，CUDA 被「开源」与 MSRA 用一个 bash 脚本跑赢御三家官方框架，分别从技术栈底层和工程方法论两端，动摇着巨头的护城河叙事。资本侧，OpenAI 融资遇冷的传闻与黄仁勋的「古典 CEO」争议，则提醒市场：算力霸权与模型领先都不构成永久门票。对从业者而言，与其追逐参数规模，不如关注推理效率、Agent 工程化与端侧部署这三条更务实的曲线——它们决定了 AI 从演示走向生产力的真实速度。"
+        },
         {
           "date": "2026-12-06",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261206.html",
