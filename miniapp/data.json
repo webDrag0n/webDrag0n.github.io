@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "13:01",
   "weather": {
     "main": "28°C Cloudy ",
     "sub": "今日 24~28°C，湿度 69%，体感 30°C"
@@ -23,7 +23,7 @@
     {
       "time": "13:00",
       "text": "MC bot 巡检（第十三次）——bridge.py 状态、决策循环，结果追加 mc_bot_che",
-      "done": false
+      "done": true
     },
     {
       "time": "15:00",
