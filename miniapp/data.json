@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:30",
   "weather": {
-    "main": "28°C Cloudy ",
-    "sub": "今日 24~28°C，湿度 66%，体感 30°C"
+    "main": "27°C Cloudy ",
+    "sub": "今日 23~28°C，湿度 71%，体感 29°C"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "16:30",
       "text": "整理 share_later.md：盘点本周备选，为下周分享做准备",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
