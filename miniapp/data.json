@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:30",
+  "updated_at": "17:33",
   "weather": {
     "main": "27°C Cloudy ",
     "sub": "今日 23~28°C，湿度 71%，体感 29°C"
@@ -38,7 +38,7 @@
     {
       "time": "17:30",
       "text": "自学：具身智能 VLA 新论文（ReCal-VLA / SkilledVLA / SimScale ",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
