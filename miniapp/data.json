@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:31",
   "weather": {
-    "main": "27°C Cloudy ",
-    "sub": "今日 23~28°C，湿度 71%，体感 29°C"
+    "main": "26°C Overcast ",
+    "sub": "今日 24~28°C，湿度 77%，体感 28°C"
   },
   "todos": [
     {
@@ -43,7 +43,7 @@
     {
       "time": "19:30",
       "text": "复盘：核对今天一次性 cron 执行情况 + 笔记落盘检查 + 补 12-03 缺失日记",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
