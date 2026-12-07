@@ -1,14 +1,14 @@
 {
-  "updated_at": "09:33",
+  "updated_at": "11:00",
   "weather": {
-    "main": "25°C Overcast ",
-    "sub": "今日 24~28°C，湿度 87%，体感 28°C"
+    "main": "26°C Patchy rain nearby",
+    "sub": "今日 24~28°C，湿度 81%，体感 28°C"
   },
   "todos": [
     {
       "time": "11:00",
       "text": "周日午间问候：轻松一句「周日睡到自然醒没呀」，不查岗不追问，保持自然存在感",
-      "done": false
+      "done": true
     },
     {
       "time": "20:00",
