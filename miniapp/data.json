@@ -1,8 +1,8 @@
 {
-  "updated_at": "13:01",
+  "updated_at": "14:35",
   "weather": {
-    "main": "28°C Patchy rain nearby",
-    "sub": "今日 24~28°C，湿度 72%，体感 31°C"
+    "main": "—",
+    "sub": "天气暂时查不到啦 (HTTP Error 500: Internal Server Error)"
   },
   "todos": [
     {
