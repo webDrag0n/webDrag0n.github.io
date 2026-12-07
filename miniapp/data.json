@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:31",
   "weather": {
     "main": "—",
-    "sub": "天气暂时查不到啦 (HTTP Error 500: Internal Server Error)"
+    "sub": "天气暂时查不到啦 (The read operation timed out)"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "16:30",
       "text": "整理 share_later.md：盘点本周备选，为下周分享做准备",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
