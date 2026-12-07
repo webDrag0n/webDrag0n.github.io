@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:33",
   "weather": {
     "main": "25°C Overcast ",
     "sub": "今日 24~28°C，湿度 87%，体感 28°C"
@@ -18,7 +18,7 @@
     {
       "time": "09:30",
       "text": "自学：AI Agent 记忆系统 12 月第二周进展（Mem0/Zep/Letta 新动态 + ag",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
