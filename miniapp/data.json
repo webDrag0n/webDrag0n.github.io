@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:31",
   "weather": {
     "main": "27°C Patchy rain nearby",
     "sub": "今日 24~28°C，湿度 79%，体感 29°C"
@@ -43,7 +43,7 @@
     {
       "time": "19:30",
       "text": "复盘：核对今天一次性 cron 执行情况 + 笔记落盘检查 + 补写昨天日记（如有缺失）",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
