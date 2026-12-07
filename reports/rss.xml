@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:04:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:02:13 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-07</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261207.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261207.html</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+      <description>今天的关键词是「Agent 的自我修养」——CodingDINO 用代码表示视觉表征拿下 HF 日榜第一，Lumine 2 展示了能通关完整 3A 游戏的开源通用 Agent，TMin 则把终端 Agent 的 reward hacking 研究拉到了学术级算力可复现的范围。具身智能一侧，小鹏 IRON 人形机器人定价曝光、智元机器人进入东京写字楼测试，产业化节奏明显加快。扩散模型与视觉生成方面，从「50 GPU 小时训世界模型」到「单步文生图」，效率优化仍是主旋律。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-07</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261207.html</link>

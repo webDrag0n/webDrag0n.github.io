@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-06T17:04:29.670548+00:00",
+  "generated_at": "2026-12-07T00:02:13.230123+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 123,
+      "count": 124,
       "items": [
+        {
+          "date": "2026-12-07",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261207.html",
+          "overview": "今天的关键词是「Agent 的自我修养」——CodingDINO 用代码表示视觉表征拿下 HF 日榜第一，Lumine 2 展示了能通关完整 3A 游戏的开源通用 Agent，TMin 则把终端 Agent 的 reward hacking 研究拉到了学术级算力可复现的范围。具身智能一侧，小鹏 IRON 人形机器人定价曝光、智元机器人进入东京写字楼测试，产业化节奏明显加快。扩散模型与视觉生成方面，从「50 GPU 小时训世界模型」到「单步文生图」，效率优化仍是主旋律。",
+          "digest": "今天的论文和动态指向同一个趋势：Agent 正在从「调用工具的聊天机器人」进化为「能自我改进的自主系统」。CodingDINO 把视觉表征变成可执行代码，Lumine 2 证明了通用 Agent 通关 3A 游戏的可行性，TMin 让 reward hacking 研究走出大厂实验室——这三件事放在一起看，Agent 的能力边界、评估方式和安全性研究都在快速成熟。具身智能一侧，小鹏 IRON 的定价和智元进东京写字楼，说明人形机器人的商业化不再是 PPT 故事，而是有明确时间表和定价策略的产业竞赛。最值得关注的信号是：当 Agent 能自己写代码、自己玩游戏、自己筛数据，人类研究者的角色正在从「训练者」变成「出题人」——设计好任务和评估，比设计好模型本身可能更重要。"
+        },
         {
           "date": "2026-12-06",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261206.html",

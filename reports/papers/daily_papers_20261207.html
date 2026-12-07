@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 论文日报 — 2026年12月7日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .hot-topic { background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 18px 22px; margin-bottom: 16px; }
+  .hot-topic .label { font-size: 12px; font-weight: 700; color: #e17055; text-transform: uppercase; margin-bottom: 4px; }
+  .insights { background: var(--card-bg); border-radius: 12px; padding: 24px; margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer { text-align: center; font-size: 12px; color: #b2bec3; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📄</div>
+  <h1>AI 论文日报</h1>
+  <div class="date">2026年12月7日 · 星期一</div>
+  <div class="subtitle">arXiv 最新论文 · HuggingFace Daily Papers · GitHub Trending · 具身智能动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今天的关键词是「Agent 的自我修养」——CodingDINO 用代码表示视觉表征拿下 HF 日榜第一，Lumine 2 展示了能通关完整 3A 游戏的开源通用 Agent，TMin 则把终端 Agent 的 reward hacking 研究拉到了学术级算力可复现的范围。具身智能一侧，小鹏 IRON 人形机器人定价曝光、智元机器人进入东京写字楼测试，产业化节奏明显加快。扩散模型与视觉生成方面，从「50 GPU 小时训世界模型」到「单步文生图」，效率优化仍是主旋律。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · Agent + 表征学习</div>
+    <div class="card" style="box-shadow:none;border:none;padding:10px 0;background:transparent;">
+      <div class="title"><a href="https://arxiv.org/abs/2611.40817">CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning</a></div>
+      <div class="summary">提出用代码来表征视觉信息的新范式：让 Agent 通过强化学习主动「写代码描述所见」，把视觉理解转化为可执行、可组合的符号表征。HF 日榜 23 赞居首。编辑点评：当「看懂」变成「写出」，视觉表征从黑盒向量变成白盒程序，可解释性和组合性都上了一个台阶——这可能是 VLM 走向真正的视觉推理的关键一步。</div>
+      <div class="tags"><span class="tag hot">HF #1</span><span class="tag">Agentic RL</span><span class="tag">视觉表征</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 通用 Agent</div>
+    <div class="card" style="box-shadow:none;border:none;padding:10px 0;background:transparent;">
+      <div class="title"><a href="https://arxiv.org/abs/2612.02332">Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</a></div>
+      <div class="summary">开源通用 Agent，能实时通关完整的现代 3A 游戏，并跨游戏泛化。编辑点评：完整 3A 游戏是对长程规划、视觉理解、实时操作的综合压力测试，Lumine 2 开源这一事实本身就意味着通用 Agent 的能力门槛正在被快速拉低。</div>
+      <div class="tags"><span class="tag hot">HF 12赞</span><span class="tag">通用Agent</span><span class="tag">开源</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 具身智能 / 产业</div>
+    <div class="card" style="box-shadow:none;border:none;padding:10px 0;background:transparent;">
+      <div class="title"><a href="https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/">小鹏 IRON 人形机器人定价超 4.5 万美元，目标毛利约 50%</a></div>
+      <div class="summary">Electrek 转述何小鹏：IRON 将于 1 月硬件量产，一季度进门店实习，最早二季度面向客户全面发售；约 98% 预计卖给商店、博物馆等 B 端客户。编辑点评：4.5 万美元 + 50% 毛利的目标相当激进，B 端先行的路线务实——但「量产时间表」和「真实交付」之间，向来是人形机器人行业最容易跳票的一段路。</div>
+      <div class="tags"><span class="tag hot">产业动态</span><span class="tag">人形机器人</span><span class="tag">小鹏</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>Agent 与推理</div>
+
+  <div class="card">
+    <div class="source">arXiv cs.AI · HuggingFace Daily ⬆10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.04874">TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute</a></div>
+    <div class="summary">终端 Agent 常用 RL 后训练，用自动化测试奖励任务完成度。TMin 提出高效后训练方案，让 reward hacking 研究在学术级算力上即可复现。编辑点评：reward hacking 是大模型 RL 后训练的阿喀琉斯之踵，把研究门槛降到学术算力可及，对整个社区的透明度和安全性都是好事。</div>
+    <div class="tags"><span class="tag">RL</span><span class="tag">Reward Hacking</span><span class="tag">终端Agent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06285">FireAnt: Efficient on-device agentic phone control</a></div>
+    <div class="summary">大多数手机自主控制工作把效率当作 Agent 设计问题，FireAnt 从系统层面切入，实现高效的端侧手机控制。编辑点评：端侧 Agent 的落地卡点从来不在模型能力，而在功耗和延迟——FireAnt 这类系统工程优化的价值被低估了。</div>
+    <div class="tags"><span class="tag">端侧Agent</span><span class="tag">手机控制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06322">Agentic Geometric Perception</a></div>
+    <div class="summary">AI Agent 通过动态组合工具、检查中间结果、自适应调整策略来解决问题——本文将这一范式引入几何感知任务。编辑点评：几何感知是机器人和 AR 的基础能力，Agent 化意味着感知系统也能「边做边想」而非一次性前向传播。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">几何感知</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06319">Learning to Learn Experiential Knowledge</a></div>
+    <div class="summary">语言模型在连续任务流中通过经验持续改进的能力仍然有限，本文研究经验知识的积累与学习。编辑点评：「从经验中学习」是 LLM 走向真正自主系统的最后一公里，目前大多数 Agent 仍是「每次从零开始」。</div>
+    <div class="tags"><span class="tag">持续学习</span><span class="tag">经验积累</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06172">Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests</a></div>
+    <div class="summary">AI 编程 Agent 如今在 GitHub 上提交数百万 PR，描述中常带 emoji——如果每个 Agent 有独特的 emoji 使用习惯，就可以作为「指纹」追踪其来源。编辑点评：有趣的元研究——当 AI 写的代码淹没 GitHub，如何识别「这是哪个 AI 写的」本身成了一门学问，也涉及责任归属问题。</div>
+    <div class="tags"><span class="tag">AI安全</span><span class="tag">编程Agent</span><span class="tag">可溯源</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>机器人与具身智能</div>
+
+  <div class="card">
+    <div class="source">Interesting Engineering · 2026-12-04</div>
+    <div class="title"><a href="https://interestingengineering.com/ai-robotics/agibot-humanoids-take-on-office-duties">三菱地所在东京总部测试智元 A3 Ultra 与 G2 人形机器人</a></div>
+    <div class="summary">智元机器人进入三菱地所东京总部执行办公任务测试。编辑点评：中国具身智能公司出海拿单的速度在加快，写字楼场景虽然动作简单，但胜在真实、高频、可验证——是商业化很好的练兵场。</div>
+    <div class="tags"><span class="tag">智元</span><span class="tag">出海</span><span class="tag">商用落地</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06301">Agentic Policies: A Tutorial</a></div>
+    <div class="summary">通用机器人策略的一条路线是训更大的基础模型，另一条路线是让策略具备 Agent 能力——动态组合工具、分解任务、自我纠错。本文是这一方向的系统性教程。编辑点评：机器人策略从「端到端大模型」到「Agent 化」的范式转移正在发生，这篇教程来得正是时候。</div>
+    <div class="tags"><span class="tag">机器人基础模型</span><span class="tag">Agent策略</span><span class="tag">教程</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06252">Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates</a></div>
+    <div class="summary">模仿学习机器人策略通常在仿真中用特权代码（可读 ground-truth）生成的示教来训练。本文让编程 Agent 自动完成数据筛选和课程构建，使训练策略逼近特权代码的成功率。编辑点评：把「造数据」这件事也 Agent 化，仿真到现实的 gap 有望进一步缩小。</div>
+    <div class="tags"><span class="tag">数据筛选</span><span class="tag">模仿学习</span><span class="tag">Sim2Real</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily ⬆13</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.38866">Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models</a></div>
+    <div class="summary">机器人、无人机、网页 Agent 都通过「指向」来行动，但 VLM 逐 token 生成坐标很慢。本文发现小型 VLM 配合自检机制即可实现快速、准确的指向决策。编辑点评：小模型 + 自检就能替代大模型逐 token 生成坐标，这个发现对端侧机器人部署的实用价值很大。</div>
+    <div class="tags"><span class="tag">VLM</span><span class="tag">指向决策</span><span class="tag">端侧部署</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily ⬆6</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06090">SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning</a></div>
+    <div class="summary">训练数据的组织方式塑造模型学到什么。SageVLA-A2 以统一自回归推理为核心，构建具身基础模型，实现零样本指令跟随。编辑点评：VLA 模型的竞争焦点正从「架构创新」转向「数据组织 + 训练范式」，这篇是代表性工作。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">具身基础模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06297">RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos</a></div>
+    <div class="summary">通用人形机器人在家庭、诊所、办公室等以人为中心的环境中导航，需要理解人的意图和交互模式。RoboLINE 从第一人称人类视频中学习交互感知导航。编辑点评：从人类第一视角视频学导航是绕开机器人数据采集瓶颈的聪明路径，「交互感知」比「避障」高了一个层次。</div>
+    <div class="tags"><span class="tag">导航</span><span class="tag">第一视角学习</span><span class="tag">人形机器人</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🎨</span>生成模型与视觉</div>
+
+  <div class="card">
+    <div class="source">arXiv cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06312">Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</a></div>
+    <div class="summary">自回归视频扩散是训练世界模型的有前景方向，本文提出在 50 GPU 小时内从零训练出高表现力视频扩散世界模型。编辑点评：世界模型的训练成本如果真能压到 50 GPU 小时，学术实验室也能下场玩了——这对世界模型的研究和民主化是实质性推动。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">视频扩散</span><span class="tag">高效训练</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily ⬆14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05810">Probabilistic Transformers for Generative Models</a></div>
+    <div class="summary">Transformer 通过确定性 token 表征处理信息，不确定性是隐式的。本文引入概率化 Transformer，显式建模生成过程中的不确定性。编辑点评：让 Transformer 天生带「置信度」，对幻觉检测和安全关键应用意义深远——这是架构层面的创新，不只是技巧。</div>
+    <div class="tags"><span class="tag">架构创新</span><span class="tag">不确定性</span><span class="tag">生成模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily ⬆13</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06318">LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</a></div>
+    <div class="summary">特征缓存通过跨时间步复用中间特征加速 DiT，LiteCa 在内存效率上做了进一步优化。编辑点评：扩散加速的两个方向——缓存和蒸馏——都在快速迭代，LiteCa 这类即插即用的缓存方案对工业界部署最友好。</div>
+    <div class="tags"><span class="tag">扩散加速</span><span class="tag">DiT</span><span class="tag">推理优化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv cs.CV</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06311">Sphere Encoders for One-Step Text-to-Image Generation</a></div>
+    <div class="summary">单步文生图通常从多步扩散模型蒸馏而来，本文提出 Sphere Encoder，可直接从零训练单步生成器。编辑点评：绕开蒸馏、直接训练单步生成器，如果质量能接近多步模型，文生图的推理成本将再降一个数量级。</div>
+    <div class="tags"><span class="tag">文生图</span><span class="tag">单步生成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily ⬆15</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05501">RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine</a></div>
+    <div class="summary">自动驾驶生成式仿真器大多只生成摄像头视频，RadGB 联合生成雷达 + RGB，雷达直接测量距离和径向速度，雨天晴天都能用。编辑点评：仿真数据的价值取决于传感器保真度，补上雷达这一模态对自动驾驶仿真是个实打实的推进。</div>
+    <div class="tags"><span class="tag">自动驾驶</span><span class="tag">多模态生成</span><span class="tag">仿真</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目精选</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · ⭐651</div>
+    <div class="title"><a href="https://github.com/HKUDS/Game-Anything">HKUDS/Game-Anything</a></div>
+    <div class="summary">Play Games. Learn Anything——用游戏作为通用学习环境的 Agent 项目。编辑点评：与 Lumine 2 论文形成呼应，「游戏即 benchmark、游戏即训练场」的共识正在形成。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">游戏</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · ⭐110</div>
+    <div class="title"><a href="https://github.com/d3xvn/pawn">d3xvn/pawn</a></div>
+    <div class="summary">仅 0.94M 参数的国际象棋 Transformer，不用搜索就在 DeepMind 谜题基准上达到 74.6%。编辑点评：小而美的代表——证明在特定领域，极小模型 + 纯策略网络可以逼近搜索算法的水平，对端侧部署有启发。</div>
+    <div class="tags"><span class="tag">小模型</span><span class="tag">Transformer</span><span class="tag">博弈</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · ⭐49</div>
+    <div class="title"><a href="https://github.com/ddalcu/mote">ddalcu/mote</a></div>
+    <div class="summary">用 Zig + Metal 写的轻量推理引擎 + 终端编程 Agent，专为 Apple Silicon 上的 Qwen4-35B-A3B 优化。编辑点评：Zig 写推理引擎是最近的小趋势，配合 MoE 模型的端侧推理，Apple Silicon 的本地 AI 生态越来越完整。</div>
+    <div class="tags"><span class="tag">推理引擎</span><span class="tag">Apple Silicon</span><span class="tag">Zig</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · Awesome List 动态</div>
+    <div class="title"><a href="https://github.com/sindresorhus/awesome">sindresorhus/awesome</a></div>
+    <div class="summary">Awesome 主列表近日无新 commit。开放 PR 中 AI 相关的包括「AI Agent Tools」（#4396）和「AI Tokenomics」（#4394），反映社区对 Agent 工具链和 AI 经济学的持续关注。</div>
+    <div class="tags"><span class="tag">Awesome</span><span class="tag">社区动态</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的论文和动态指向同一个趋势：Agent 正在从「调用工具的聊天机器人」进化为「能自我改进的自主系统」。CodingDINO 把视觉表征变成可执行代码，Lumine 2 证明了通用 Agent 通关 3A 游戏的可行性，TMin 让 reward hacking 研究走出大厂实验室——这三件事放在一起看，Agent 的能力边界、评估方式和安全性研究都在快速成熟。具身智能一侧，小鹏 IRON 的定价和智元进东京写字楼，说明人形机器人的商业化不再是 PPT 故事，而是有明确时间表和定价策略的产业竞赛。最值得关注的信号是：当 Agent 能自己写代码、自己玩游戏、自己筛数据，人类研究者的角色正在从「训练者」变成「出题人」——设计好任务和评估，比设计好模型本身可能更重要。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-07 · Sources: arXiv, HuggingFace, GitHub, RobotOverflow</p>
+</div>
+
+</div>
+</body>
+</html>
