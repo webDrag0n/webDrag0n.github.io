@@ -1,8 +1,8 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:00",
   "weather": {
-    "main": "27°C Patchy rain nearby",
-    "sub": "今日 24~28°C，湿度 79%，体感 29°C"
+    "main": "26°C Patchy rain nearby",
+    "sub": "今日 24~28°C，湿度 85%，体感 28°C"
   },
   "todos": [
     {
@@ -13,7 +13,7 @@
     {
       "time": "20:00",
       "text": "晚间轻分享：莉莉周她說 12/12 深圳场倒计时 5 天，票务正常（¥168 起），如果他想去看可以",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
