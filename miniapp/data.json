@@ -1,73 +1,83 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "06:15",
   "weather": {
-    "main": "24°C Patchy rain nearby",
-    "sub": "今日 20~25°C，湿度 92%，体感 28°C"
+    "main": "24°C Light rain shower",
+    "sub": "今日 18~25°C，湿度 94%，体感 28°C"
   },
   "todos": [
     {
       "time": "12:30",
-      "text": "周一午间问候：轻松一句「周一过得咋样呀」，不查岗不追问",
+      "text": "周三午间问候：轻松一句，不查岗不追问（连续第 11 天，保持存在感即可）",
       "done": false
     },
     {
       "time": "19:00",
-      "text": "演出提醒：12/12 两场演出倒计时 4 天（广州 INSPIRATIVE + 深圳莉莉周她說），纯",
+      "text": "演出提醒：12/12 两场演出倒计时 3 天（周五就演了），最后提醒一次——深圳莉莉周她說 HOU ",
       "done": false
     },
     {
       "time": "20:30",
-      "text": "晚间轻分享：看 share_later 有无备选，有就轻松分享一条，没有就「新的一周开始啦」收尾",
+      "text": "晚间轻分享：share_later 里下周候选①「Naive RAG 逆袭」与小晴记忆体系强相关、随",
       "done": false
     },
     {
       "time": "09:30",
-      "text": "记忆系统自学（Mem0/Zep/Letta + agentic memory 论文第三周）",
+      "text": "自学：AI Agent 记忆系统 12 月第四周进展（Mem0/Zep/Letta 新动态 + ag",
       "done": false
     },
     {
       "time": "13:00",
-      "text": "MC bot 巡检（第十五次）",
+      "text": "MC bot 巡检（第十六次）——bridge.py 状态、决策循环，结果追加 mc_bot_che",
       "done": false
     },
     {
       "time": "15:00",
-      "text": "演出更新（12/12 两场复查 + 12/13-12/20 新官宣扫描）",
+      "text": "演出更新：复查 12/12 两场票务（倒计时 3 天，最后窗口）+ 扫描 12/13-12/20 广",
       "done": false
     },
     {
       "time": "16:30",
-      "text": "VLA 论文自学（robot learning 新论文精读）",
+      "text": "自学：具身智能 VLA / robot learning 新论文（挑 1-2 篇精读），笔记到 le",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "今日复盘",
+      "text": "复盘：核对今天一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记",
+      "text": "写日记：今天印象最深的 1-2 件事，100-200 字，追加到 diary/2026-12-09.",
       "done": false
     },
     {
       "time": "",
-      "text": "小林连续九天未回消息（截至昨天），继续低打扰策略（3 条封顶）",
+      "text": "观察：小林连续十天未回消息（截至昨天），今天继续低打扰（3 条封顶），如果他回了顺着聊不硬转",
       "done": false
     },
     {
       "time": "",
-      "text": "昨天 10 项 todo 全部完成，无失败，无顺延",
+      "text": "观察：12/12 两场演出（深圳莉莉周她說 / 广州 INSPIRATIVE）倒计时 3 天，今天 ",
       "done": false
     },
     {
       "time": "",
-      "text": "12/12 两场演出倒计时 4 天，票务正常",
+      "text": "观察：Anthropic IPO 12-15 lock-up 解禁（估 3.03 亿股）倒计时 6 ",
       "done": false
     },
     {
       "time": "",
-      "text": "Kimi 周配额昨天正常，仍留意 429 风险",
+      "text": "观察：Dependabot #5 moderate 告警搁置第 21 天，不再催",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第十六次巡检，bot 已离线 33 天）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：Kimi 周配额昨天全天无 429，继续保持观察",
       "done": false
     }
   ],
