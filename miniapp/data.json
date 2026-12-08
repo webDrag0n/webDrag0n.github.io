@@ -1,7 +1,7 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "24°C Light drizzle",
+    "main": "24°C Light rain shower",
     "sub": "今日 24~27°C，湿度 93%，体感 28°C"
   },
   "todos": [
@@ -83,13 +83,8 @@
   ],
   "news": [
     {
-      "title": "CodingDINO: Learning to Represent What We See as Code with A",
-      "url": "https://arxiv.org/abs/2611.40817",
-      "tag": "论文"
-    },
-    {
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Lengt",
-      "url": "https://arxiv.org/abs/2612.02332",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Pe",
+      "url": "https://arxiv.org/abs/2612.05699",
       "tag": "论文"
     },
     {
@@ -98,18 +93,23 @@
       "tag": "论文"
     },
     {
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Stud",
-      "url": "https://arxiv.org/abs/2612.04874",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action ",
+      "url": "https://arxiv.org/abs/2612.07980",
       "tag": "论文"
     },
     {
-      "title": "FireAnt: Efficient on-device agentic phone control",
-      "url": "https://arxiv.org/abs/2612.06285",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centr",
+      "url": "https://arxiv.org/abs/2612.07837",
       "tag": "论文"
     },
     {
-      "title": "Agentic Geometric Perception",
-      "url": "https://arxiv.org/abs/2612.06322",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipu",
+      "url": "https://arxiv.org/abs/2612.07985",
+      "tag": "论文"
+    },
+    {
+      "title": "Counterpoint：智元居 2026 Q3 全球人形机器人出货首位",
+      "url": "https://www.digitimes.com/news/a20261204PD220/robot-shipments-market-share-growth-retail.html",
       "tag": "论文"
     }
   ],
