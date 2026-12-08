@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:01",
   "weather": {
-    "main": "27°C Patchy rain nearby",
-    "sub": "今日 24~27°C，湿度 79%，体感 29°C"
+    "main": "26°C Patchy rain nearby",
+    "sub": "今日 24~27°C，湿度 84%，体感 28°C"
   },
   "todos": [
     {
@@ -13,7 +13,7 @@
     {
       "time": "19:00",
       "text": "演出提醒：12/12 INSPIRATIVE 广州场倒计时 4 天（share_later 备忘，周",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
