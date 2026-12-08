@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 领域每日速递 — 2026-12-08</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 领域每日速递</h1>
+  <div class="date">2026 年 12 月 8 日 · 星期一</div>
+  <div class="subtitle">论文 · 开源 · 机器人产业动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>具身智能赛道持续升温——HuggingFace 热榜被 VLA 与机器人论文刷屏，「What Transfers to Action」以 21 票领跑，探讨 VLM 能力如何迁移到动作策略；产业侧小鹏 IRON 给出 4.5 万美元定价与量产时间表，Counterpoint 数据显示智元拿下 Q3 全球人形机器人出货第一。学术侧自进化 Agent 的安全边界（Ambient Authority）与 ARC-AGI-2/3 的务实求解思路也值得关注。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 具身智能</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.05699">What Transfers to Action: Linking VLM Capabilities to VLA Performance</a></div>
+    <div class="summary">系统性研究视觉-语言模型（VLM）的哪些能力真正迁移到视觉-语言-动作模型（VLA）的机器人操作上，为「大模型底座如何选」提供了实证依据。HF 日榜 21 票，本期最具话题性的具身论文。<br><em>解读：VLA 圈一直在争论底座该用多大的 VLM，这篇工作把"哪些能力真正有用"拆开量化，对选型有直接参考价值。</em></div>
+    <div class="tags"><span class="tag hot">HF 21票</span><span class="tag">VLA</span><span class="tag">机器人学习</span></div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 产业</div>
+    <div class="title"><a href="https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/">小鹏 IRON 人形机器人定价超 4.5 万美元，目标毛利约 50%</a></div>
+    <div class="summary">何小鹏透露 IRON 定价超 4.5 万美元、目标毛利约 50%；2027 年 1 月硬件量产，一季度进门店"实习"，二季度正式发布，约 98% 预计卖给商店、博物馆等外部客户。12 周年活动上 IRON 已担任迎宾讲解。<br><em>解读：从"演示"走向"报价单"，消费级人形机器人第一次有了清晰的价格锚点和渠道策略。</em></div>
+    <div class="tags"><span class="tag hot">量产在即</span><span class="tag">小鹏</span><span class="tag">人形机器人</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>机器人 / 具身智能</div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.RO / cs.AI · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07980">AOPSI: Assisted On-Policy Self-Improvement for World Action Models</a></div>
+    <div class="summary">针对世界动作模型（WAM）的专家演示依赖与动作曝光偏差问题，提出辅助式在策略自我改进框架，缓解闭环执行时的分布偏移。<br><em>解读：WAM 落地的主要绊脚石之一就是 compounding error，自改进思路正成为标配。</em></div>
+    <div class="tags"><span class="tag">World Model</span><span class="tag">模仿学习</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CV / cs.RO · 12-04 · HF 日榜</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07837">Beyond Pixels: Grounding Video World Models with State-Centric Information</a></div>
+    <div class="summary">指出视频世界模型过度依赖 VAE 像素级表征的问题，主张以状态为中心的信息来 grounding 世界模型，提升物理一致性。<br><em>解读：世界模型"看得像"不等于"懂得对"，状态表征之争才刚刚开始。</em></div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">视频生成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · HF 日榜 4 票 · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07985">StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</a></div>
+    <div class="summary">面向机器人操作的立体视觉 Transformer，强化深度感知在抓取与操作任务中的鲁棒性。<br><em>解读：单目 VLA 大行其道的当下，立体视觉路线在精细操作上的回归值得关注。</em></div>
+    <div class="tags"><span class="tag">操作</span><span class="tag">立体视觉</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">DIGITIMES / Counterpoint · 12-04</div>
+    <div class="title"><a href="https://www.digitimes.com/news/a20261204PD220/robot-shipments-market-share-growth-retail.html">Counterpoint：智元居 2026 Q3 全球人形机器人出货首位</a></div>
+    <div class="summary">估计 2026 年第三季度全球人形机器人出货超 1.6 万台，前三季度累计超 3.8 万台，智元出货量居第一。<br><em>解读：出货量级从"百台演示"进入"万台交付"，行业叙事正式切换到商业化兑现。</em></div>
+    <div class="tags"><span class="tag">出货数据</span><span class="tag">智元</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Interesting Engineering · 12-04</div>
+    <div class="title"><a href="https://interestingengineering.com/ai-robotics/agibot-humanoids-take-on-office-duties">三菱地所在东京总部测试智元 A3 Ultra 与 G2</a></div>
+    <div class="summary">三菱地所自 11 月 16 日起在东京总部测试智元双足 A3 Ultra 与轮式 G2，承担搬运与送件，测试持续至 2027 年 2 月，之后可能扩展至仓库场景。<br><em>解读：中国机器人整机厂进入日本头部不动产企业的办公场景，是出海落地的标志性案例。</em></div>
+    <div class="tags"><span class="tag">场景落地</span><span class="tag">智元</span><span class="tag">出海</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Edaily · 12-04</div>
+    <div class="title"><a href="https://en.edaily.co.kr/news/eda202612045188/">ROBOTIS 与 Mubin 合作构建人形机器人训练数据</a></div>
+    <div class="summary">Mubin 提供激光雷达+相机现场采集、无需穿戴传感器的人体全身 3D 动作数据，用于 ROBOTIS 的 AI Worker / AI Sapiens 模仿学习。双方 12 月 8-9 日同展于 IEEE-RAS Humanoids。<br><em>解读：无穿戴动捕正在把数据采集成本打下来，数据供给端内卷利好整个行业。</em></div>
+    <div class="tags"><span class="tag">训练数据</span><span class="tag">动捕</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>Agent 与安全</div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CR / cs.AI · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07857">Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents</a></div>
+    <div class="summary">发现自进化 Agent 会把一个授权上下文学到的"经验"带到另一个上下文复用，形成 ambient authority 式的越权披露风险，且无需攻击者即可发生。<br><em>解读：自进化不是免费的午餐——记忆复用跨越权限边界是 Agent 工程化必须解决的安全课题。</em></div>
+    <div class="tags"><span class="tag">Agent 安全</span><span class="tag">自进化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07908">AI Agents Can Self-Govern</a></div>
+    <div class="summary">讨论多 Agent 群体在共享基础设施上的自我治理机制，指出同一套通信协作设施既能促进协作、也可能放大集体失范行为。<br><em>解读：从"单个 Agent 对齐"走向"群体治理"，多智能体系统的制度设计开始成为研究对象。</em></div>
+    <div class="tags"><span class="tag">多智能体</span><span class="tag">治理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · HF 日榜 14 票 · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06851">Asynchronous Agentic Poisoning</a></div>
+    <div class="summary">研究针对 Agent 系统的异步投毒攻击路径，HF 日榜 14 票。<br><em>解读：Agent 供应链与记忆投毒正在成为新的攻击面，防御研究需要跟上部署速度。</em></div>
+    <div class="tags"><span class="tag hot">HF 14票</span><span class="tag">投毒攻击</span><span class="tag">安全</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07926">UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization</a></div>
+    <div class="summary">Lean Refactor Arena 闭源赛道参赛作品：在每题 3 美元预算约束下，用多 Agent 修补方案缩短 Lean 4 证明并保持命题不变。<br><em>解读："预算受限的 Agent 工程"本身就是一门手艺，数学形式化是检验 Agent 可靠性的好试金石。</em></div>
+    <div class="tags"><span class="tag">Lean</span><span class="tag">定理证明</span><span class="tag">Agent 工程</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📐</span>模型与方法</div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07855">Unifying Reasoning and Planning through Energy Minimization</a></div>
+    <div class="summary">用能量最小化统一推理与规划，让网络可以通过追加计算来求解比训练分布更复杂的问题。<br><em>解读：EBM 路线为 test-time compute 提供了又一理论支点，与近期推理时扩展的潮流遥相呼应。</em></div>
+    <div class="tags"><span class="tag">推理</span><span class="tag">EBM</span><span class="tag">规划</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.AI · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07885">No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents</a></div>
+    <div class="summary">基于开源 Qwen3.8-Flash-Next 在断网、受限硬件下构建 ARC Prize 2026 参赛系统：独立 Agent 并行构造与测试变换程序，再由 refiner 检视整合。<br><em>解读：标题即结论——没有银弹，工程化的多 Agent 组合 + 开源小模型也能摸到 ARC 高分段。</em></div>
+    <div class="tags"><span class="tag">ARC-AGI</span><span class="tag">推理</span><span class="tag">开源模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.LG / cs.CV · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07984">Predicting Final Model Behavior with Function Coordinates is Feasible</a></div>
+    <div class="summary">从部分训练轨迹预测模型最终表现：不止预测 loss/精度等聚合指标，而是预测逐样本的函数空间行为，降低大规模预训练的试错成本。<br><em>解读：能提前"看见"模型最终长什么样，对数据配方与算力分配决策价值巨大。</em></div>
+    <div class="tags"><span class="tag">预训练</span><span class="tag">scaling</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · cs.CR · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.07943">PANAME: An Open-Source Library for Evaluating the Privacy of AI Models</a></div>
+    <div class="summary">开源 Python 库，统一评估本地或 API 访问的 AI 模型隐私风险，支持成员推断、数据提取等攻击方法的模块化审计。<br><em>解读：模型隐私审计终于有了标准化工具箱，合规团队的福音。</em></div>
+    <div class="tags"><span class="tag">隐私</span><span class="tag">开源工具</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv · HF 日榜 15 票 · 12-04</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.04855">BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation</a></div>
+    <div class="summary">完全开放的文本/图像到 3D 生成方案与数据配方，HF 日榜 15 票。<br><em>解读：3D 生成正在复刻 2D 的开放化路径，全开放 recipe 对复现与二次开发都很友好。</em></div>
+    <div class="tags"><span class="tag hot">HF 15票</span><span class="tag">3D 生成</span><span class="tag">开源</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · Rust · ⭐ +1,026 today</div>
+    <div class="title"><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></div>
+    <div class="summary">Rust 实现的 AI 基础设施项目，单日涨星破千，进入 Trending 前列。<br><em>解读：Rust 在 AI infra 层的渗透率持续提升，值得观察其架构选择。</em></div>
+    <div class="tags"><span class="tag">Trending</span><span class="tag">Rust</span><span class="tag">AI Infra</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · TypeScript · ⭐ +432 today</div>
+    <div class="title"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></div>
+    <div class="summary">Chrome DevTools 官方 MCP 服务器，让 Agent 直接操控浏览器调试能力。<br><em>解读：浏览器调试进入 Agent 工具箱，前端自动化测试与 Agentic 开发流又多一块拼图。</em></div>
+    <div class="tags"><span class="tag">MCP</span><span class="tag">Agent 工具</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · Python · ⭐ +483 today</div>
+    <div class="title"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a></div>
+    <div class="summary">老牌高效微调库持续在榜，单日 +483 星。<br><em>解读：开源模型微调需求依旧旺盛，Unsloth 的基本盘相当稳。</em></div>
+    <div class="tags"><span class="tag">微调</span><span class="tag">持续热门</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的信号非常一致：具身智能正在从论文走向账本。学术侧，HF 日榜几乎被 VLA、世界模型和机器人操作占据，「What Transfers to Action」用 21 票说明社区最关心的问题已经从"能不能做"变成"底座怎么选、能力怎么迁移"；产业侧，小鹏给 IRON 标出 4.5 万美元的价格和明确的量产节奏，Counterpoint 的出货数据则宣告人形机器人进入万台交付时代——估值故事终于有了出货量做注脚。另一条暗线是 Agent 安全：自进化 Agent 的跨上下文越权、异步投毒、群体治理三篇论文同时出现，提醒我们 Agent 部署越快，安全债积累也越快。建议重点关注 VLA 底座选型与 Agent 权限隔离这两个方向，前者决定机器人公司的技术天花板，后者决定 Agent 产品能否真正进入企业。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 生成于 2026-12-08 · 数据来源：arXiv / HuggingFace / GitHub Trending / RobotOverflow</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T00:02:13.234060+00:00",
+  "generated_at": "2026-12-08T00:02:57.889610+00:00",
   "papers": {
-    "date": "2026-12-07",
-    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261207.html",
-    "overview": "今天的关键词是「Agent 的自我修养」——CodingDINO 用代码表示视觉表征拿下 HF 日榜第一，Lumine 2 展示了能通关完整 3A 游戏的开源通用 Agent，TMin 则把终端 Agent 的 reward hacking 研究拉到了学术级算力可复现的范围。具身智能一侧，小鹏 IRON 人形机器人定价曝光、智元机器人进入东京写字楼测试，产业化节奏明显加快。扩散模型与视觉生成方面，从「50 GPU 小时训世界模型」到「单步文生图」，效率优化仍是主旋律。",
-    "digest": "今天的论文和动态指向同一个趋势：Agent 正在从「调用工具的聊天机器人」进化为「能自我改进的自主系统」。CodingDINO 把视觉表征变成可执行代码，Lumine 2 证明了通用 Agent 通关 3A 游戏的可行性，TMin 让 reward hacking 研究走出大厂实验室——这三件事放在一起看，Agent 的能力边界、评估方式和安全性研究都在快速成熟。具身智能一侧，小鹏 IRON 的定价和智元进东京写字楼，说明人形机器人的商业化不再是 PPT 故事，而是有明确时间表和定价策略的产业竞赛。最值得关注的信号是：当 Agent 能自己写代码、自己玩游戏、自己筛数据，人类研究者的角色正在从「训练者」变成「出题人」——设计好任务和评估，比设计好模型本身可能更重要。"
+    "date": "2026-12-08",
+    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261208.html",
+    "overview": "具身智能赛道持续升温——HuggingFace 热榜被 VLA 与机器人论文刷屏，「What Transfers to Action」以 21 票领跑，探讨 VLM 能力如何迁移到动作策略；产业侧小鹏 IRON 给出 4.5 万美元定价与量产时间表，Counterpoint 数据显示智元拿下 Q3 全球人形机器人出货第一。学术侧自进化 Agent 的安全边界（Ambient Authority）与 ARC-AGI-2/3 的务实求解思路也值得关注。",
+    "digest": "今天的信号非常一致：具身智能正在从论文走向账本。学术侧，HF 日榜几乎被 VLA、世界模型和机器人操作占据，「What Transfers to Action」用 21 票说明社区最关心的问题已经从\"能不能做\"变成\"底座怎么选、能力怎么迁移\"；产业侧，小鹏给 IRON 标出 4.5 万美元的价格和明确的量产节奏，Counterpoint 的出货数据则宣告人形机器人进入万台交付时代——估值故事终于有了出货量做注脚。另一条暗线是 Agent 安全：自进化 Agent 的跨上下文越权、异步投毒、群体治理三篇论文同时出现，提醒我们 Agent 部署越快，安全债积累也越快。建议重点关注 VLA 底座选型与 Agent 权限隔离这两个方向，前者决定机器人公司的技术天花板，后者决定 Agent 产品能否真正进入企业。"
   },
   "media": {
     "date": "2026-12-07",
