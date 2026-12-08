@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:02:57.889610+00:00",
+  "generated_at": "2026-12-08T17:06:57.283560+00:00",
   "papers": {
     "date": "2026-12-08",
     "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261208.html",
@@ -7,9 +7,9 @@
     "digest": "今天的信号非常一致：具身智能正在从论文走向账本。学术侧，HF 日榜几乎被 VLA、世界模型和机器人操作占据，「What Transfers to Action」用 21 票说明社区最关心的问题已经从\"能不能做\"变成\"底座怎么选、能力怎么迁移\"；产业侧，小鹏给 IRON 标出 4.5 万美元的价格和明确的量产节奏，Counterpoint 的出货数据则宣告人形机器人进入万台交付时代——估值故事终于有了出货量做注脚。另一条暗线是 Agent 安全：自进化 Agent 的跨上下文越权、异步投毒、群体治理三篇论文同时出现，提醒我们 Agent 部署越快，安全债积累也越快。建议重点关注 VLA 底座选型与 Agent 权限隔离这两个方向，前者决定机器人公司的技术天花板，后者决定 Agent 产品能否真正进入企业。"
   },
   "media": {
-    "date": "2026-12-07",
-    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261207.html",
-    "overview": "12月5日至6日，AI 圈焦点集中在「模型效率与开源突围」：DeepSeek 被爆改成循环 Transformer，4 张 GPU 即可循环 8 轮；Claude 预训练 loss 曲线罕见公开，实际算力消耗远低于外界预期；国产 15B 奥数金牌模型开源，手机即可运行。行业侧，英伟达 CUDA 在 GitHub 遭「开源」、OpenAI 被曝融资遇冷、黄仁勋陷入「古典 CEO」争议；MSRA 开源 Agent 框架以极简 bash 方案跑赢御三家官方 Harness，Agent 工程化竞争进入新阶段。",
-    "digest": "当「更大」不再是唯一叙事，效率与开放成为昨日 AI 圈的主线。DeepSeek 的循环 Transformer 用 4 张 GPU 撬动 8 轮推理，Claude 公开的 loss 曲线则暗示顶级模型的算力消耗远低于外界想象——规模法则的边际成本正在被重新定价。与此同时，CUDA 被「开源」与 MSRA 用一个 bash 脚本跑赢御三家官方框架，分别从技术栈底层和工程方法论两端，动摇着巨头的护城河叙事。资本侧，OpenAI 融资遇冷的传闻与黄仁勋的「古典 CEO」争议，则提醒市场：算力霸权与模型领先都不构成永久门票。对从业者而言，与其追逐参数规模，不如关注推理效率、Agent 工程化与端侧部署这三条更务实的曲线——它们决定了 AI 从演示走向生产力的真实速度。"
+    "date": "2026-12-08",
+    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261208.html",
+    "overview": "AI 数学能力继续“屠榜”：Levent Alpöge 借助 Claude 在黎曼猜想之后又官宣攻克 ABC 猜想方向的关键突破，一份 450 万行匿名 Lean 代码通过机器验证、推平卡了 62 年的代数几何“奇点消解”正特征难题，36氪更统计 Claude 已连破 8 大世纪猜想。产业侧，OpenAI、微软、英伟达与 Notion 组建 Agent 共享上下文联盟（谷歌、Anthropic 缺席），MiniMax M4 以 SSD 缓存架构在昇腾 950DT 上跑出 3 倍于 GB300 的解码吞吐，DeepSeek-V4-Flash API 开启公测。资本与监管同样热闹：特斯拉与 SpaceX 合并告吹，万斯称黄仁勋听证表明国会应加强出口管制，DeepSeek 三个月第三次出手投资具身智能公司。",
+    "digest": "12月8日的AI圈，被数学狠狠刷了屏。Levent Alpöge借Claude在黎曼猜想后再攻ABC猜想，450万行匿名Lean代码推平62年“奇点消解”难题，36氪统计Claude已连破8大世纪猜想——AI正在从“解题工具”变成“数学合作者”，连OpenAI首席科学家都罕见预警：预训练大爆发在即，人类必须设立停止点。产业侧同样精彩：OpenAI、微软、英伟达、Notion组建Agent共享上下文联盟，谷歌与Anthropic缺席；MiniMax M4用SSD缓存架构在昇腾950DT上跑出3倍于GB300的吞吐，国产算力+开源模型打出组合拳。资本层面，特斯拉SpaceX合并告吹，DeepSeek三个月三投具身智能。当模型能力开始触碰人类知识边界，监管与算力博弈只会更激烈——这既是最好的时代，也是最需要冷静的时代。"
   }
 }

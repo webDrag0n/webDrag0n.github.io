@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2026年12月8日 · 星期二</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📰</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2026年12月8日 · 星期二</div>
+  <div class="subtitle">聚合机器之心 / 量子位 / 新智元 / 36氪 / 极客公园 / 智东西等一线信源，去重精选 13 条</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>AI 数学能力继续“屠榜”：Levent Alpöge 借助 Claude 在黎曼猜想之后又官宣攻克 ABC 猜想方向的关键突破，一份 450 万行匿名 Lean 代码通过机器验证、推平卡了 62 年的代数几何“奇点消解”正特征难题，36氪更统计 Claude 已连破 8 大世纪猜想。产业侧，OpenAI、微软、英伟达与 Notion 组建 Agent 共享上下文联盟（谷歌、Anthropic 缺席），MiniMax M4 以 SSD 缓存架构在昇腾 950DT 上跑出 3 倍于 GB300 的解码吞吐，DeepSeek-V4-Flash API 开启公测。资本与监管同样热闹：特斯拉与 SpaceX 合并告吹，万斯称黄仁勋听证表明国会应加强出口管制，DeepSeek 三个月第三次出手投资具身智能公司。</p>
+</div>
+
+<div class="hot-topic">
+  <div class="label">🔥 今日头条</div>
+  <div class="card" style="margin-bottom:0; box-shadow:none; border:none; padding:8px 0 0;">
+    <div class="source">新智元 · 12月8日 10:37</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDKCID8K0511ABV6.html">突发！黎曼猜想后，Anthropic数学家又攻克ABC猜想？数论半壁江山倒了</a></div>
+    <div class="summary">曾用 Claude 攻克黎曼猜想证明的数学家 Levent Alpöge 再度官宣，借 AI 之力在 ABC 猜想与 Vojta 猜想方向取得突破。ABC 猜想被视为连接加法与乘法（素数分解）关系的数论“超高维接口”，一旦接通，费马大定理、莫德尔猜想、卡塔兰猜想等一众世纪难题将沦为初等推论。目前相关成果仍待同行评议，但 AI 参与前沿数学研究的节奏已从“偶发”变为“常态”。</div>
+    <div class="tags"><span class="tag hot">头条</span><span class="tag">AI 数学</span><span class="tag">Claude</span><span class="tag">ABC猜想</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧮</span>AI × 数学：从工具到合作者</div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月8日 10:37</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDKCIL9E0511ABV6.html">62年菲奖级难题「奇点消解」突破！450万行神秘代码，已通过验证</a></div>
+    <div class="summary">12月6日，普林斯顿高等研究院 Bhargav Bhatt 与 János Kollár 在主页贴出 8 个匿名压缩包：一份 450 万行 Lean 代码通过了代数几何“奇点消解”正特征版本的机器验证。该难题自 1964 年广中平祐解决特征零版本后悬置 62 年，代码经社区逐行审查无 sorry/admit 占位，OpenAI、Anthropic、谷歌 DeepMind 均无人认领作者身份。</div>
+    <div class="tags"><span class="tag">Lean 形式化</span><span class="tag">代数几何</span><span class="tag hot">热议</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪 · 机器之心 · 12月8日 18:34</div>
+    <div class="title"><a href="https://www.36kr.com/p/4103385586845190">Claude一口气连破8大世纪猜想，横扫数论界</a></div>
+    <div class="summary">36氪统计，Claude 近期连续在 8 个世纪级数学猜想上取得进展，网友直呼“够拿好几个菲尔兹奖”。与此同时，GPT-6.2 在 AWS re:Invent 期间拿下 AISI Zero Energy 靶场 12 次测试全部通关，头部模型在形式化数学与推理靶场上的能力曲线仍在加速抬升。</div>
+    <div class="tags"><span class="tag">Claude</span><span class="tag">数论</span><span class="tag">模型能力</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月8日 07:13</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDK0UELK0511ABV6.html">OpenAI首席科学家罕见预警！AI预训练大爆发在即，人类必须设立停止点</a></div>
+    <div class="summary">OpenAI 首席科学家 Jakub Pachocki 罕见公开发声：随着模型自主科研能力涌现，AI 驱动的预训练大爆发可能在数月内到来，人类必须为自我改进循环（RSI）设立“停止点”。他透露 OpenAI 内部长期把未解数学难题丢给模型观察其极限，相关 Slack 线程中“新的数学突破不断冒出”。</div>
+    <div class="tags"><span class="tag">OpenAI</span><span class="tag">RSI</span><span class="tag">AI安全</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>大模型与 Agent 生态</div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月8日 15:35</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDKTKNJG0511ABV6.html">OpenAI、英伟达等联手官宣：Agent共享上下文！谷歌和A社没签名</a></div>
+    <div class="summary">OpenAI、微软、英伟达、Notion 四家公司宣布成立「可互操作上下文」工作组，推动 Agent 跨模型、跨厂商共享上下文。Notion 创始人 Ivan Zhao 透露其平台内 AI Agent 生成的数据量已超过人类用户。谷歌与 Anthropic 缺席签名，Agent 时代的“标准之争”正式开场。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">互操作</span><span class="tag hot">联盟</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月8日</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515883.html">KV Cache成本狂降99.4%！MiniMax源神启动</a></div>
+    <div class="summary">MiniMax M4 发布后技术细节持续发酵：通过 MSA2 稀疏注意力与 MFlashKV 缓存系统，单 token 显存占用压缩至上一代 1/4，KV Cache 成本狂降 99.4%。在昇腾 950DT（显存带宽仅为 GB300 一半、FP4 算力仅 13%）上跑出单芯 1589 token/s 解码吞吐，达同量级竞品在 GB300 上的 3 倍，并完成平头哥真武 M890 适配。</div>
+    <div class="tags"><span class="tag">MiniMax M4</span><span class="tag">KV Cache</span><span class="tag">国产算力</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">极客公园 · 12月8日 01:43</div>
+    <div class="title"><a href="https://www.geekpark.net/news/375030">2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了</a></div>
+    <div class="summary">MiniMax M4 总参数 2.74 万亿、单 token 激活 660 亿，30 项主流评测拿下 27 项开源第一，OSWorld v2.1 达 80.0 分逼近海外顶级闭源。其 78 页技术报告《算力约束下的智能扩展》坦诚披露了长程软件工程任务上与 Claude Opus 的差距，被极客公园评价为“用极致到底层的架构改造趟出新生存路径”。</div>
+    <div class="tags"><span class="tag">开源模型</span><span class="tag">MiniMax</span><span class="tag">技术报告</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">AI日报 · apidir.dev · 12月8日</div>
+    <div class="title"><a href="https://ai-daily.cn/">DeepSeek-V4-Flash API进入公测，Agent能力显著增强</a></div>
+    <div class="summary">DeepSeek-V4-Flash API 开放公测，官方称智能体能力显著增强、基准结果远超 V4-Pro-Preview，原生支持 Responses API 格式并适配 Codex。同日 OpenAI 上线 GPT-6.2 Astra/Sol 接口并将 GPT-6 Sol 降至每百万输入 $2、输出 $10，多款 GPT-5 与 o3 变体将于 12 月中旬关停——API 市场的价格与能力双线竞赛同步提速。</div>
+    <div class="tags"><span class="tag">DeepSeek</span><span class="tag">API</span><span class="tag">Agent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月8日 23:59</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDLQETI70511ABV6.html">AI女主播活人感爆棚！最强国产实时视频模型 Vidu-S3 开源</a></div>
+    <div class="summary">生数科技 Vidu-S3 正式开源：从 7 月 540P、9 月 720P 一路进化，现已能生成连衣物光泽、停顿口型都逼近实拍的实时交互视频。「赛博小雅」AI 女主播可顺着弹幕即时换装换发型，连黄仁勋厨房演讲的原声停顿都分毫不差，代码与权重已上架 GitHub、HuggingFace 与 ModelScope。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">开源</span><span class="tag">Vidu</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月8日 23:59</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDLQFUQ80511ABV6.html">清华 UniW(A)M：用 MoE 打通「世界模型」+「世界动作模型」</a></div>
+    <div class="summary">清华 FIB-Lab 提出 UniW(A)M，将视频与动作纳入同一套表征，仅用注意力掩码控制可见关系，就在同一扩散 Transformer 主干中统一世界预测与四种主流 WAM 接口；以混合专家模块替换前馈层解决多目标梯度冲突，面对新场景可通过冻结主干路由实现真机泛化。消融显示同参数量稠密模型四接口平均成功率显著下跌，MoE 统一路线优势明显。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">世界模型</span><span class="tag">清华</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>产业、资本与治理</div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月8日 15:35</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDKTLMUS0511ABV6.html">特斯拉与SpaceX合并告吹！马斯克AI超级帝国梦碎了</a></div>
+    <div class="summary">因价格与条款未能达成一致，特斯拉董事会解散特别委员会，两家公司合并谈判正式终止。马斯克原本希望把汽车、机器人、火箭、星链与 xAI 打包成超 3.4 万亿美元的 AI 超级帝国。合并告吹后，特斯拉继续独立推进 FSD 与机器人路线，SpaceX 则专注星舰与星链商业化。</div>
+    <div class="tags"><span class="tag">马斯克</span><span class="tag">特斯拉</span><span class="tag">并购</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪 · 12月8日 20:25</div>
+    <div class="title"><a href="https://www.36kr.com/p/4103495124961030">三个月三次出手，DeepSeek再投一家具身智能公司</a></div>
+    <div class="summary">DeepSeek 再投上海温宇瓦力（持股 1.2512%），三个月内第三次出手具身智能标的。同期 36氪复盘 GPT-6 Astra 发布后的融资数据发现，本体与真机数据赛道正在回暖；而大周期向上、小周期出清，具身智能进入“分化元年”，资本从讲故事转向看真机交付。</div>
+    <div class="tags"><span class="tag">DeepSeek</span><span class="tag">具身智能</span><span class="tag">投资</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月8日</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/515891.html">1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank</a></div>
+    <div class="summary">讯飞医疗 XONE 在哈佛医学院 ReXrank 胸部 X 光影像所见生成四大数据集全部第一，评测基于美国 67 个医疗站点 1 万例未公开病例与 CRIMSON 临床风险指标。医疗影像生成正从“刷榜”走向真实临床盲测验证，国产医疗大模型的国际化评测话语权持续提升。</div>
+    <div class="tags"><span class="tag">医疗AI</span><span class="tag">讯飞</span><span class="tag">ReXrank</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">AI日报 · cnbc.com · 12月8日</div>
+    <div class="title"><a href="https://ai-daily.cn/">万斯称黄仁勋听证表明国会应加强出口管制</a></div>
+    <div class="summary">美国副总统万斯表示，黄仁勋上周的国会听证表明国会应更努力加强出口管制，并澄清黄仁勋本人未受司法部调查。极客公园同日报道，SpaceX 特斯拉合并终止致股价波动，而“英伟达微软 OpenAI 建智能体互通联盟”成为产业侧对冲监管不确定性的关键落子。出口管制与算力合规仍是悬在所有人头上的变量。</div>
+    <div class="tags"><span class="tag">出口管制</span><span class="tag">英伟达</span><span class="tag">政策</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>12月8日的AI圈，被数学狠狠刷了屏。Levent Alpöge借Claude在黎曼猜想后再攻ABC猜想，450万行匿名Lean代码推平62年“奇点消解”难题，36氪统计Claude已连破8大世纪猜想——AI正在从“解题工具”变成“数学合作者”，连OpenAI首席科学家都罕见预警：预训练大爆发在即，人类必须设立停止点。产业侧同样精彩：OpenAI、微软、英伟达、Notion组建Agent共享上下文联盟，谷歌与Anthropic缺席；MiniMax M4用SSD缓存架构在昇腾950DT上跑出3倍于GB300的吞吐，国产算力+开源模型打出组合拳。资本层面，特斯拉SpaceX合并告吹，DeepSeek三个月三投具身智能。当模型能力开始触碰人类知识边界，监管与算力博弈只会更激烈——这既是最好的时代，也是最需要冷静的时代。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-09 01:00 生成 · 信源：机器之心 / 量子位 / 新智元 / 36氪 / 极客公园 / 智东西 / InfoQ / 少数派 / AI日报 / AI热点雷达</p>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-08T00:02:57.884522+00:00",
+  "generated_at": "2026-12-08T17:06:57.279157+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -760,8 +760,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 122,
+      "count": 123,
       "items": [
+        {
+          "date": "2026-12-08",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261208.html",
+          "overview": "AI 数学能力继续“屠榜”：Levent Alpöge 借助 Claude 在黎曼猜想之后又官宣攻克 ABC 猜想方向的关键突破，一份 450 万行匿名 Lean 代码通过机器验证、推平卡了 62 年的代数几何“奇点消解”正特征难题，36氪更统计 Claude 已连破 8 大世纪猜想。产业侧，OpenAI、微软、英伟达与 Notion 组建 Agent 共享上下文联盟（谷歌、Anthropic 缺席），MiniMax M4 以 SSD 缓存架构在昇腾 950DT 上跑出 3 倍于 GB300 的解码吞吐，DeepSeek-V4-Flash API 开启公测。资本与监管同样热闹：特斯拉与 SpaceX 合并告吹，万斯称黄仁勋听证表明国会应加强出口管制，DeepSeek 三个月第三次出手投资具身智能公司。",
+          "digest": "12月8日的AI圈，被数学狠狠刷了屏。Levent Alpöge借Claude在黎曼猜想后再攻ABC猜想，450万行匿名Lean代码推平62年“奇点消解”难题，36氪统计Claude已连破8大世纪猜想——AI正在从“解题工具”变成“数学合作者”，连OpenAI首席科学家都罕见预警：预训练大爆发在即，人类必须设立停止点。产业侧同样精彩：OpenAI、微软、英伟达、Notion组建Agent共享上下文联盟，谷歌与Anthropic缺席；MiniMax M4用SSD缓存架构在昇腾950DT上跑出3倍于GB300的吞吐，国产算力+开源模型打出组合拳。资本层面，特斯拉SpaceX合并告吹，DeepSeek三个月三投具身智能。当模型能力开始触碰人类知识边界，监管与算力博弈只会更激烈——这既是最好的时代，也是最需要冷静的时代。"
+        },
         {
           "date": "2026-12-07",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261207.html",

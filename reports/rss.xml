@@ -5,13 +5,20 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:02:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:06:57 +0000</lastBuildDate>
     <item>
       <title>AI 论文速递 — 2026-12-08</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261208.html</link>
       <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261208.html</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
       <description>具身智能赛道持续升温——HuggingFace 热榜被 VLA 与机器人论文刷屏，「What Transfers to Action」以 21 票领跑，探讨 VLM 能力如何迁移到动作策略；产业侧小鹏 IRON 给出 4.5 万美元定价与量产时间表，Counterpoint 数据显示智元拿下 Q3 全球人形机器人出货第一。学术侧自进化 Agent 的安全边界（Ambient Authority）与 ARC-AGI-2/3 的务实求解思路也值得关注。</description>
+    </item>
+    <item>
+      <title>AI 科技日报 — 2026-12-08</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261208.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261208.html</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <description>AI 数学能力继续“屠榜”：Levent Alpöge 借助 Claude 在黎曼猜想之后又官宣攻克 ABC 猜想方向的关键突破，一份 450 万行匿名 Lean 代码通过机器验证、推平卡了 62 年的代数几何“奇点消解”正特征难题，36氪更统计 Claude 已连破 8 大世纪猜想。产业侧，OpenAI、微软、英伟达与 Notion 组建 Agent 共享上下文联盟（谷歌、Anthropic 缺席），MiniMax M4 以 SSD 缓存架构在昇腾 950DT 上跑出 3 倍于 GB300 的解码吞吐，DeepSeek-V4-Flash API 开启公测。资本与监管同样热闹：特斯拉与 Spa</description>
     </item>
     <item>
       <title>AI 论文速递 — 2026-12-07</title>
