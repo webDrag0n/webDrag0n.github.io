@@ -1,8 +1,8 @@
 {
-  "updated_at": "13:01",
+  "updated_at": "15:04",
   "weather": {
-    "main": "26°C Light rain shower",
-    "sub": "今日 24~27°C，湿度 82%，体感 29°C"
+    "main": "27°C Light rain shower",
+    "sub": "今日 24~27°C，湿度 76%，体感 30°C"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "15:00",
       "text": "演出更新：复查 12/12 两场票务 + 扫描 12/13-12/20 广深新官宣，更新 music",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
