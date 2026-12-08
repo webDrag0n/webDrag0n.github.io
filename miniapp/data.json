@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:33",
   "weather": {
-    "main": "27°C Light rain shower",
-    "sub": "今日 24~27°C，湿度 76%，体感 30°C"
+    "main": "27°C Patchy rain nearby",
+    "sub": "今日 24~27°C，湿度 79%，体感 29°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "16:30",
       "text": "自学：具身智能 VLA / robot learning 新论文（挑 1-2 篇精读），笔记到 le",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
