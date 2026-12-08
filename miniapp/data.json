@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "12:30",
   "weather": {
     "main": "26°C Light rain shower",
     "sub": "今日 24~27°C，湿度 82%，体感 29°C"
@@ -8,7 +8,7 @@
     {
       "time": "12:30",
       "text": "周一午间问候：轻松一句，不查岗不追问，提一句「这周有新的一周呀」",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
