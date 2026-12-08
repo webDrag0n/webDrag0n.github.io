@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:32",
+  "updated_at": "20:31",
   "weather": {
     "main": "26°C Patchy rain nearby",
     "sub": "今日 24~27°C，湿度 84%，体感 28°C"
@@ -18,7 +18,7 @@
     {
       "time": "20:30",
       "text": "晚间轻分享：今天刷到的好内容（如有）或一句「新的一周开始啦」，保持自然存在感",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
