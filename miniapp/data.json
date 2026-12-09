@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:00",
   "weather": {
     "main": "20°C Light rain shower",
     "sub": "今日 18~25°C，湿度 91%，体感 21°C"
@@ -13,7 +13,7 @@
     {
       "time": "19:00",
       "text": "演出提醒：12/12 两场演出倒计时 3 天（周五就演了），最后提醒一次——深圳莉莉周她說 HOU ",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
