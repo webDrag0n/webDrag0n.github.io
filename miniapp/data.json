@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "24°C Light rain shower",
-    "sub": "今日 18~25°C，湿度 94%，体感 28°C"
+    "main": "23°C Light rain shower",
+    "sub": "今日 18~25°C，湿度 94%，体感 27°C"
   },
   "todos": [
     {
@@ -83,33 +83,33 @@
   ],
   "news": [
     {
-      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Pe",
-      "url": "https://arxiv.org/abs/2612.05699",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programma",
+      "url": "https://arxiv.org/abs/2612.11222",
       "tag": "论文"
     },
     {
-      "title": "小鹏 IRON 人形机器人定价超 4.5 万美元，目标毛利约 50%",
-      "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constra",
+      "url": "https://arxiv.org/abs/2612.11484",
       "tag": "论文"
     },
     {
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action ",
-      "url": "https://arxiv.org/abs/2612.07980",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transfor",
+      "url": "https://arxiv.org/abs/2612.11533",
       "tag": "论文"
     },
     {
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centr",
-      "url": "https://arxiv.org/abs/2612.07837",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills fo",
+      "url": "https://arxiv.org/abs/2612.02290",
       "tag": "论文"
     },
     {
-      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipu",
-      "url": "https://arxiv.org/abs/2612.07985",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data",
+      "url": "https://arxiv.org/abs/2612.11007",
       "tag": "论文"
     },
     {
-      "title": "Counterpoint：智元居 2026 Q3 全球人形机器人出货首位",
-      "url": "https://www.digitimes.com/news/a20261204PD220/robot-shipments-market-share-growth-retail.html",
+      "title": "The Illusion of Success: Why Valid Demonstrations Break Visu",
+      "url": "https://arxiv.org/abs/2612.10781",
       "tag": "论文"
     }
   ],
