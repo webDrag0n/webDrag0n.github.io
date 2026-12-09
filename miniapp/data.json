@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "12:30",
   "weather": {
     "main": "23°C Light rain",
     "sub": "今日 18~25°C，湿度 89%，体感 27°C"
@@ -8,7 +8,7 @@
     {
       "time": "12:30",
       "text": "周三午间问候：轻松一句，不查岗不追问（连续第 11 天，保持存在感即可）",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
