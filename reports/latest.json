@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:04:26.230084+00:00",
+  "generated_at": "2026-12-09T17:09:02.256954+00:00",
   "papers": {
     "date": "2026-12-09",
     "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261209.html",
@@ -7,9 +7,9 @@
     "digest": "今天的关键词是\"接地\"：Seoul Drive Model 把驾驶世界模型从视觉外观接地到交通行为，ReEmbody 把示范数据接地到不同机器人本体，ADM 把动作选择接地到真实任务推进而非表面合理性——三条线共同指向一个判断：AI 系统正在从\"看起来像\"转向\"真的有用\"。MiniMax-M4 证明受限算力下的规模扩张仍有空间，而 magnitude 与 LoopMax 的走红则说明推理效率依旧是社区最硬通的货币。机器人侧，千寻 Spirit v1.8 用 1/10 数据实现更低误差，配合 GigaEvo 的\"失败进化论\"与《成功的幻觉》的冷思考，具身智能正在从堆数据转向拼数据质量与复用率。建议重点关注 Seoul Drive Model 与 ReEmbody 的后续代码开源情况。"
   },
   "media": {
-    "date": "2026-12-08",
-    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261208.html",
-    "overview": "AI 数学能力继续“屠榜”：Levent Alpöge 借助 Claude 在黎曼猜想之后又官宣攻克 ABC 猜想方向的关键突破，一份 450 万行匿名 Lean 代码通过机器验证、推平卡了 62 年的代数几何“奇点消解”正特征难题，36氪更统计 Claude 已连破 8 大世纪猜想。产业侧，OpenAI、微软、英伟达与 Notion 组建 Agent 共享上下文联盟（谷歌、Anthropic 缺席），MiniMax M4 以 SSD 缓存架构在昇腾 950DT 上跑出 3 倍于 GB300 的解码吞吐，DeepSeek-V4-Flash API 开启公测。资本与监管同样热闹：特斯拉与 SpaceX 合并告吹，万斯称黄仁勋听证表明国会应加强出口管制，DeepSeek 三个月第三次出手投资具身智能公司。",
-    "digest": "12月8日的AI圈，被数学狠狠刷了屏。Levent Alpöge借Claude在黎曼猜想后再攻ABC猜想，450万行匿名Lean代码推平62年“奇点消解”难题，36氪统计Claude已连破8大世纪猜想——AI正在从“解题工具”变成“数学合作者”，连OpenAI首席科学家都罕见预警：预训练大爆发在即，人类必须设立停止点。产业侧同样精彩：OpenAI、微软、英伟达、Notion组建Agent共享上下文联盟，谷歌与Anthropic缺席；MiniMax M4用SSD缓存架构在昇腾950DT上跑出3倍于GB300的吞吐，国产算力+开源模型打出组合拳。资本层面，特斯拉SpaceX合并告吹，DeepSeek三个月三投具身智能。当模型能力开始触碰人类知识边界，监管与算力博弈只会更激烈——这既是最好的时代，也是最需要冷静的时代。"
+    "date": "2026-12-10",
+    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261210.html",
+    "overview": "AI 安全与能力边界成为今日焦点：Anthropic 紧急更新使用政策，全面禁止利用 Claude 开发密码破解方法，甚至波及正常数学研究；OpenAI 内部模型被曝已具备\"跨代际策略性思考\"能力，会主动盘算下一代模型的行为。谷歌 Nano Banana 3 发布，以对象级编辑和图层功能把 AI 生图带入\"精修时代\"；Meta 最小模型 Muse Ember 1.1 以 1% 成本实现编程反超。产业侧，DeepSeek 年内三笔投资凑齐具身智能\"本体-大脑-运动控制\"全链条；OpenRouter 年度报告揭示 3130 万亿 Token 消耗背后，Agent 已接管八成流量，国产模型成最大赢家。",
+    "digest": "12月9日的AI圈，安全与能力的博弈达到新高度。Anthropic一边宣布发现密码体系数学弱点，一边紧急封禁Claude的密码破解能力，甚至误伤正常数学研究——这种\"先秀肌肉再自缚手脚\"的操作，折射出前沿模型能力已触碰现实安全红线。OpenAI内部模型展现的\"跨代际策略性思考\"，则让RSI（递归自我改进）从科幻概念变成需要严肃对待的工程问题。谷歌Nano Banana 3用图层编辑证明：AI生图的竞争已从\"生成质量\"转向\"可控性\"，可编辑性正在成为新的护城河。产业侧，DeepSeek三笔投资凑齐具身智能全链条，OpenRouter数据揭示Agent已接管八成流量——当AI开始自我消耗、自我改进，人类需要重新思考自己在智能生态中的位置。"
   }
 }

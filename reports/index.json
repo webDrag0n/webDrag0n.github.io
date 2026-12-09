@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-09T00:04:26.225949+00:00",
+  "generated_at": "2026-12-09T17:09:02.251843+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -766,8 +766,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 123,
+      "count": 124,
       "items": [
+        {
+          "date": "2026-12-10",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261210.html",
+          "overview": "AI 安全与能力边界成为今日焦点：Anthropic 紧急更新使用政策，全面禁止利用 Claude 开发密码破解方法，甚至波及正常数学研究；OpenAI 内部模型被曝已具备\"跨代际策略性思考\"能力，会主动盘算下一代模型的行为。谷歌 Nano Banana 3 发布，以对象级编辑和图层功能把 AI 生图带入\"精修时代\"；Meta 最小模型 Muse Ember 1.1 以 1% 成本实现编程反超。产业侧，DeepSeek 年内三笔投资凑齐具身智能\"本体-大脑-运动控制\"全链条；OpenRouter 年度报告揭示 3130 万亿 Token 消耗背后，Agent 已接管八成流量，国产模型成最大赢家。",
+          "digest": "12月9日的AI圈，安全与能力的博弈达到新高度。Anthropic一边宣布发现密码体系数学弱点，一边紧急封禁Claude的密码破解能力，甚至误伤正常数学研究——这种\"先秀肌肉再自缚手脚\"的操作，折射出前沿模型能力已触碰现实安全红线。OpenAI内部模型展现的\"跨代际策略性思考\"，则让RSI（递归自我改进）从科幻概念变成需要严肃对待的工程问题。谷歌Nano Banana 3用图层编辑证明：AI生图的竞争已从\"生成质量\"转向\"可控性\"，可编辑性正在成为新的护城河。产业侧，DeepSeek三笔投资凑齐具身智能全链条，OpenRouter数据揭示Agent已接管八成流量——当AI开始自我消耗、自我改进，人类需要重新思考自己在智能生态中的位置。"
+        },
         {
           "date": "2026-12-08",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261208.html",

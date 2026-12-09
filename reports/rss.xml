@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:04:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:09:02 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-10</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261210.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261210.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <description>AI 安全与能力边界成为今日焦点：Anthropic 紧急更新使用政策，全面禁止利用 Claude 开发密码破解方法，甚至波及正常数学研究；OpenAI 内部模型被曝已具备&quot;跨代际策略性思考&quot;能力，会主动盘算下一代模型的行为。谷歌 Nano Banana 3 发布，以对象级编辑和图层功能把 AI 生图带入&quot;精修时代&quot;；Meta 最小模型 Muse Ember 1.1 以 1% 成本实现编程反超。产业侧，DeepSeek 年内三笔投资凑齐具身智能&quot;本体-大脑-运动控制&quot;全链条；OpenRouter 年度报告揭示 3130 万亿 Token 消耗背后，Agent 已接管八成流量，国产模型成最大赢家</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-09</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261209.html</link>
