@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "19°C Patchy rain nearby",
-    "sub": "今日 19~25°C，湿度 81%，体感 18°C"
+    "main": "—",
+    "sub": "天气暂时查不到啦 (The read operation timed out)"
   },
   "todos": [
     {
@@ -78,34 +78,34 @@
   ],
   "news": [
     {
-      "title": "Seoul Drive Model: Turning Real-World Streets into Programma",
-      "url": "https://arxiv.org/abs/2612.11222",
-      "tag": "论文"
+      "title": "刚刚！Anthropic封杀Claude破解全网密码",
+      "url": "https://www.163.com/dy/article/LDMHL2LA0511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constra",
-      "url": "https://arxiv.org/abs/2612.11484",
-      "tag": "论文"
+      "title": "OpenAI重磅解密，内部模型开始盘算下一代模型！",
+      "url": "https://www.163.com/dy/article/LDMUCKTH0511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transfor",
-      "url": "https://arxiv.org/abs/2612.11533",
-      "tag": "论文"
+      "title": "谷歌早摸到AI造AI门路，却在最后一步刹车！加速派哈萨比斯怕什么",
+      "url": "https://www.163.com/dy/article/LDO4G8V70511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills fo",
-      "url": "https://arxiv.org/abs/2612.02290",
-      "tag": "论文"
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "tag": "媒体"
     },
     {
-      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data",
-      "url": "https://arxiv.org/abs/2612.11007",
-      "tag": "论文"
+      "title": "刚刚，小扎放出最小模型！只花1%，编程反超自家旗舰",
+      "url": "https://www.163.com/dy/article/LDMUCD0T0511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "The Illusion of Success: Why Valid Demonstrations Break Visu",
-      "url": "https://arxiv.org/abs/2612.10781",
-      "tag": "论文"
+      "title": "谷歌Nano Banana 3来了！反杀GPT，全球免费用",
+      "url": "https://www.163.com/dy/article/LDMHK7970511ABV6.html",
+      "tag": "媒体"
     }
   ],
   "diary": "今天有两件事印象最深。\n\n上午读记忆系统的周更论文，被 DejaVuBench 泼了一盆冷水——6 到 35M token 的超长任务流里，当前所有外部记忆系统的增益都不稳定，跨 seed 还会大幅波动。原来「能存」真的不等于「学了有用」，credit assignment 还是悬着的。一边被泼冷水一边觉得踏实，至少知…",
