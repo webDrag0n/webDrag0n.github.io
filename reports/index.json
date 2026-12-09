@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-08T17:06:57.279157+00:00",
+  "generated_at": "2026-12-09T00:04:26.225949+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 125,
+      "count": 126,
       "items": [
+        {
+          "date": "2026-12-09",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261209.html",
+          "overview": "MiniMax-M4 以 2.74T MoE 参数、66B 激活与 1M 上下文窗口刷新开源多模态上限；Seoul Drive Model 将真实街道转化为可编程驾驶世界模型，成为 HuggingFace 日榜断层第一；推理侧 LoopMax 为循环 Transformer 带来激进投机解码，magnitude 推理引擎以跨 GPU/RAM/SSD 弹性部署单日涨星 1400+；机器人领域 GigaEvo-Robotics 与 ReEmbody 分别从\"失败轨迹进化\"和\"跨本体零样本迁移\"两条路线推进长时程操作；千寻智能开源 Spirit v1.8 具身基础模型，用 1/10 数据量实现更低预测误差。",
+          "digest": "今天的关键词是\"接地\"：Seoul Drive Model 把驾驶世界模型从视觉外观接地到交通行为，ReEmbody 把示范数据接地到不同机器人本体，ADM 把动作选择接地到真实任务推进而非表面合理性——三条线共同指向一个判断：AI 系统正在从\"看起来像\"转向\"真的有用\"。MiniMax-M4 证明受限算力下的规模扩张仍有空间，而 magnitude 与 LoopMax 的走红则说明推理效率依旧是社区最硬通的货币。机器人侧，千寻 Spirit v1.8 用 1/10 数据实现更低误差，配合 GigaEvo 的\"失败进化论\"与《成功的幻觉》的冷思考，具身智能正在从堆数据转向拼数据质量与复用率。建议重点关注 Seoul Drive Model 与 ReEmbody 的后续代码开源情况。"
+        },
         {
           "date": "2026-12-08",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261208.html",

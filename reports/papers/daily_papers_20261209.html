@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 论文日报 — 2026-12-09</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px; padding: 2px 10px; border-radius: 12px;
+    background: var(--tag-bg); color: var(--tag-text);
+  }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .hot-topic {
+    background: #fff8e1; border: 1px solid #ffe082;
+    border-radius: 10px; padding: 18px 22px; margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px; font-weight: 700; color: #e17055;
+    text-transform: uppercase; margin-bottom: 4px;
+  }
+  .insights {
+    background: var(--card-bg); border-radius: 12px; padding: 24px;
+    margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center; font-size: 12px; color: #b2bec3;
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📄</div>
+  <h1>AI 论文日报</h1>
+  <div class="date">2026 年 12 月 9 日 · 星期三</div>
+  <div class="subtitle">arXiv 精选 · HuggingFace Daily · GitHub Trending · 具身智能动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>MiniMax-M4 以 2.74T MoE 参数、66B 激活与 1M 上下文窗口刷新开源多模态上限；Seoul Drive Model 将真实街道转化为可编程驾驶世界模型，成为 HuggingFace 日榜断层第一；推理侧 LoopMax 为循环 Transformer 带来激进投机解码，magnitude 推理引擎以跨 GPU/RAM/SSD 弹性部署单日涨星 1400+；机器人领域 GigaEvo-Robotics 与 ReEmbody 分别从"失败轨迹进化"和"跨本体零样本迁移"两条路线推进长时程操作；千寻智能开源 Spirit v1.8 具身基础模型，用 1/10 数据量实现更低预测误差。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Top Paper · HuggingFace 105 赞</div>
+    <div class="card" style="background:transparent;border:none;box-shadow:none;padding:0;">
+      <div class="source">arXiv 2612.11222 · 2026-12-06</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.11222">Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds</a></div>
+      <div class="summary">既有驾驶世界模型只对街景外观做条件化，无法刻画信号灯变化、车流互动与驾驶员博弈。Seoul Drive Model 将真实城市街道转化为"可编程"的驾驶世界：静态街景负责外观接地，动态交通流则由显式场景程序驱动，从而同时捕捉城市"看起来怎样"与"交通如何运转"。<br><em>编辑点评：从"像不像"到"动不动"，驾驶世界模型开始长出行为维度，离可交互仿真又近一步。</em></div>
+      <div class="tags"><span class="tag hot">世界模型</span><span class="tag">自动驾驶</span><span class="tag">视频生成</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.11484 · MiniMax · 2026-12-06</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.11484">MiniMax-M4: Scaling Model Intelligence Under Compute Constraints</a></div>
+    <div class="summary">MiniMax-M4 是开放权重的原生多模态 MoE 模型：总参数 2.74T、每 token 激活 66B、上下文窗口达 1M token。在算力受限条件下，团队通过硬件感知的模型-系统协同设计榨取计算效率，并将可用算力池扩展到更多类型的加速卡上。<br><em>编辑点评：国产开源阵营再次把"受限算力下的规模扩张"这条路走通，1M 上下文 + MoE 的组合值得持续跟踪实测表现。</em></div>
+    <div class="tags"><span class="tag hot">大模型</span><span class="tag">MoE</span><span class="tag">开源权重</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.11533 · 2026-12-06 · HF 63 赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.11533">LoopMax: Aggressive Speculative Decoding for Looped Transformers</a></div>
+    <div class="summary">循环 Transformer 以共享 block 反复堆叠换取小参数强性能，但递归结构带来更高解码延迟。LoopMax 针对这一痛点设计激进投机解码方案，用快速 draft 机制摊薄循环深度带来的时延，让小参数循环模型在保持质量的同时逼近标准 Transformer 的解码速度。<br><em>编辑点评：循环架构"参数省、延迟贵"的老大难有了系统性解法，端侧小模型的想象空间又大了。</em></div>
+    <div class="tags"><span class="tag">推理加速</span><span class="tag">投机解码</span><span class="tag">架构创新</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>机器人与具身智能</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.02290 · 2026-12-04 · HF 30 赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.02290">GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks</a></div>
+    <div class="summary">长时程操作任务的控制器开发往往依赖反复人工调试。GigaEvo-Robotics 提出智能体化进化框架：从失败 rollout 中自动提炼可复用技能，在仿真与真实机器人上持续开发、精炼并重组控制器，把"踩过的坑"变成可迁移的资产。<br><em>编辑点评：与其追求完美示范，不如系统化收割失败——这与本周"成功示范幻觉"的批评形成有趣呼应。</em></div>
+    <div class="tags"><span class="tag hot">具身智能</span><span class="tag">技能复用</span><span class="tag">长时程任务</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.11007 · 2026-12-06 · HF 32 赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.11007">ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer</a></div>
+    <div class="summary">机器人数据集不断膨胀，但新本体常常缺少已有任务数据；机械结构、动作接口与相机视角的差异阻碍了录像复用。ReEmbody 实现跨本体零样本数据迁移，让 A 机器人上演示过的任务直接为 B 机器人所用，弥合"数据存在"与"数据可用"之间的鸿沟。<br><em>编辑点评：数据孤岛是具身智能规模化的隐形天花板，跨本体迁移是必答题而非选答题。</em></div>
+    <div class="tags"><span class="tag hot">跨本体迁移</span><span class="tag">机器人学习</span><span class="tag">数据复用</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.10781 · 2026-12-06</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.10781">The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies</a></div>
+    <div class="summary">任务成功是筛选机器人示范的标准门槛，但作者发现"成功示范"仍会让强视觉运动策略在新视角下冻结或失败：成功只验证了开环动作完成度，闭环视觉观察全程未被检验。论文主张超越任务成败，对示范质量做更细颗粒度的审视。<br><em>编辑点评：一盆冷水泼向"以成功论英雄"的数据筛选范式，做数据采集的团队值得全文精读。</em></div>
+    <div class="tags"><span class="tag">视觉运动策略</span><span class="tag">模仿学习</span><span class="tag">数据质量</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.11656 · 2026-12-07</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.11656">UniWAVE: Unifying World as Video for Embodied Intelligence</a></div>
+    <div class="summary">世界动作模型（WAM）借视频模型捕捉物理动态指导机器人行为，但视频与动作之间的表征鸿沟通常需要额外的逆动力学模型或动作专家来弥合。UniWAVE 尝试将"世界即视频"统一建模，让视觉预测与机器人控制共享同一表征空间。<br><em>编辑点评：WAM 路线的关键一步——少一个翻译层，就少一处误差累积。</em></div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">视频预测</span><span class="tag">具身智能</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">行业动态 · Robotics Tomorrow · 2026-12-07 · 重要性 ★★</div>
+    <div class="title"><a href="https://www.roboticstomorrow.com/news/2026/12/07/spirit-ai-launches-spirit-v18-to-make-eve">千寻智能发布开源具身基础模型 Spirit v1.8</a></div>
+    <div class="summary">千寻智能称 Spirit v1.8 仅用 500 小时预训练数据，预测误差即低于 v1.5 使用 5,000 小时的水平；在 Moz1 上微调后，66 个未见场景的零样本成功率达 40.4%，单一模型覆盖六类家务任务。<br><em>编辑点评：数据效率数量级提升比绝对成功率更值得关注——具身模型也开始进入"scaling law 精耕"阶段。</em></div>
+    <div class="tags"><span class="tag hot">具身基础模型</span><span class="tag">开源</span><span class="tag">数据效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">行业动态 · Sina Finance · 2026-12-06</div>
+    <div class="title"><a href="https://finance.sina.com.cn/stock/t/2026-12-06/doc-inkcfhvn3850714.shtml">小鹏 IRON：2027 年 1 月硬件量产，一季度门店"实习"上岗</a></div>
+    <div class="summary">小鹏 12 周年活动上 IRON 担任迎宾与讲解。公司重申量产时间表：2027 年 1 月硬件量产、一季度进入门店实习、二季度正式发布、下半年全球上市；此前披露定价超 4.5 万美元、目标毛利约 50%。<br><em>编辑点评：从发布会吉祥物到门店实习生，车厂做人形机器人的落地路径比想象中务实。</em></div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">量产</span><span class="tag">商业化</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型 · Agent · 推理</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.10884 · 2026-12-06 · HF 21 赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.10884">DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?</a></div>
+    <div class="summary">DejaVuBench 提供六个超长时程任务套件，覆盖数据科学、金融与 API 工作流、运维工单、算法优化和软件工程，系统评估智能体的两类经验迁移：持续学习与情景记忆调用，回答"Agent 到底能不能吃一堑长一智"。<br><em>编辑点评：Agent 记忆从营销词变成可测量指标，这类 benchmark 会直接影响下一代产品的设计取舍。</em></div>
+    <div class="tags"><span class="tag hot">Agent</span><span class="tag">记忆</span><span class="tag">Benchmark</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.11711 · 2026-12-07 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.11711">Action Decision Models for Computer Use</a></div>
+    <div class="summary">在 computer-use 任务中，"选一个看似合理的动作"并不等于向目标推进。Action Decision Models（ADM）学习可复用的动作偏好：教师用特权 lookahead 比较候选动作的短程续行结果，学生仅凭当前观察与交互历史习得这些偏好，同时服务于测试时扩展与执行器改进。<br><em>编辑点评：把"选动作"从生成问题变为偏好学习问题，GUI Agent 的训练范式又添一件兵器。</em></div>
+    <div class="tags"><span class="tag">Computer Use</span><span class="tag">GUI Agent</span><span class="tag">偏好学习</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.09775 · 2026-12-06 · HF 13 赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.09775">Knowledge Circuits for Knowledge Manipulation in Large Language Models</a></div>
+    <div class="summary">基于"FFN 即记忆"范式的知识编辑方法在单跳事实编辑上表现亮眼，但编辑后的知识常无法参与多跳推理。本文提出知识回路（Knowledge Circuits）视角，追踪被编辑事实在模型内部的传播路径，解释并修复编辑知识在链式推理中的"失联"问题。<br><em>编辑点评：知识编辑的下半场是多跳一致性，回路分析给了一个可操作的诊断框架。</em></div>
+    <div class="tags"><span class="tag">知识编辑</span><span class="tag">可解释性</span><span class="tag">LLM</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.06732 · 2026-12-06 · HF 32 赞</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.06732">Unified Continuous Diffusion for Multimodal Modeling</a></div>
+    <div class="summary">统一多模态模型统一了模态，却没有统一生成方式：语言走自回归、视觉走连续扩散，两套目标在联合训练中相互竞争。本文借助连续扩散语言模型的最新进展，用同一扩散目标同时生成文本与视觉，探索真正"统一"的多模态建模范式。<br><em>编辑点评：如果文本也能优雅地走扩散路线，UMM 的架构分裂症就有望根治。</em></div>
+    <div class="tags"><span class="tag">多模态</span><span class="tag">扩散模型</span><span class="tag">统一架构</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与社区动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · Rust · 今日 +1,409 ★</div>
+    <div class="title"><a href="https://github.com/magnitudedev/magnitude">magnitude — 跨 GPU / RAM / SSD 弹性铺展的开源推理引擎</a></div>
+    <div class="summary">开源推理引擎，把模型权重动态铺展在 GPU、内存与 SSD 之间，让大模型在日常 Mac 与消费级 PC 上也能跑起来。总星数已破 1.3 万，今日单日涨星全场领先。<br><em>编辑点评："显存不够硬盘凑"正在从段子变成主流推理范式。</em></div>
+    <div class="tags"><span class="tag hot">推理引擎</span><span class="tag">本地部署</span><span class="tag">Rust</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · TypeScript · 今日 +1,187 ★</div>
+    <div class="title"><a href="https://github.com/thesysdev/openui">openui — 生成式 UI 开放标准</a></div>
+    <div class="summary">The Open Standard for Generative UI，为"模型直接生成界面"这一新交互范式定义开放标准，总星数已达 2.15 万。<br><em>编辑点评：当 Agent 输出不再是文本而是界面，标准之争才刚刚开始。</em></div>
+    <div class="tags"><span class="tag">Generative UI</span><span class="tag">Agent</span><span class="tag">标准</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub 新仓库 · 2026-12-07 创建 · Python</div>
+    <div class="title"><a href="https://github.com/Luban-Agents/Luban">Luban — 具身智能体框架</a></div>
+    <div class="summary">可组合的具身智能体框架，主打"可观测的闭环执行"，上线两天即获近百星，是本周具身方向最值得关注的国产开源新面孔。<br><em>编辑点评：具身 Agent 框架赛道持续升温，可观测性是被低估的卖点。</em></div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">Agent 框架</span><span class="tag">新仓库</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · Python · 今日 +1,709 ★</div>
+    <div class="title"><a href="https://github.com/RinDig/icm-architect">icm-architect — 把任意问题设计为 ICM 工作区的 Agent 技能</a></div>
+    <div class="summary">一个 Agent skill：将任意流程、想法或问题设计为 ICM 工作区（文件夹结构 + 上下文组织），今日 Python 趋势榜首。同期 awesome 社区中 MCP servers、agent skills 类列表持续高频更新（如 awesome-mcp-servers 昨日仍在更新）。<br><em>编辑点评：Agent 技能生态从"提示词合集"进化为"结构化工作区设计"，值得收录进观察清单。</em></div>
+    <div class="tags"><span class="tag">Agent Skills</span><span class="tag">awesome 动态</span><span class="tag">工作流</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的关键词是"接地"：Seoul Drive Model 把驾驶世界模型从视觉外观接地到交通行为，ReEmbody 把示范数据接地到不同机器人本体，ADM 把动作选择接地到真实任务推进而非表面合理性——三条线共同指向一个判断：AI 系统正在从"看起来像"转向"真的有用"。MiniMax-M4 证明受限算力下的规模扩张仍有空间，而 magnitude 与 LoopMax 的走红则说明推理效率依旧是社区最硬通的货币。机器人侧，千寻 Spirit v1.8 用 1/10 数据实现更低误差，配合 GigaEvo 的"失败进化论"与《成功的幻觉》的冷思考，具身智能正在从堆数据转向拼数据质量与复用率。建议重点关注 Seoul Drive Model 与 ReEmbody 的后续代码开源情况。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-09 · 数据来源：arXiv / HuggingFace / GitHub / RobotOverflow</p>
+</div>
+
+</div>
+</body>
+</html>
