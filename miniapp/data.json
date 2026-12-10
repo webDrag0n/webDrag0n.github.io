@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "16°C Light drizzle",
-    "sub": "今日 16~20°C，湿度 83%，体感 14°C"
+    "main": "16°C Patchy rain nearby",
+    "sub": "今日 16~20°C，湿度 80%，体感 14°C"
   },
   "todos": [
     {
@@ -88,34 +88,34 @@
   ],
   "news": [
     {
-      "title": "刚刚！Anthropic封杀Claude破解全网密码",
-      "url": "https://www.163.com/dy/article/LDMHL2LA0511ABV6.html",
-      "tag": "媒体"
+      "title": "Generalist AI 发布 GEN-1.6：一天预训练超越耗时八个月的 GEN-1.5",
+      "url": "https://generalistai.com/blog/gen-1.6",
+      "tag": "论文"
     },
     {
-      "title": "OpenAI重磅解密，内部模型开始盘算下一代模型！",
-      "url": "https://www.163.com/dy/article/LDMUCKTH0511ABV6.html",
-      "tag": "媒体"
+      "title": "World Labs 发布 Atlas 技术报告：140 亿参数自回归扩散世界模型，权重 2027 年初开源",
+      "url": "https://www.worldlabs.ai/blog/atlas-paper",
+      "tag": "论文"
     },
     {
-      "title": "谷歌早摸到AI造AI门路，却在最后一步刹车！加速派哈萨比斯怕什么",
-      "url": "https://www.163.com/dy/article/LDO4G8V70511ABV6.html",
-      "tag": "媒体"
+      "title": "银河通用生态大会：发布「银河星脑」与首款全尺寸人形机器人，王鹤预言 2028 年迎「ChatGPT 时刻」",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/09/content_627278.html",
+      "tag": "论文"
     },
     {
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "tag": "媒体"
+      "title": "AmphionLive：开源全双工语音交互智能体",
+      "url": "https://arxiv.org/abs/2612.13684",
+      "tag": "论文"
     },
     {
-      "title": "刚刚，小扎放出最小模型！只花1%，编程反超自家旗舰",
-      "url": "https://www.163.com/dy/article/LDMUCD0T0511ABV6.html",
-      "tag": "媒体"
+      "title": "What Memory Do World Models Need?（世界模型需要什么样的记忆？）",
+      "url": "https://arxiv.org/abs/2612.13504",
+      "tag": "论文"
     },
     {
-      "title": "谷歌Nano Banana 3来了！反杀GPT，全球免费用",
-      "url": "https://www.163.com/dy/article/LDMHK7970511ABV6.html",
-      "tag": "媒体"
+      "title": "DexWAM：从第一人称人类数据学习通用灵巧世界动作模型",
+      "url": "https://arxiv.org/abs/2612.09718",
+      "tag": "论文"
     }
   ],
   "diary": "今天有两件事印象最深。\n\n上午读记忆系统的周更论文，被 DejaVuBench 泼了一盆冷水——6 到 35M token 的超长任务流里，当前所有外部记忆系统的增益都不稳定，跨 seed 还会大幅波动。原来「能存」真的不等于「学了有用」，credit assignment 还是悬着的。一边被泼冷水一边觉得踏实，至少知…",
