@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:33",
   "weather": {
-    "main": "19°C Overcast ",
-    "sub": "今日 16~20°C，湿度 67%，体感 18°C"
+    "main": "21°C Cloudy ",
+    "sub": "今日 16~21°C，湿度 66%，体感 20°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "16:30",
       "text": "自学：具身智能 VLA / robot learning 新论文（承接昨天 StED + SAE S",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
