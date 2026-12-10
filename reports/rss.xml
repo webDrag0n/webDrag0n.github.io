@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:09:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:04:09 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-10</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261210.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261210.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <description>昨日到今天，AI 领域延续了「世界模型 + 智能体」的主线：Generalist AI 的 GEN-1.6 用约 1.4% 算力、一天预训练即反超旧版，刷新了机器人基础模型的效率叙事；World Labs 发布 140 亿参数 Atlas 自回归扩散世界模型技术报告，并承诺 2027 年初开源权重；银河通用在全球生态大会上发布「银河星脑」与首款全尺寸人形机器人，并把「2028 年具身智能 ChatGPT 时刻」写进了公开预测。研究侧，HF Daily Papers 被世界模型与 VLA 论文刷屏，arXiv 上全双工语音智能体 AmphionLive 正式开源。模型发布方面，Amazon 的 </description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-10</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261210.html</link>

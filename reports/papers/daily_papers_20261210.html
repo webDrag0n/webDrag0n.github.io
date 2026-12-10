@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速报 — 2026-12-10</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 每日前沿速报</h1>
+  <div class="date">2026 年 12 月 10 日 · 星期四</div>
+  <div class="subtitle">大模型 · 智能体 · 具身智能 · 开源动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>昨日到今天，AI 领域延续了「世界模型 + 智能体」的主线：Generalist AI 的 GEN-1.6 用约 1.4% 算力、一天预训练即反超旧版，刷新了机器人基础模型的效率叙事；World Labs 发布 140 亿参数 Atlas 自回归扩散世界模型技术报告，并承诺 2027 年初开源权重；银河通用在全球生态大会上发布「银河星脑」与首款全尺寸人形机器人，并把「2028 年具身智能 ChatGPT 时刻」写进了公开预测。研究侧，HF Daily Papers 被世界模型与 VLA 论文刷屏，arXiv 上全双工语音智能体 AmphionLive 正式开源。模型发布方面，Amazon 的 1.1T 开源 MoE Ergo、阿里 Qwen4-35B-A3B 与 MiniMax M4 构成了本周开源军备竞赛的三极。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 机器人基础模型</div>
+    <div class="card">
+      <div class="source">Generalist AI · 2026-12-08</div>
+      <div class="title"><a href="https://generalistai.com/blog/gen-1.6">Generalist AI 发布 GEN-1.6：一天预训练超越耗时八个月的 GEN-1.5</a></div>
+      <div class="summary">GEN-1.6 仅用约 1.4% 的算力、一天预训练即在未见任务上平均误差降低约 15%，全面反超此前耗时八个月训练的 GEN-1.5，现已向早期合作伙伴开放。编辑点评：如果数据可信，这相当于把「机器人基础模型」的训练成本打到了原来的零头，通用机器人政策的学习曲线可能被显著拉平，值得持续跟踪其合作伙伴的实测反馈。</div>
+      <div class="tags"><span class="tag hot">机器人基础模型</span><span class="tag">训练效率</span><span class="tag">世界模型</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 世界模型</div>
+    <div class="card">
+      <div class="source">World Labs · 2026-12-08</div>
+      <div class="title"><a href="https://www.worldlabs.ai/blog/atlas-paper">World Labs 发布 Atlas 技术报告：140 亿参数自回归扩散世界模型，权重 2027 年初开源</a></div>
+      <div class="summary">Atlas 将场景重建与生成统一为「视图合成」问题，用 14B 参数的自回归扩散架构同时承担 3D 重建与新视角生成。已并入 AMD 的 World Labs 承诺 2027 年初开放代码与权重。编辑点评：重建与生成一体化是空间智能的关键一步，AMD 的算力背书也让开源承诺更有分量——明年年初值得蹲一波权重发布。</div>
+      <div class="tags"><span class="tag hot">世界模型</span><span class="tag">空间智能</span><span class="tag">开源预告</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 具身智能产业</div>
+    <div class="card">
+      <div class="source">科技日报 / 新浪财经 · 2026-12-09</div>
+      <div class="title"><a href="https://www.stdaily.com/web/gdxw/2026-12/09/content_627278.html">银河通用生态大会：发布「银河星脑」与首款全尺寸人形机器人，王鹤预言 2028 年迎「ChatGPT 时刻」</a></div>
+      <div class="summary">银河通用在北京举办全球生态大会，一口气发布银河星脑、七巧 Kitt 开发平台、星仔 ET1、新一代太空舱及首款全尺寸人形机器人；官方称工业端累计全自主作业已达 100 万小时、落地 500 个场景。联合创始人王鹤预计 2028 年具身智能迎来「ChatGPT 时刻」，届时人形自主部署量达 1 万台。编辑点评：从「演示视频」到「百万小时自主作业」是具身智能商业化的分水岭，银河通用把预测量化到年份和台数，等于给自己立了军令状——2028 年可以回头验收。</div>
+      <div class="tags"><span class="tag hot">具身智能</span><span class="tag">人形机器人</span><span class="tag">产业落地</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与研究前沿</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13684 · HuggingFace Daily Papers · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13684">AmphionLive：开源全双工语音交互智能体</a></div>
+    <div class="summary">AmphionLive 开源了数据、模型与实时 Agent 运行框架，采用「快速常开的语音前端 + 异步后端 LLM 智能体」的交互模型范式，能同时处理直接对话与工具调用。编辑点评：全双工语音是下一代人机交互的必争之地，开源整套数据 + 模型 + harness 的做法比单发模型更有生态价值。</div>
+    <div class="tags"><span class="tag">语音智能体</span><span class="tag">全双工</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily Papers · 2026-12-09</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13504">What Memory Do World Models Need?（世界模型需要什么样的记忆？）</a></div>
+    <div class="summary">HF Daily 上榜论文，系统讨论世界模型中记忆机制的设计需求。编辑点评：世界模型的「记忆」正从隐式状态走向显式结构，这篇与 Atlas、DexWAM 同日出现并非巧合——记忆与预测正在合流为同一条研究主线。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">记忆机制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily Papers · 2026-12-09</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.09718">DexWAM：从第一人称人类数据学习通用灵巧世界动作模型</a></div>
+    <div class="summary">DexWAM 提出从 egocentric 人类数据中学习通用灵巧操作的世界动作模型（World Action Model），是「世界模型 + 动作」路线在灵巧手上的最新落地。编辑点评：用人类第一视角数据绕开机器人数据采集瓶颈，这条路线一旦跑通，灵巧操作的 scaling law 就有了数据来源。</div>
+    <div class="tags"><span class="tag">世界动作模型</span><span class="tag">灵巧操作</span><span class="tag">egocentric 数据</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13675 · HuggingFace Daily Papers · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13675">OSCP：面向智能体强化学习的有序状态变化预测</a></div>
+    <div class="summary">针对基础模型智能体的 RL 训练，OSCP 提出「有序状态变化预测」辅助任务，让智能体从有限的环境交互中榨取更多监督信号，优于传统环境重建式辅助方法。编辑点评：智能体 RL 的样本效率是当前最现实的瓶颈之一，「预测接下来会发生什么」比「重建看到了什么」更接近决策本质。</div>
+    <div class="tags"><span class="tag">Agent RL</span><span class="tag">辅助任务</span><span class="tag">样本效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13678 · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13678">Program2Video：用「视觉程序」作为可控视频生成的统一词汇</a></div>
+    <div class="summary">Program2Video 提出用结构化的视觉程序统一表达布局、运动与时序控制，解决文本/图像提示对时空控制欠定、多点轨迹难编辑的问题。编辑点评：把「控制信号」抽象成程序是视频生成走向专业创作工具的必经之路，与 Adobe 系作者背景也相契合。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">可控生成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13623 · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13623">毒性的误测：多数已发布毒性分数无法识别、复现或验证</a></div>
+    <div class="summary">研究指出，学术界广泛使用的 Perspective API、审核端点、guard 模型、开源分类器与 LLM 评委等毒性分数，大多未报告工具版本与配置，导致结果无法复现与横向比较。编辑点评：安全评测的「计量学危机」——当分数本身不可复现，建立在其上的对齐结论都需要打问号，做安全研究的同学值得细读。</div>
+    <div class="tags"><span class="tag">AI 安全</span><span class="tag">评测方法学</span><span class="tag">可复现性</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13645 · cs.RO · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13645">推理时控制机器人行为：VLA 模型的权重级 SAE 转向</a></div>
+    <div class="summary">将稀疏自编码器（SAE）可解释性从 LLM 引入 Vision-Language-Action 模型，在推理时通过权重级干预直接操控机器人行为，无需重新训练。编辑点评：VLA 的可解释性长期滞后于 LLM，而机器人的物理后果又容不得黑箱——推理时转向给出了「不碰权重训练」的安全干预新范式。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">可解释性</span><span class="tag">推理时干预</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13532 · cs.RO · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13532">Touch in the Loop：触觉参与的分层视觉-触觉世界动作模型</a></div>
+    <div class="summary">发布 TouchAtlas 大规模视触觉-语言-动作数据集（32,081 条多模态轨迹、105 个任务、26 种接触行为），并提出分层视觉-触觉世界动作模型用于富接触操作。编辑点评：触觉数据一直是具身智能的稀缺品，32k 轨迹的公开数据集本身就是贡献，「接触行为」分类学值得做操作的同学参考。</div>
+    <div class="tags"><span class="tag">触觉</span><span class="tag">数据集</span><span class="tag">富接触操作</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13580 · cs.RO · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13580">FlashRUA：动作-停止解耦的快速安全机器人使用智能体</a></div>
+    <div class="summary">Robot-Use Agent 让编码 LLM 直接控制机器人而无需端到端 VLA 训练，但「每步生成控制代码」延迟过高。FlashRUA 通过动作-停止解耦破解「视野-延迟」两难。编辑点评：「LLM 写代码控机器人」路线的工程化提速，对想用通用 LLM 快速搭建机器人原型的团队很实用。</div>
+    <div class="tags"><span class="tag">Robot-Use Agent</span><span class="tag">低延迟控制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13548 · cs.RO · 2026-12-08</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13548">源代码真的在吗、能跑吗？机器人领域可复现性大普查</a></div>
+    <div class="summary">作者筛查了 IEEE Xplore 上 44,478 篇机器人论文的记录，系统测量「宣称开源」的论文中代码实际可用、可运行的比例。编辑点评：全领域尺度的可复现性体检，结果大概率不好看但很有必要——引用别人代码前，先看看这篇的统计口径。</div>
+    <div class="tags"><span class="tag">可复现性</span><span class="tag">开源</span><span class="tag">元研究</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robotics Tomorrow · 2026-12-08</div>
+    <div class="title"><a href="https://www.roboticstomorrow.com/news/2026/12/08/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026/27491">普渡 GITEX 展出升级版 D9 双足人形与多机器人智慧商场</a></div>
+    <div class="summary">普渡在迪拜 GITEX 2026 展出升级版全尺寸 D9 双足机器人及 D5、D7、T300 等产品线，披露累计出货超 15 万台、覆盖 100 多个国家。编辑点评：商用服务机器人的出货规模已经形成「以量养研」的正循环，D9 的迭代速度说明人形产品线正在从展示走向实用。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">商用落地</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>模型发布与开源动态</div>
+
+  <div class="card">
+    <div class="source">Amazon · re:Invent · 2026-12-01（本周持续发酵）</div>
+    <div class="title"><a href="https://af.net/realtime/ai-model-releases-december-2026/">Amazon 发布首个开源权重模型 Ergo：1.1T MoE，为 Trainium3 优化</a></div>
+    <div class="summary">Amazon 在 re:Invent 发布 Ergo——1.1 万亿参数、55B 激活的 MoE 模型，主打 agentic coding 与企业任务，针对自研 Trainium3 芯片优化，采用 Amazon Ergo Open-Weights License，API 定价 $1/$3 每百万 token。编辑点评：云厂商亲自下场开源旗舰模型，配合自研芯片打「性价比 + 可控性」组合拳，对企业私有化部署市场冲击不小。</div>
+    <div class="tags"><span class="tag hot">开源权重</span><span class="tag">MoE</span><span class="tag">Agentic Coding</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Alibaba · 2026-12-04</div>
+    <div class="title"><a href="https://af.net/realtime/ai-model-releases-december-2026/">阿里开源 Qwen4-35B-A3B：可在 18GB 内存本地运行的多模态 MoE</a></div>
+    <div class="summary">Qwen4-35B-A3B 支持文本、图像、视频输入，结合线性注意力、稀疏注意力与逐层 n-gram 嵌入，Apache-2.0 开源，1M 上下文，可在 18GB 内存设备本地执行；DeepSWE v1.1 得分 61.8。HuggingFace 上社区量化版本（GGUF/NVFP4）已在 24 小时内跟进。编辑点评：「旗舰能力 + 消费级硬件」的组合是开源模型最锋利的武器，社区量化生态的跟进速度也说明了 Qwen 的号召力。</div>
+    <div class="tags"><span class="tag hot">开源权重</span><span class="tag">多模态</span><span class="tag">端侧部署</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">MiniMax · 2026-12-03</div>
+    <div class="title"><a href="https://af.net/realtime/ai-model-releases-december-2026/">MiniMax M4：2.74T 原生多模态 MoE，OSWorld v2.1 得分 80.0</a></div>
+    <div class="summary">MiniMax M4 为 2.74T 参数（66B 激活）原生多模态 MoE，针对非 Nvidia 硬件优化，API 即时可用（$0.80/$3.10 每百万 token），OSWorld v2.1 达 80.0，Agent Arena Index 1,194 分，开源权重待安全评估后放出。编辑点评：OSWorld 80 分意味着 GUI 智能体已接近实用水位，「非 Nvidia 硬件优化」也透露了算力供应链的多元化趋势。</div>
+    <div class="tags"><span class="tag">多模态</span><span class="tag">GUI 智能体</span><span class="tag">MoE</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 2026-12-10</div>
+    <div class="title"><a href="https://github.com/magnitudedev/magnitude">今日 GitHub Trending 的 AI 面孔：本地推理、Agent 记忆与红队智能体</a></div>
+    <div class="summary">今日 Trending 中值得关注的 AI 项目：magnitude（开源推理引擎，把模型分摊到 GPU/RAM/SSD，让大模型跑在普通 Mac/PC 上）、hindsight（会学习的 Agent 记忆系统）、Decepticon（自主红队黑客智能体）、ruflo（多智能体 swarm 编排）、LangBot（生产级多平台 IM 机器人开发平台）。编辑点评：本地推理与 Agent 记忆同时上榜，说明「把模型拉下云端、让 Agent 记得更久」是当下开发者最真实的两个痛点。</div>
+    <div class="tags"><span class="tag">GitHub Trending</span><span class="tag">本地推理</span><span class="tag">Agent 记忆</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Awesome 生态 · 2026-12-08 更新</div>
+    <div class="title"><a href="https://github.com/worldbench/awesome-vla-for-ad">Awesome 列表动态：VLA for AD、China MCP、Awesome-Claude 持续更新</a></div>
+    <div class="summary">近一周活跃的 awesome 列表：worldbench/awesome-vla-for-ad（★537，面向自动驾驶的 Vision-Language-Action 模型综述列表）、zackchewa/awesome-china-mcp（★196，高德/12306/小红书/飞书等中国应用 MCP server 索引）、JSONbored/awesome-claude（★309，Claude 生态 agents/MCP/skills 注册表）、InftyAI/Awesome-LLMOps（★276）。编辑点评：MCP 生态的「中国应用化」是个值得注意的信号——工具调用协议正在本地服务场景里生根。</div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">MCP</span><span class="tag">VLA</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的信号非常集中：世界模型正在从「研究概念」变成「产品组件」。Generalist AI 用 1/70 的算力改写训练成本曲线，World Labs 把重建与生成统一进一个 14B 架构并许下开源承诺，银河通用则直接把「ChatGPT 时刻」标注在 2028 年的日历上——三条新闻指向同一个判断：具身智能的竞争焦点已从「能不能动」转向「多快、多便宜地学会新任务」。与此同时，Amazon Ergo、Qwen4-35B、MiniMax M4 组成的周末开源三连发提醒大模型战场：1T 级 MoE 与 18GB 可跑的本地模型正在同时推进，中间地带的闭源 API 定价压力只会越来越大。研究侧值得关注的是「记忆」与「触觉」两条暗线——世界模型需要什么样的记忆、灵巧操作需要什么样的触觉数据，这两个问题的答案大概率决定下一波具身智能系统的形态。建议重点跟踪 GEN-1.6 的合作伙伴实测、Atlas 的 2027 开源落地，以及银河通用 1 万台部署目标的第一年进度。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-10 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, AIFOD Realtime</p>
+</div>
+
+</div>
+</body>
+</html>

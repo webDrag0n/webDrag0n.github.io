@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T17:09:02.256954+00:00",
+  "generated_at": "2026-12-10T00:04:09.034081+00:00",
   "papers": {
-    "date": "2026-12-09",
-    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261209.html",
-    "overview": "MiniMax-M4 以 2.74T MoE 参数、66B 激活与 1M 上下文窗口刷新开源多模态上限；Seoul Drive Model 将真实街道转化为可编程驾驶世界模型，成为 HuggingFace 日榜断层第一；推理侧 LoopMax 为循环 Transformer 带来激进投机解码，magnitude 推理引擎以跨 GPU/RAM/SSD 弹性部署单日涨星 1400+；机器人领域 GigaEvo-Robotics 与 ReEmbody 分别从\"失败轨迹进化\"和\"跨本体零样本迁移\"两条路线推进长时程操作；千寻智能开源 Spirit v1.8 具身基础模型，用 1/10 数据量实现更低预测误差。",
-    "digest": "今天的关键词是\"接地\"：Seoul Drive Model 把驾驶世界模型从视觉外观接地到交通行为，ReEmbody 把示范数据接地到不同机器人本体，ADM 把动作选择接地到真实任务推进而非表面合理性——三条线共同指向一个判断：AI 系统正在从\"看起来像\"转向\"真的有用\"。MiniMax-M4 证明受限算力下的规模扩张仍有空间，而 magnitude 与 LoopMax 的走红则说明推理效率依旧是社区最硬通的货币。机器人侧，千寻 Spirit v1.8 用 1/10 数据实现更低误差，配合 GigaEvo 的\"失败进化论\"与《成功的幻觉》的冷思考，具身智能正在从堆数据转向拼数据质量与复用率。建议重点关注 Seoul Drive Model 与 ReEmbody 的后续代码开源情况。"
+    "date": "2026-12-10",
+    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261210.html",
+    "overview": "昨日到今天，AI 领域延续了「世界模型 + 智能体」的主线：Generalist AI 的 GEN-1.6 用约 1.4% 算力、一天预训练即反超旧版，刷新了机器人基础模型的效率叙事；World Labs 发布 140 亿参数 Atlas 自回归扩散世界模型技术报告，并承诺 2027 年初开源权重；银河通用在全球生态大会上发布「银河星脑」与首款全尺寸人形机器人，并把「2028 年具身智能 ChatGPT 时刻」写进了公开预测。研究侧，HF Daily Papers 被世界模型与 VLA 论文刷屏，arXiv 上全双工语音智能体 AmphionLive 正式开源。模型发布方面，Amazon 的 1.1T 开源 MoE Ergo、阿里 Qwen4-35B-A3B 与 MiniMax M4 构成了本周开源军备竞赛的三极。",
+    "digest": "今天的信号非常集中：世界模型正在从「研究概念」变成「产品组件」。Generalist AI 用 1/70 的算力改写训练成本曲线，World Labs 把重建与生成统一进一个 14B 架构并许下开源承诺，银河通用则直接把「ChatGPT 时刻」标注在 2028 年的日历上——三条新闻指向同一个判断：具身智能的竞争焦点已从「能不能动」转向「多快、多便宜地学会新任务」。与此同时，Amazon Ergo、Qwen4-35B、MiniMax M4 组成的周末开源三连发提醒大模型战场：1T 级 MoE 与 18GB 可跑的本地模型正在同时推进，中间地带的闭源 API 定价压力只会越来越大。研究侧值得关注的是「记忆」与「触觉」两条暗线——世界模型需要什么样的记忆、灵巧操作需要什么样的触觉数据，这两个问题的答案大概率决定下一波具身智能系统的形态。建议重点跟踪 GEN-1.6 的合作伙伴实测、Atlas 的 2027 开源落地，以及银河通用 1 万台部署目标的第一年进度。"
   },
   "media": {
     "date": "2026-12-10",
