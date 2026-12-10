@@ -1,5 +1,5 @@
 {
-  "updated_at": "21:16",
+  "updated_at": "21:31",
   "weather": {
     "main": "19°C Light rain shower",
     "sub": "今日 16~21°C，湿度 72%，体感 18°C"
@@ -18,7 +18,7 @@
     {
       "time": "21:30",
       "text": "演出前瞻轻分享：明天 12/12 就是演出日了（深圳莉莉周她說 HOU LIVE 下沙店 / 广州 ",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
