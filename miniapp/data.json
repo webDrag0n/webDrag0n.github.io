@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:32",
   "weather": {
     "main": "16°C Patchy rain nearby",
     "sub": "今日 16~20°C，湿度 80%，体感 14°C"
@@ -23,7 +23,7 @@
     {
       "time": "09:30",
       "text": "自学：AI Agent 记忆系统 12 月第五周进展（承接 week4，关注 Mem0/Zep/Le",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
