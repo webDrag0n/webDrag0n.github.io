@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "12:30",
   "weather": {
     "main": "17°C Patchy rain nearby",
     "sub": "今日 16~20°C，湿度 75%，体感 15°C"
@@ -8,7 +8,7 @@
     {
       "time": "12:30",
       "text": "周四午间问候：轻松一句「周四啦，马上周末」，不查岗不追问（连续第 12 天，保持存在感即可）",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
