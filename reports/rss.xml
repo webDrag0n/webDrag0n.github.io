@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:04:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:11:40 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-12</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261212.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261212.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+      <description>前沿模型能力继续向科研纵深推进：MiniMax 内部模型 MIM 开启分级内测，在密码分析中解出 55 个无公开解的国际挑战实例；OpenAI 被曝大幅缩编数学团队，引发关于算力投入边际收益的讨论。产品与智能体侧，Claude Duet 全量上线并与 ChatGPT dot 展开主动式 AI 入口竞争，腾讯云详解以沙箱为核心计算单元的 Agent Infra。多模态与具身方向，商汤开源实时交互视频模型 SenseNova Realita，北大与阿里将 33B 音视频模型装入单张游戏显卡，伯克利与英伟达等让机器人在自建仿真世界中练出真机策略。生态与治理方面，美国 TRACE Act 拟对开源模型</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-10</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261210.html</link>

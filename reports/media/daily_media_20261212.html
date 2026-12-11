@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2026年12月12日 · 星期六</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .commentary {
+    font-size: 13px;
+    color: var(--text);
+    background: #f4f8fb;
+    border-left: 3px solid var(--accent);
+    padding: 6px 10px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 10px;
+  }
+  .card .commentary strong { color: var(--accent); font-weight: 600; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📰</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2026年12月12日 · 星期六</div>
+  <div class="subtitle">聚合机器之心 / 量子位 / 新智元 / 36氪 / 极客公园 / 少数派等一线信源（12月11日发布），去重精选 14 条</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>前沿模型能力继续向科研纵深推进：MiniMax 内部模型 MIM 开启分级内测，在密码分析中解出 55 个无公开解的国际挑战实例；OpenAI 被曝大幅缩编数学团队，引发关于算力投入边际收益的讨论。产品与智能体侧，Claude Duet 全量上线并与 ChatGPT dot 展开主动式 AI 入口竞争，腾讯云详解以沙箱为核心计算单元的 Agent Infra。多模态与具身方向，商汤开源实时交互视频模型 SenseNova Realita，北大与阿里将 33B 音视频模型装入单张游戏显卡，伯克利与英伟达等让机器人在自建仿真世界中练出真机策略。生态与治理方面，美国 TRACE Act 拟对开源模型下载实行实名登记，Anthropic 自研机器人计划通过一则撤下的招聘启事浮出水面。</p>
+</div>
+
+<div class="hot-topic">
+  <div class="label">🔥 今日头条</div>
+  <div class="card" style="margin-bottom:0; box-shadow:none; border:none; padding:8px 0 0;">
+    <div class="source">量子位 / 新智元 · 12月11日</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516558.html">MiniMax还有高手！内部模型MIM，今起向科研机构分级开放</a></div>
+    <div class="summary">MiniMax 开启内部模型 MIM（MiniMax Internal Model）小范围内测，仅向受信任的科研机构与研究人员开放。在密码分析测试中，MIM 解出 55 个此前无公开解的国际挑战实例，部分数学难题求解速度较已有方案最高提升超 4 万倍；公开版 M4 则在哥德巴赫猜想协作项目中拉起 2000 个 Agent 协作解题。推理轨迹、技术报告与验证代码已同步公开。</div>
+    <div class="commentary"><strong>编辑点评：</strong>国产模型首次以「分级发布」应对超出预期的前沿科研能力，标志着中国大模型从追赶性能指标，进入需要主动管理双重用途风险的新阶段。</div>
+    <div class="tags"><span class="tag hot">头条</span><span class="tag">MiniMax</span><span class="tag">MIM</span><span class="tag">AI4S</span><span class="tag">AI安全</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与前沿科研</div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月11日 13:29</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516523.html">刚刚，OpenAI被曝解散了数学团队</a></div>
+    <div class="summary">多方信源称 OpenAI 数学团队被大幅降级，仅留少数人员维持运转，成员被要求「去做对模型更有用的事」。此前该团队以密集产出数百篇预印本著称，但也因符号错误撤回与仓促发布引发数学界联合抵制。</div>
+    <div class="commentary"><strong>编辑点评：</strong>当纯数学刷榜难以转化为商业回报，且验证环境趋于饱和，顶级实验室正把算力与人才重新收敛回通用推理与工程主线。</div>
+    <div class="tags"><span class="tag">OpenAI</span><span class="tag">AI数学</span><span class="tag">组织调整</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月11日 08:16</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDRRMTA20511ABV6.html">OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章</a></div>
+    <div class="summary">OpenAI 内部模型生成的超百万行 Lean 代码通过诺奖得主 David Gross 领衔评审团审计，证明纯杨-米尔斯理论「存在性」；Claude 同期辅助人类数学家推进超长文本证明。质量间隙问题仍未解决，数学家正借助 AI 反向解读机器证明。</div>
+    <div class="commentary"><strong>编辑点评：</strong>机器可验证证明先行、人类概念理解滞后，正在重塑数学研究范式——数学家开始从直接推导者转变为机器证明的审查者与思想提炼者。</div>
+    <div class="tags"><span class="tag">杨-米尔斯</span><span class="tag">Lean</span><span class="tag">形式化证明</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月11日 22:12</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516661.html">谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的</a></div>
+    <div class="summary">谷歌发布录音转写模型 Gemini Transcribe 1、实时流式模型 Gemini Transcribe Live 1，以及 DeepMind 的 AlphaFold Kinome。后者将激酶与全长目标蛋白置于同一 3D 空间建模，预测细胞信号传导关系，并开放超 1.5 亿条预测数据供非商业科研使用。</div>
+    <div class="commentary"><strong>编辑点评：</strong>AlphaFold 从静态蛋白质结构迈向动态信号网络，叠加谷歌语音转写大幅降价，基础模型正同时向科学基础设施与高频生产力工具两端渗透。</div>
+    <div class="tags"><span class="tag">谷歌</span><span class="tag">AlphaFold</span><span class="tag">语音模型</span><span class="tag">AI4S</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>智能体与产品</div>
+
+  <div class="card">
+    <div class="source">量子位 / 新智元 · 12月11日</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516515.html">刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code</a></div>
+    <div class="summary">Claude Duet 结束研究预览，向 Pro、Max、Ultra 及 Team 用户全面开放，覆盖 iOS、Android、Mac 与网页端。它配备独立云电脑与远程浏览器，接入超 1.5 万个连接器，可直接拉起并指挥 Claude Code，审批打扰较预览版减少约三分之一。44 分钟后，OpenAI 推出可调用 Codex 并配备专属邮箱的 ChatGPT dot。</div>
+    <div class="commentary"><strong>编辑点评：</strong>两家头部厂商在 44 分钟内对垒，标志着 AI 助手从「被动问答」转向「主动执事」；审批摩擦的降低与后台操作透明化，成为产品化的关键胜负手。</div>
+    <div class="tags"><span class="tag hot">热议</span><span class="tag">Anthropic</span><span class="tag">Claude Duet</span><span class="tag">Personal Agent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪 · 智能涌现 · 12月11日 17:33</div>
+    <div class="title"><a href="https://36kr.com/p/4107623720764932">Agent时代需要新的Infra | 对话腾讯云</a></div>
+    <div class="summary">腾讯云 Agent Runtime 团队提出「沙箱是 Agent 时代的新计算单元」，以应对模型运行时生成代码的隔离需求。通过暂停恢复与内存复用，100 万用户仅需约 5 万个峰值沙箱，服务单个用户的月成本可降至个位数，目前已支撑 MiniMax、阶跃等模型厂商的评测与强化学习训练。</div>
+    <div class="commentary"><strong>编辑点评：</strong>Agent 的非确定性让「一任务一隔离环境」成为刚需，弹性启停与状态复用正在取代传统云主机，成为智能体规模化落地的成本拐点。</div>
+    <div class="tags"><span class="tag">Agent Infra</span><span class="tag">腾讯云</span><span class="tag">沙箱</span><span class="tag">云计算</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心 · 12月11日 13:32</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDSDPKPV0511AQHO.html">openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分</a></div>
+    <div class="summary">openJiuwen 推出多模型自适应编排 MoA：以 DeepSeek Flash 为主模型处理常规任务，Opus 5.5 作为参考模型在关键节点介入。四项代码评测中，平均任务成本仅为 Opus 5.5 的 14.69%，通过率达其 96.62%；结合历史轨迹优化协同策略后，SWE-bench Pro 通过率进一步反超 Opus 5.5。</div>
+    <div class="commentary"><strong>编辑点评：</strong>「强模型做规划与兜底、弱模型做执行」正从经验技巧变为可自动调优的系统层能力，多模型协同有望大幅压低 Agent 的规模化推理成本。</div>
+    <div class="tags"><span class="tag">多模型协同</span><span class="tag">MoA</span><span class="tag">openJiuwen</span><span class="tag">降本增效</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🎨</span>多模态与生成技术</div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月11日 21:53</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516571.html">刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜</a></div>
+    <div class="summary">商汤开源实时交互数字人生成模型 SenseNova Realita 及配套 API，支持 24fps 实时生成、最快每 0.7 秒更新动作指令，并可在一次初始化后连续稳定生成超 24 小时。在 8 张 RTX 5090 上可实现 768p 超实时生成，API Lite 版刊例价约 0.98 元/分钟。</div>
+    <div class="commentary"><strong>编辑点评：</strong>通过因果化 SFT、DMD 少步蒸馏与全双工控制机制，AI 视频从「离线渲染短片」跨入「边播边改的实时互动」，电商直播与虚拟陪伴的成本结构将被重写。</div>
+    <div class="tags"><span class="tag">商汤</span><span class="tag">实时视频生成</span><span class="tag">数字人</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心 · 12月11日 15:45</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDSLCNUR0511AQHO.html">33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer</a></div>
+    <div class="summary">北京大学 MELON Group 与阿里联合开源 SparkStreamer，在冻结 MiniMax H3 33B 基础权重的前提下，通过块级因果注意力、RoLA 稀疏注意力与 MXFP8 量化感知训练实现 22 倍 DiT 加速。单张 RTX 5090 即可运行完整 33B 音视频模型，4 张 H200 生成 20 秒音视频仅需 34.5 秒。</div>
+    <div class="commentary"><strong>编辑点评：</strong>在基座权重冻结下完成流式改造与消费级显卡部署，说明推理系统与量化训练的协同优化，正在成为大参数视频模型普惠化的核心路径。</div>
+    <div class="tags"><span class="tag">SparkStreamer</span><span class="tag">音视频生成</span><span class="tag">推理加速</span><span class="tag">北大</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月11日 15:32</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDSKMBT20511ABV6.html">中国队拿下全球首创！4B实时视频理解模型，首字压进百毫秒</a></div>
+    <div class="summary">北京智源研究院与北京大学联合发布首个基于扩散语言的流式视频理解模型 StreamDLM。单卡 BF16 实测下，4B 版本首字延迟压至 97.5ms，吞吐达 194.4 tokens/s；8B 版本在主动交互基准 StreamingBench-PO 上以 65.60% 领先此前最强竞品 16.4 个百分点。</div>
+    <div class="commentary"><strong>编辑点评：</strong>预回答门控与块级上下文管理解决了扩散模型在实时视频流中的时机判断与画面更新冲突，为 AI 眼镜和车载边缘端提供了低延迟视觉交互新范式。</div>
+    <div class="tags"><span class="tag">StreamDLM</span><span class="tag">视频理解</span><span class="tag">扩散语言模型</span><span class="tag">智源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心 · 12月11日 22:58</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDTE68DT0511AQHO.html">13万间房、380万个物体，代码世界模型终于有了自己的ImageNet</a></div>
+    <div class="summary">真域无界（GenuX）与香港中文大学（深圳）团队发布超大规模三维室内场景数据集 HyperScene，包含 22,126 个场景、约 380 万个物体实例与 8.7 万段视频；并提出 Object Anchor 与 InstRoPE 位置编码，使 MiniMax-H3 在 PROWBench 长程评测中从 42.3 分提升至 78.0 分。</div>
+    <div class="commentary"><strong>编辑点评：</strong>把「同一物体的身份」显式编码进视频注意力机制，直击生成式渲染中遮挡后物体变形、换脸的痛点，为世界模型走向可交互仿真补齐了数据与表征底座。</div>
+    <div class="tags"><span class="tag">HyperScene</span><span class="tag">世界模型</span><span class="tag">三维数据集</span><span class="tag">视频一致性</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>具身智能、产业与治理</div>
+
+  <div class="card">
+    <div class="source">机器之心 · 12月11日 13:49</div>
+    <div class="title"><a href="https://www.163.com/dy/article/LDSEPHNT0511AQHO.html">Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real</a></div>
+    <div class="summary">伯克利、英伟达、CMU 与 UIUC 联合提出 Real2Worlds2Real：Agent 从少量真实观察自主构建数字孪生并批量扩展训练场景，再自主选择模仿学习、强化学习等方法训练策略。叠杯任务训练场景从 10 个扩至 1000 个后，未见场景成功率从 17% 升至 71%，并经真机精细操作验证。</div>
+    <div class="commentary"><strong>编辑点评：</strong>与南洋理工 RoMA 的「环境规模化」思路呼应，用编程 Agent 自动构建可验证仿真世界并沉淀技能，正在破解具身智能真机数据昂贵的核心瓶颈。</div>
+    <div class="tags"><span class="tag">Real2Worlds2Real</span><span class="tag">具身智能</span><span class="tag">数字孪生</span><span class="tag">机器人</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">36氪 · AI前线 / Alter聊科技 · 12月11日</div>
+    <div class="title"><a href="https://36kr.com/p/4107409597679363">Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧</a></div>
+    <div class="summary">Anthropic 一则上线两天即撤下的招聘启事显示，其正在研发「内部机器人」，并以最高约 41 万美元年薪招募机器人安全研究员，负责固件逆向、供应链安全与硬件攻击面测试。当通用大模型厂商纷纷将权重下沉至物理设备，独立「具身大脑」创业公司的估值逻辑正受到直接挑战。</div>
+    <div class="commentary"><strong>编辑点评：</strong>闭源权重一旦进入机器人本体，模型防盗与固件安全便成为不可回避的工程红线，这也是大模型厂商亲自下场造硬件、争夺物理设备接入标准的重要动因。</div>
+    <div class="tags"><span class="tag">Anthropic</span><span class="tag">自研机器人</span><span class="tag">端侧安全</span><span class="tag">具身智能</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月11日 08:26</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516434.html">开源社区骂开了！****“开源模型下载要实名登记”</a></div>
+    <div class="summary">美国国会跨党派议员提出 TRACE Act 草案，要求 Hugging Face、GitHub 等平台对上传和下载特定开源 AI 模型的用户实行 KYC 实名登记，记录姓名、机构、手机号及下载 IP 与时间，微调、蒸馏、量化等衍生模型亦被纳入监管定义。法案尚处提案阶段，已在海外开发者社区引发强烈反弹。</div>
+    <div class="commentary"><strong>编辑点评：</strong>权重本质是可无限复制的数字文件，平台侧实名登记难以追踪后续流转，却可能抬高全球二次开发的合规成本，并加速模型分发向去中心化与多极化平台迁移。</div>
+    <div class="tags"><span class="tag">TRACE Act</span><span class="tag">开源监管</span><span class="tag">Hugging Face</span><span class="tag">AI治理</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>12月11日的AI圈，主旋律是「能力越界后的主动收口」。MiniMax开放内部模型MIM，以分级内测应对密码分析等超预期科研能力；OpenAI被曝缩编数学团队，说明靠算力刷预印本的边际收益正在递减。产品侧，Claude Duet全量上线与ChatGPT dot在44分钟内对垒，Agent竞争从「会聊天」转向「敢放权」，腾讯云把沙箱定义为新计算单元，正是为了接住百万级并发。硬件端，商汤实时视频模型让数字人边播边改，北大与阿里把33B音视频模型装进单张游戏显卡。当Anthropic秘密自研机器人、美国拟对开源下载实名登记，模型走出屏幕后，安全与治理的账才算到明处。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-12 生成 · 信源：机器之心 / 量子位 / 新智元 / 36氪 / 极客公园 / 少数派</p>
+</div>
+
+</div>
+</body>
+</html>
