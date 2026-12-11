@@ -1,8 +1,8 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:16",
   "weather": {
-    "main": "16°C Patchy rain nearby",
-    "sub": "今日 15~18°C，湿度 87%，体感 15°C"
+    "main": "17°C Cloudy ",
+    "sub": "今日 15~19°C，湿度 83%，体感 17°C"
   },
   "todos": [
     {
@@ -76,39 +76,8 @@
       "done": false
     }
   ],
-  "news": [
-    {
-      "title": "Generalist AI 发布 GEN-1.6：一天预训练超越耗时八个月的 GEN-1.5",
-      "url": "https://generalistai.com/blog/gen-1.6",
-      "tag": "论文"
-    },
-    {
-      "title": "World Labs 发布 Atlas 技术报告：140 亿参数自回归扩散世界模型，权重 2027 年初开源",
-      "url": "https://www.worldlabs.ai/blog/atlas-paper",
-      "tag": "论文"
-    },
-    {
-      "title": "银河通用生态大会：发布「银河星脑」与首款全尺寸人形机器人，王鹤预言 2028 年迎「ChatGPT 时刻」",
-      "url": "https://www.stdaily.com/web/gdxw/2026-12/09/content_627278.html",
-      "tag": "论文"
-    },
-    {
-      "title": "AmphionLive：开源全双工语音交互智能体",
-      "url": "https://arxiv.org/abs/2612.13684",
-      "tag": "论文"
-    },
-    {
-      "title": "What Memory Do World Models Need?（世界模型需要什么样的记忆？）",
-      "url": "https://arxiv.org/abs/2612.13504",
-      "tag": "论文"
-    },
-    {
-      "title": "DexWAM：从第一人称人类数据学习通用灵巧世界动作模型",
-      "url": "https://arxiv.org/abs/2612.09718",
-      "tag": "论文"
-    }
-  ],
-  "diary": "今天印象最深的是下午精读的 PACE。loss 明明在降，机器人却把饼干盒上的碗端给了盘子——线性探针明明能 200/200 解码出目标方位，行为却 37 次走向另一只碗。看到「表征有信息 ≠ 行为会使用」时愣了好久，原来知道和做到之间，隔着这么深的惯性。\n\n另一件是上午的记忆系统周更：credit assignmen…",
+  "news": [],
+  "diary": "今天还没写日记，晚上 23:00 再说～",
   "profile": {
     "groups": [
       {
