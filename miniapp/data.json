@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:16",
+  "updated_at": "03:15",
   "weather": {
-    "main": "17°C Cloudy ",
-    "sub": "今日 15~19°C，湿度 83%，体感 17°C"
+    "main": "16°C Partly Cloudy ",
+    "sub": "今日 16~22°C，湿度 84%，体感 16°C"
   },
   "todos": [
     {
@@ -76,7 +76,38 @@
       "done": false
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章",
+      "url": "https://www.163.com/dy/article/LDRRMTA20511ABV6.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "tag": "媒体"
+    },
+    {
+      "title": "Agent时代需要新的Infra | 对话腾讯云",
+      "url": "https://36kr.com/p/4107623720764932",
+      "tag": "媒体"
+    }
+  ],
   "diary": "今天还没写日记，晚上 23:00 再说～",
   "profile": {
     "groups": [
