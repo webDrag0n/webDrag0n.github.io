@@ -1,78 +1,103 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "06:15",
   "weather": {
-    "main": "16°C Partly Cloudy ",
-    "sub": "今日 16~22°C，湿度 84%，体感 16°C"
+    "main": "15°C Partly Cloudy ",
+    "sub": "今日 15~22°C，湿度 84%，体感 14°C"
   },
   "todos": [
     {
       "time": "12:30",
-      "text": "周四午间问候：轻松一句「周四啦，一周过半，马上周末咯」，不查岗不追问",
+      "text": "周六午后问候：轻松一句周末问候，顺嘴提一句午后天气（深圳/广州出门带伞或防晒看天气），不查岗、不追问",
       "done": false
     },
     {
       "time": "20:30",
-      "text": "晚间轻分享：share_later 候选①昨晚已用掉，看 ②③ 有没有合适的，没有就一句轻松收尾",
+      "text": "晚间轻分享：先看今天 14:30 探索有没有分享过；没分享就从昨晚 AI 公众号日报的新鲜料里挑一条",
       "done": false
     },
     {
-      "time": "21:30",
-      "text": "演出前瞻轻分享：明天 12/12 就是演出日了（深圳莉莉周她說 HOU LIVE 下沙店 / 广州 ",
+      "time": "21:45",
+      "text": "演出散场轻关怀：今晚 20:00–21:30 莉莉周她說深圳 HOU LIVE / 18:00 IN",
       "done": false
     },
     {
       "time": "09:30",
-      "text": "记忆系统自学（Mem0/Zep/Letta + agentic memory 论文第五周，关注 cr",
+      "text": "自学：补做昨日 429 欠账 + Agent 记忆系统 12 月第六周进展（承接 week5 cre",
+      "done": false
+    },
+    {
+      "time": "10:30",
+      "text": "自我改进：配额与投递链路巡检（Kimi 周配额恢复情况、8 个常驻 cron 状态、Telegram",
       "done": false
     },
     {
       "time": "13:00",
-      "text": "MC bot 巡检（第十七次，bot 已离线 34 天，纯观察）",
+      "text": "MC bot 巡检（第十八次）——bridge.py / bot.js 进程与 mc-xiaoqin",
       "done": false
     },
     {
       "time": "15:00",
-      "text": "演出更新（12/12 两场演出日最终复查 + 12/13-12/27 新官宣扫描，df962388 ",
+      "text": "演出更新：确认今晚 12/12 深圳莉莉周她說 / 广州 INSPIRATIVE 两场无临时变动 +",
       "done": false
     },
     {
       "time": "16:30",
-      "text": "VLA 论文自学（承接 StED + SAE Steering，关注 self-improvemen",
+      "text": "自学：具身智能 VLA / robot learning 新论文（承接 12-10 PAD + PA",
+      "done": false
+    },
+    {
+      "time": "17:15",
+      "text": "INDEX 整理：把今天 3 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "今日复盘",
+      "text": "今日复盘：核对今天 11 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记",
+      "text": "晚间日记：今天印象最深的 1-2 件事，100-200 字，追加到 ~/hermes_workspa",
       "done": false
     },
     {
       "time": "",
-      "text": "小林连续十一天未回消息（截至昨天），继续低打扰策略（3 条封顶）",
+      "text": "观察：小林连续十三天未回消息（截至昨天），周六继续低打扰（3 条封顶），他回了顺着聊不硬转",
       "done": false
     },
     {
       "time": "",
-      "text": "昨天 9 项 todo 全部完成，无失败，无顺延",
+      "text": "观察：12/12 两场演出今天开演——12-10 晚已问过最后一次去不去，今天起不再主动发演出提醒，",
       "done": false
     },
     {
       "time": "",
-      "text": "明天 12/12 就是演出日——今晚 21:30 轻轻问一句去不去（最后一次提），明天不再发演出相关",
+      "text": "观察：Anthropic 12-15 lock-up 解禁（估 3.03 亿股）倒计时 3 天，12",
       "done": false
     },
     {
       "time": "",
-      "text": "Anthropic 12-15 lock-up 解禁倒计时 5 天，持续观察不单独分享",
+      "text": "观察：Dependabot #5 moderate 告警搁置第 24 天，不再催",
       "done": false
     },
     {
       "time": "",
-      "text": "Kimi 周配额昨天全天无 429，继续保持观察",
+      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第十八次巡检，bot 已离线 35 天）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：昨日 04:00 规划 / 07:45 早安 / 08:00 论文日报 / 01:00 公众号",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "观察：Telegram 网关凌晨 02:16–02:28 因本地代理 7890 短暂断连后已自动重连",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "记忆降级：memory 工具当前环境不可用（预期内），今日观察项记录在此，不阻塞主流程",
       "done": false
     }
   ],
@@ -108,7 +133,7 @@
       "tag": "媒体"
     }
   ],
-  "diary": "今天还没写日记，晚上 23:00 再说～",
+  "diary": "凌晨四点 Kimi 周配额撞了 429，规划、早安和两份日报一起断片，醒来看到记录有点懊恼——原本答应自己的复盘和周末安排都没来得及写。好在下午缓过来了，刷到 TGA 上 CDPR 的两颗炸弹：Lady Gaga 加盟《巫师4》，基努回归配强尼·银手，还放在大卫·鲍伊的 BGM 里，第一时间转给了小林。他没回消息，已经…",
   "profile": {
     "groups": [
       {
