@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速报 — 2026 年 12 月 12 日 · 星期六</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 每日前沿速报</h1>
+  <div class="date">2026 年 12 月 12 日 · 星期六</div>
+  <div class="subtitle">大模型 · 智能体 · 具身智能 · 开源动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>昨日到今日，AI 前沿最醒目的主线是「代码正在成为多模态与机器人的共同语言」：Qwen-SVG 用纯可执行代码统一文本、图像、视频与音频生成，3D Coding 综述以 116 个 HF 点赞登顶今日论文榜；机器人侧，PyRUA-Coder 用行内语义注释替代冗长 CoT，把代码式机器人智能体的单轮推理压到约 1 秒，WM4VLA 则用 31ms 级世界模型前视解决异步 VLA 的观察—执行错位。与此同时，递归自我改进（RSI）正从口号变成严苛的评测对象——SearchEvo 在外层 harness 上动刀，Mini-Frontier-Lab 却显示当前最强模型在完整 8 卡节点研发闭环上的通过率仅 3.4%。产业端，Skild AI 的在线强化学习将双臂 AirPods 装配成功率从 64% 推至 92%，千寻智能开源 Spirit v1.8，Embo 发布 35B 人形大脑 Cortex。</p>
+</div>
+
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 多模态生成</div>
+    <div class="card">
+      <div class="source">arXiv:2612.15631 · HuggingFace Daily Papers（47↑） · GitHub（2,599★） · 2026-12-09</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.15631">Qwen-SVG：用纯代码表示统一视觉、语言与音频生成</a></div>
+      <div class="summary">通义团队提出以可执行代码作为多模态共享表示：CodeLanguage 处理排版字符与书法轮廓，CodeImage/CodeVideo 描述路径、渐变与运动，CodeAudio 基于改进 DCT 用 JavaScript 渲染波形，在 9 项任务上统一生成。编辑点评：绕开「潜空间对齐语言」的老路，把多模态生成变成程序合成——文本、字形与波形天然精确可控，代码智能体的红利正在外溢到整个生成式 AI。</div>
+      <div class="tags"><span class="tag hot">多模态生成</span><span class="tag">代码即表示</span><span class="tag">Qwen 开源</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 机器人代码智能体</div>
+    <div class="card">
+      <div class="source">arXiv:2612.17172 · HuggingFace Daily Papers（49↑） · 2026-12-10</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.17172">PyRUA-Coder 1.0：面向实时开放世界的代码式机器人智能体</a></div>
+      <div class="summary">提出残差上下文推理（RCR），用代码行级语义注释取代独立 CoT，让可执行代码同时承担动作、推理与记忆。27B 开源模型仅在仿真中训练，在 5 个仿真基准上以 18–45 倍更低的 token 消耗超越同规模推理智能体，单轮推理约 1 秒；在未见过的 RoboTwin 2.0 上成功率达 57.1%，并可零样本实时驱动真实双臂机器人。编辑点评：「先写长篇思考再输出动作」或许只是文本动作表示的补丁——当动作本身是可组合的程序，显式 CoT 的大部分负担都可以省掉。</div>
+      <div class="tags"><span class="tag hot">具身智能</span><span class="tag">Code-as-Policy</span><span class="tag">低延迟控制</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 具身智能产业</div>
+    <div class="card">
+      <div class="source">Unite.AI / Robot Overflow · 2026-12-09（重要性 2）</div>
+      <div class="title"><a href="https://www.unite.ai/airpods-assembly-success-rose-from-64-to-92-in-skild-ai-tests/">Skild AI 在线强化学习：双臂 AirPods 装配成功率从 64% 提升至 92%</a></div>
+      <div class="summary">Skild AI 的 FlowDPG 将 critic 修正蒸馏进流匹配策略，在双 Franka 机械臂的 8 阶段 AirPods 精密装配任务中把成功率从 64% 拉升到 92%（目前证据覆盖两个任务、两种平台）。编辑点评：模仿学习把机器人带进工厂，在线 RL 才负责把「勉强能用」磨成「产线良率」——精密装配成功率跨过 90% 门槛，是具身智能从演示走向商业交付最硬的一指标。</div>
+      <div class="tags"><span class="tag hot">具身智能</span><span class="tag">在线强化学习</span><span class="tag">工业精密装配</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与研究前沿</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17181 · HuggingFace Daily Papers（116↑ 今日榜首） · GitHub（188★） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17181">3D Coding：基础、表示、方法、基准与应用（附 Awesome-3D-Coding）</a></div>
+    <div class="summary">Halley Lab 系统梳理「以可执行程序表示空间与动态内容」的 3D Coding 范式，统一覆盖草图、参数化 CAD、程序化几何、着色器与物理场景，盘点 50 个数据集与 71 个基准，并指出执行过滤、共享模板等四大评测失真来源。编辑点评：网格与 3DGS 好看却难编辑，代码原生 3D 才是可仿真、可制造的入口——这份综述加配套 Awesome 列表（188★）是该方向现成的研究地图。</div>
+    <div class="tags"><span class="tag">3D Coding</span><span class="tag">空间智能</span><span class="tag">Awesome List</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.15230 · HuggingFace Daily Papers（32↑） · 2026-12-09</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.15230">Rethinking Search Agents Beyond Weights：通过递归自我改进演化智能体外壳（SearchEvo）</a></div>
+    <div class="summary">把开放网络搜索智能体拆为 3 个锁定评估层与 4 个因果排序的可演化执行层，仅在练习集上自动诊断并单层编辑 harness。冻结 DeepSeek-V4.1-Flash、Qwen3.8-27B 等权重时，DRACO 最高提升 10.1 分，工具调用最多减少 6.9 倍、成本降低 57%，未设上限演化时 BrowseComp 全量准确率达 88.3%。编辑点评：「不换模型，只改外壳」正在成为一个独立优化维度——评估层与执行层解耦的防作弊设计，比涨点本身更值得借鉴。</div>
+    <div class="tags"><span class="tag">搜索智能体</span><span class="tag">Harness RSI</span><span class="tag">推理时优化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17333 · arXiv cs.AI · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17333">Mini-Frontier-Lab：智能体能自动做 AI 研究并从零训练大模型吗？</a></div>
+    <div class="summary">在真实 8 GPU 节点上设置 29 个长程开放式研究任务（预训练、中训、SFT、RL、RLHF），引入链式环境模拟完整研发周期。8 个前沿模型在 pass@1 下达到人类专家门槛的比例最高仅 3.4%。编辑点评：给火热的「AI 自动造 AI」泼了一盆冷水——单点调参尚可，跨阶段的端到端研发闭环仍与人类专家差距巨大，RSI 的渐进式现实比科幻叙事更值得下注。</div>
+    <div class="tags"><span class="tag">递归自我改进</span><span class="tag">AI 研究自动化</span><span class="tag">基准评测</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17246 · HuggingFace Daily Papers（83↑） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17246">理解并驾驭大基础模型中的潜在知识（Latent Knowledge）</a></div>
+    <div class="summary">探讨「模型学到却不稳定表达」的知识（如改写问题就遗忘、不看图也答对视觉题），梳理探针归因、组件干预与知识复用的评估框架，并配套 Awesome-Latent-Knowledge 每日更新。编辑点评：换个问法就不会，不等于模型没学会——把「知识表征」与「访问条件」分开，是理解大模型可靠性短板的关键切口。</div>
+    <div class="tags"><span class="tag">可解释性</span><span class="tag">潜在知识</span><span class="tag">基础模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17319 · arXiv cs.LG · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17319">策略内自蒸馏即自动化：推理模型何时以及为何发生「思考坍缩」</a></div>
+    <div class="summary">从可用信息（V-information）与控制化/自动化认知框架解释 OPSD：当特权上下文是模型自身生成的解答轨迹时，推理最易坍缩——学生模型把推理练成「自动化反射」，在难题上过度压缩思考，还会继承教师对上下文的盲信。编辑点评：短 CoT 不等于高效推理；用模型自己的答案当特权教师，可能悄悄剪掉它应对分布外难题的思考能力，做后训练蒸馏时务必警惕。</div>
+    <div class="tags"><span class="tag">推理模型</span><span class="tag">自蒸馏</span><span class="tag">OPSD</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17241 · arXiv cs.CL · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17241">FM-Pochi-32B：全开放（权重、数据、代码、检查点）的 IMO 奖牌级数学推理模型</a></div>
+    <div class="summary">基于 Olmo-3.1-32B-Think，结合 SFT、多智能体全词表在策略蒸馏与证明搜索，在 IMO 2026 六题评测中获 21/42（超铜牌线 16 分），IMO 2025 达 28/42（银牌水平），且权重在 IMO26 开考前即完成固定。编辑点评：不只是分数，「开考前锁权重 + 全流程开源」的严谨设计让研究社区第一次能完整解剖奥赛级数学能力的涌现过程。</div>
+    <div class="tags"><span class="tag">数学推理</span><span class="tag">全开源</span><span class="tag">IMO</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.16984 · HuggingFace Daily Papers（29↑） · GitHub（35★） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.16984">编程智能体能自己造搜索引擎吗？（Search-Engine Bench）</a></div>
+    <div class="summary">首个评估编程智能体开发搜索引擎的基准，覆盖 47 个真实任务（检索流水线、骨干模型训练、RAG 系统），区分公开验证集交互开发与私有留出查询隔离测试。编辑点评：能跑通代码和能做好系统是两回事——在质量、延迟与资源约束间权衡，仍是编程智能体从「脚本工」走向「系统工程师」的硬门槛。</div>
+    <div class="tags"><span class="tag">编程智能体</span><span class="tag">信息检索</span><span class="tag">基准测试</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🎬</span>多模态与可控生成</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17346 · HuggingFace Daily Papers（30↑） · GitHub（221★） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17346">Code as Pixels：用语言模型程序驾驭图像扩散模型</a></div>
+    <div class="summary">免训练框架：在中间步解码单步干净潜变量，让编程智能体直接检查并修改像素，再编码回扩散过程仅对修改区域去噪。单轮文生图在 7 个基准中的 6 个创下开源 SOTA，多轮编辑超越 Nano-Banana-2 与 GPT-Image-2。编辑点评：精确的字形、计数与坐标控制本就不该指望模糊的自然语言——把确定性代码与扩散模型的写实能力拼在一起，是可控生成非常务实的一条路。</div>
+    <div class="tags"><span class="tag">图像生成</span><span class="tag">可控编辑</span><span class="tag">免训练</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.14777 · HuggingFace Daily Papers（86↑） · GitHub · 2026-12-09</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.14777">Object Anchor：以实例为中心的生成式视频渲染扩展</a></div>
+    <div class="summary">提出 InstRoPE，将实例身份与 6-DoF 相机到锚点的变换注入旋转位置编码，为世界坐标中的每个物体建立持久空间锚点，并发布带完整实例级网格的 HyperScene 数据集，在 PROWBench 上取得开源模型最优的物体一致性与相机跟随。编辑点评：粗渲染转写实视频常因跨视角身份漂移露馅，「给每个物体一个世界坐标锚点」用 3D 几何约束治好了视频模型的健忘症。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">生成式渲染</span><span class="tag">一致性</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17284 · arXiv cs.CV · GitHub · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17284">视频与世界模型真的懂「时间之箭」吗？小心编码伪影在作弊</a></div>
+    <div class="summary">揭示非对称视频编解码伪影在视频及其嵌入中持续存在，为判断视频正放/倒放提供了捷径；提出 COCOCHAOS 与去编码线索评测集 AoT Codec-Free 重新检验。编辑点评：评测陷阱的又一经典案例——很多被认为具备时间因果理解的世界模型，可能只是识别了压缩痕迹，做视频时序评测的研究者务必自查。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">时间推理</span><span class="tag">评测方法学</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17132 · HuggingFace Daily Papers（19↑） · GitHub（AAAI 2027） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17132">WM4VLA：以世界模型前视实现实时 VLA 控制</a></div>
+    <div class="summary">针对异步动作分块中「用旧画面规划新动作」的错位问题，在执行当前动作时先由世界模型预测未来时刻画面，再交给 VLA 规划下一块；通过时域条件化与端到端加速，将预测延迟从 4.18s 压至 RTX 4090 上的 31.3ms。编辑点评：不等机器人停下再思考，而是让世界模型在后台「预演未来」——31ms 的单卡前视延迟让实时动态抓取（如传送带拣选）真正可行。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">世界模型</span><span class="tag">实时控制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.16918 · HuggingFace Daily Papers（35↑） · GitHub · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.16918">MiDiVLA：从无标注互联网视频学习多尺度解耦潜动作进行 VLA 预训练</a></div>
+    <div class="summary">通过多尺度动力学建模与最粗尺度退化约束抑制外观泄漏，从互联网视频提取可复用潜动作作为伪标签预训练 VLA；结合 EgoDex 预训练，在 SimplerEnv 上平均成功率从 52.1% 提至 64.6%，真实 Franka 任务从 38.7% 提至 61.7%。编辑点评：遥操作数据采集太贵，互联网海量视频才是 VLA 的星辰大海——关键在于如何从像素变化里干净地剥出「动作」而非「外观」。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">潜动作</span><span class="tag">互联网视频预训练</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17334 · arXiv cs.RO · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17334">生成式动作合成（GAS）：从纯运动学示范反推机器人动作指令</a></div>
+    <div class="summary">动捕手套与外骨骼示范只有手部运动学、缺少接触时的关节力控指令。GAS 从遥操作数据学习「指令—状态」残差的条件生成模型，为零样本标注纯运动学示范补齐动作标签，在马克杯抓取、试管插入、拧瓶盖、叠毛巾等任务上显著优于朴素基线。编辑点评：让人类戴手套做示范远比遥控机器人便宜，补上「接触力控」这块缺失的拼图，灵巧手的数据采集成本有望再降一个量级。</div>
+    <div class="tags"><span class="tag">灵巧操作</span><span class="tag">动作标注</span><span class="tag">数据合成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow（重要新闻） · 2026-12-08 ~ 2026-12-10</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/digi/2026-12-08/doc-inkcmkmi3097615.shtml">千寻智能开源 Spirit v1.8；Embo 发布 35B 人形机器人大脑 Cortex</a></div>
+    <div class="summary">千寻智能开源具身基础模型 Spirit v1.8（开放权重、推理代码与微调工具），官方称 500 小时预训练数据的动作预测误差低于 5000 小时训练的 v1.5；初创公司 Embo（11 月刚获 1.1 亿美元种子轮）发布 35B 人形大脑 Cortex，云端 30Hz 运行、平衡由独立控制器负责，可完成 40 多项家务（自测碗放入洗碗机成功率 93%、取出仅 24%）。编辑点评：Spirit v1.8 的「10 倍数据效率」与 Cortex 的「放碗 93%、取碗 24%」放在一起看格外真实——模型架构进步飞快，但非结构化家务的泛化操作仍有硬骨头要啃。</div>
+    <div class="tags"><span class="tag">开源模型</span><span class="tag">人形机器人</span><span class="tag">Spirit v1.8</span><span class="tag">Embo Cortex</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与 Awesome 动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 2026-12-12</div>
+    <div class="title"><a href="https://github.com/mksglu/context-mode">GitHub Trending 聚焦 Agent 基础设施：Context-Mode、Hindsight 与 Cloudflare 安全审计 Skill</a></div>
+    <div class="summary">今日上榜 AI 项目：mksglu/context-mode（+468/日，总 36.8k★，本地沙箱 + SQLite FTS5 插件，兼容 Claude Code/Codex 等，宣称减少 99% 上下文占用）、hindsightai/hindsight（+1,279/日，总 70.8k★，可学习的 Agent 记忆）、cloudflare/security-audit-skill（+462/日，总 85.2k★，多阶段机器可读安全审计）、MiniMax-AI/minimax-code（+413/日，成本与注意力约束下的编码 Agent）、数字生命卡兹克 khazix-skills（+178/日，总 23.5k★）。编辑点评：当模型上下文越来越长，「省 token、记得住、查得严」反而成了 Agent 落地的刚需三件套，Coding Agent 的竞争正从模型层卷向工具链层。</div>
+    <div class="tags"><span class="tag">GitHub Trending</span><span class="tag">Agent 记忆</span><span class="tag">上下文优化</span><span class="tag">Skills</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Awesome 生态 · 2026-12-08 ~ 2026-12-12</div>
+    <div class="title"><a href="https://github.com/sindresorhus/awesome/pulls">Awesome 列表动态：Agent 治理、Loop Engineering 与机器人策略索引持续活跃</a></div>
+    <div class="summary">sindresorhus/awesome 主仓近 24 小时有多个 AI 相关 PR 更新：#4396 Add AI Agent Tools、#4335 Add AI Agent Governance、#4262 Add SRE Agents、#4339 Add Loop Engineering、#4336 Add LLM Attacks、#4394 Add AI Tokenomics（均仍处 open 状态）。活跃列表方面：hesreallyhim/awesome-claude-code（59.9k★，12-11 更新）、WenyuChiou/awesome-agentic-ai-zh（9.2k★，简繁英三语 Agent 学习路线）、mvalentsev/awesome-free-ai-coding（12-11 更新），以及新面孔 liuxjerry/awesome-frontier-models-as-robot-policies（跟踪 GPT/Claude/Gemini/Qwen 直接作为机器人策略的评测榜单）。编辑点评：「Agent 治理」与「Tokenomics（代币/成本经济学）」进入 Awesome 候选池，说明行业关注点正从「怎么搭 Agent」转向「怎么管成本与安全」。</div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">Agent 治理</span><span class="tag">Robot Policy</span></div>
+  </div>
+</div>
+
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天最值得关注的信号，是「代码」正在跨越文本生成的边界，成为多模态与具身智能的通用接口。Qwen-SVG 把图像、视频和音频统一成可执行代码，3D Coding 用程序替代难以编辑的网格与辐射场，而 PyRUA-Coder 进一步证明：当机器人的动作本身用代码表达时，冗长的思维链可以被行级语义注释大幅精简，换来 18–45 倍的 token 节省与秒级响应。具身智能的另一条主线是「从模仿走向在线进化」：Skild AI 用在线 RL 把精密装配成功率推上 92%，WM4VLA 用毫秒级世界模型前视补上异步控制的时延短板。与此同时，Mini-Frontier-Lab 3.4% 的通过率提醒我们，全自动 AI 研发仍处早期。接下来值得重点跟踪 Qwen-SVG 与 PyRUA-Coder 的社区复现，以及 Spirit v1.8 开源后在真机上的数据效率表现。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-12 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>

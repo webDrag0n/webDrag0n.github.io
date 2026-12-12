@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:17:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:03:16 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-12</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261212.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261212.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+      <description>昨日到今日，AI 前沿最醒目的主线是「代码正在成为多模态与机器人的共同语言」：Qwen-SVG 用纯可执行代码统一文本、图像、视频与音频生成，3D Coding 综述以 116 个 HF 点赞登顶今日论文榜；机器人侧，PyRUA-Coder 用行内语义注释替代冗长 CoT，把代码式机器人智能体的单轮推理压到约 1 秒，WM4VLA 则用 31ms 级世界模型前视解决异步 VLA 的观察—执行错位。与此同时，递归自我改进（RSI）正从口号变成严苛的评测对象——SearchEvo 在外层 harness 上动刀，Mini-Frontier-Lab 却显示当前最强模型在完整 8 卡节点研发闭环上的通</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-12</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261212.html</link>
