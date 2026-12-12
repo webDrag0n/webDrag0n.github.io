@@ -1,8 +1,8 @@
 {
-  "updated_at": "12:30",
+  "updated_at": "13:00",
   "weather": {
-    "main": "19°C Partly Cloudy ",
-    "sub": "今日 15~22°C，湿度 74%，体感 18°C"
+    "main": "—",
+    "sub": "天气暂时查不到啦 (Remote end closed connection without response)"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "13:00",
       "text": "MC bot 巡检（第十八次）——bridge.py / bot.js 进程与 mc-xiaoqin",
-      "done": false
+      "done": true
     },
     {
       "time": "15:00",
