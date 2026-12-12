@@ -1,8 +1,8 @@
 {
-  "updated_at": "13:00",
+  "updated_at": "15:02",
   "weather": {
-    "main": "—",
-    "sub": "天气暂时查不到啦 (Remote end closed connection without response)"
+    "main": "22°C Cloudy ",
+    "sub": "今日 15~22°C，湿度 69%，体感 21°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "15:00",
       "text": "演出更新：确认今晚 12/12 深圳莉莉周她說 / 广州 INSPIRATIVE 两场无临时变动 +",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
