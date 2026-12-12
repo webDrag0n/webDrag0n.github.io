@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:35",
   "weather": {
-    "main": "22°C Cloudy ",
-    "sub": "今日 15~22°C，湿度 69%，体感 21°C"
+    "main": "22°C Overcast ",
+    "sub": "今日 15~22°C，湿度 72%，体感 21°C"
   },
   "todos": [
     {
@@ -43,7 +43,7 @@
     {
       "time": "16:30",
       "text": "自学：具身智能 VLA / robot learning 新论文（承接 12-10 PAD + PA",
-      "done": false
+      "done": true
     },
     {
       "time": "17:15",
