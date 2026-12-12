@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 科技日报 — 2026-12-13</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 14px;
+    padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .commentary { font-size: 13px; color: var(--text); background: #f8f9fa; border-left: 3px solid var(--border); padding: 8px 12px; border-radius: 0 6px 6px 0; margin-bottom: 10px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .insights {
+    background: var(--card-bg); border-radius: 12px; padding: 24px;
+    margin-top: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center; font-size: 12px; color: #b2bec3;
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 科技日报</h1>
+  <div class="date">2026-12-13（周日）</div>
+  <div class="subtitle">覆盖 12月12日 00:00 – 12月13日 00:00（UTC+8）· 精选 14 条核心动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>周六的 AI 圈围绕「自我改进的代价与速度」展开：Anthropic 经济团队发布 45 页 RSI 工作论文，219 种情景中有 69% 推演到 2028 年底 AECI 突破 300，同期《时代》将年度人物单独授予 Dario Amodei，而 Anthropic 已主动推迟下一代预训练至少六周。模型侧，OpenAI 正式发布 GPT-6.3 Astra，原生打通动态画面与声音感知，长视频理解成本暴降 95%，开发者实测密集刷屏；谷歌 DeepMind 推出 AlphaFold Kinome，把蛋白质结构预测推进到激酶信号网络，并一次性公开 1.5 亿条预测。工程与端侧侧，谷歌 TensorFlow 定格 2.22 转入纯维护，官方改推 JAX、Keras 3 与 TorchTPU；智源与北大的 StreamDLM、南洋理工的 RoMA 则分别在流式视频理解与零样本真机操作上给出可复现的开源答卷。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="card">
+    <div class="source">Anthropic · 12月12日</div>
+    <div class="title"><a href="https://www.anthropic.com/research/working-papers/2026-04">Anthropic 经济团队推演 219 种未来：69% 情景指向 2028 年底越过「超人类」阈值</a></div>
+    <div class="summary">Anthropic 发布工作论文《Recursive self-improvement and the pace of AI progress》，用递归自我改进（RSI）经济学模型解释 AECI 能力指数的加速。当前指数约 186，若不加干预，219 种推演中有 69% 在 2028 年底前突破 300（算力弹性上升情景下过线率达 94%）。论文还披露内部代码库超 90% 新增代码由 Claude 编写、未发布的 Model 7 已冲出趋势线，并测算「冻结投入」收效甚微，而「新模型冷却期」可显著推迟奇点。</div>
+    <div class="commentary"><strong>编辑点评：</strong>这不再是科幻作家的预言，而是前沿实验室经济学家给自家研发飞轮建的会计模型。四股力量中，「研究品味」（最弱一环 θ）仍是人类最后的护城河，但冷却期实验表明，单纯限制算力增量已经追不上 AI 自动化研发的复利。</div>
+    <div class="tags"><span class="tag hot">RSI</span><span class="tag">Anthropic</span><span class="tag">AECI</span><span class="tag">Model 7</span><span class="tag">AI治理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">智东西 · 12月12日 10:00</div>
+    <div class="title"><a href="https://www.zhidx.com/p/619745.html">OpenAI 发布 GPT-6.3 Astra：原生感知动态与声音，长视频成本暴降 95%</a></div>
+    <div class="summary">GPT-6.3 Astra 首次具备直接处理视频运动与声音信息的能力，API 标准/快速模式提速 25%，Plus/Pro/Business 额度提升 3 倍。Terminal-Bench 4.1 得分 67.3%（单任务成本 4.4 美元）；LVBench 1 小时长视频问答准确率 90.6%，成本从 5.11 美元降至 0.26 美元。Codex 与 Responses API 新增最长 24 小时「持续模式」，在 KernelGen 与开放数学问题上大幅拉高上限。</div>
+    <div class="commentary"><strong>编辑点评：</strong>原生音视频感知加上「持续模式」，让模型从「看一眼截图给建议」变成「盯着屏幕听你讲解并连续干活」。成本降 95% 比跑分涨 1 个点更具破坏力，长视频理解与前端设计开始具备工业化替代条件。</div>
+    <div class="tags"><span class="tag hot">OpenAI</span><span class="tag">GPT-6.3 Astra</span><span class="tag">多模态</span><span class="tag">Agent</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月12日</div>
+    <div class="title"><a href="https://www.aiera.com.cn/asi-post.html?id=127666">《时代》2026 年度人物单独授予 Dario Amodei：8 月 26% 研发由 Claude 领头</a></div>
+    <div class="summary">《时代》将 2026 年度人物从去年的「八人 AI 缔造者」收束为 Anthropic CEO 一人。封面长文披露：Anthropic 内部由 Claude 领头的研发任务占比从 3 月首次出现升至 8 月的 26%；下一代模型红队曾攻破所有主流浏览器与操作系统漏洞，被扣下改名为 Mythos 仅供少数安全维护方使用。阿莫代伊确认已立下三条规矩：下一代预训练推迟至少六周、新模型头 14 天禁用于造下一代、抽调 100 多名能力研究员转岗安全。</div>
+    <div class="commentary"><strong>编辑点评：</strong>从「AI 缔造者群像」到单人封面，主流叙事已把「机器自我改进」视为正在发生的倒计时。上市 11 天后主动踩下预训练刹车，既是安全姿态，也是对前沿模型边际收益与失控风险的真实重估。</div>
+    <div class="tags"><span class="tag">TIME年度人物</span><span class="tag">Dario Amodei</span><span class="tag">Anthropic</span><span class="tag">RLVR</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>大模型与智能体</div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月12日 18:41</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516721.html">有了 Nano Banana 3，我好像不用学 PS 了</a></div>
+    <div class="summary">量子位实测谷歌 Nano Banana 3 的图像生成与编辑能力，在局部重绘、多元素合成、光影一致性与连续修改上表现稳定，普通用户用自然语言即可完成以往需要 Photoshop 图章、蒙版和图层精修的复杂操作。</div>
+    <div class="commentary"><strong>编辑点评：</strong>图像模型正在越过「生成一张好看图」的门槛，进入「可逆、可局部、可累积修改」的生产区。当自然语言能精准驱动像素级编辑，修图软件的核心壁垒就从工具熟练度转向工作流整合。</div>
+    <div class="tags"><span class="tag">Nano Banana 3</span><span class="tag">图像编辑</span><span class="tag">谷歌</span><span class="tag">AIGC</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月12日 13:58</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516713.html">AI 短剧用 AI 拍、连梗都是 AI 写的？反转测试看傻网友</a></div>
+    <div class="summary">量子位测试用 AI 完成短剧从剧本、分镜、角色到视频生成的全流程，剧情还能根据观众弹幕与评论实时反转续写。GPT-6.3 Astra 在按分镜精准生成动作、协调故事节奏与对白上较上代明显进步，视频创作正从「单镜头抽卡」走向「剧本—拍摄—反馈」闭环。</div>
+    <div class="commentary"><strong>编辑点评：</strong>当剧本、表演、剪辑都能由模型按反馈即时改写，短剧的竞争核心从拍摄成本转向 IP 与分发算法——内容本身变成了可实时 A/B 测试的动态流。</div>
+    <div class="tags"><span class="tag">AI短剧</span><span class="tag">视频生成</span><span class="tag">GPT-6.3</span><span class="tag">互动叙事</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月12日 10:40</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516677.html">京东这个 Personal Agent，已经进化到「替我尽孝」了</a></div>
+    <div class="summary">京东在双十一后披露基于 JoyAI 的 Personal Agent 实践：通过长期记忆、家庭成员画像与跨 App 任务编排，处理买药、体检预约、大件选购与售后等家庭事务，并接入硬件与健康设备形成主动提醒。</div>
+    <div class="commentary"><strong>编辑点评：</strong>Personal Agent 的差异化不在聊天语气，而在「敢不敢替人下单、预约、退款」。电商与本地生活平台手握交易闭环和履约网络，比纯对话入口更接近「托付型智能体」。</div>
+    <div class="tags"><span class="tag">Personal Agent</span><span class="tag">京东</span><span class="tag">长期记忆</span><span class="tag">任务编排</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 12月12日 10:52</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/516705.html">听懂，正在成为端侧智能的「第一瓶颈」</a></div>
+    <div class="summary">文章指出家庭 AI 的核心缺口不是 Token 生产成本，而是端侧「最后一米」的语义对齐：国产家庭终端 SoC 的 NPU 普遍低于 6 TOPS，语音、视觉与设备日志尚未映射到同一语义空间，用户 1 秒级的响应容忍窗口又要求本地完成跨模态推理。</div>
+    <div class="commentary"><strong>编辑点评：</strong>把「听清」误当「听懂」，是智能家居过去十年的集体错觉。多模态信号在同一语义空间联合推理，才是端侧小模型摆脱「高级遥控器」宿命的前提。</div>
+    <div class="tags"><span class="tag">端侧AI</span><span class="tag">语义对齐</span><span class="tag">家庭智能</span><span class="tag">低功耗</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>前沿研究与开源</div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月12日</div>
+    <div class="title"><a href="https://www.aiera.com.cn/asi-post.html?id=127635">不采一条真机数据，VLM 零样本直接上真机：南洋理工开源 RoMA-27B</a></div>
+    <div class="summary">南洋理工 S-Lab 开源 RoMA-27B（基于 Qwen3.8-27B）：让 GPT-6 Astra 在 SAPIEN 仿真器中自动生成 5,000 个带 <code>check()</code> 自动成败判定的可执行环境，全程零真机轨迹、零外部示范。模型把 3D 操作显式拆解为 2D 像素定位与相机标定数学换算，在 LIBERO-Pro 零样本成功率达 56.07%，在未见过的 Isaac Sim / Robotiq 夹爪上取得 39.3% 整体成功率，超越在同类环境做过 RL 的 PEAR-27B（37.3%）。项目代码与权重已开源（arXiv: 2611.41797）。</div>
+    <div class="commentary"><strong>编辑点评：</strong>「让编程智能体批量写出带物理判据的仿真任务」可能是具身数据荒的破局点。显式相机几何 + 每轮 378 token 的短输出，证明了不必把所有空间关系都硬塞进黑盒 VLA 权重里。</div>
+    <div class="tags"><span class="tag hot">RoMA</span><span class="tag">具身智能</span><span class="tag">仿真到真机</span><span class="tag">开源</span><span class="tag">南洋理工</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月12日</div>
+    <div class="title"><a href="https://www.aiera.com.cn/asi-post.html?id=127593">智源与北大发布 StreamDLM：块扩散架构切入实时视频流，首字延迟压进百毫秒</a></div>
+    <div class="summary">北京智源（BAAI）与北京大学联合发布首个基于扩散语言的流式视频理解模型 StreamDLM（arXiv: 2611.38688），跳出 AR 逐字解码。原生 BF16 单卡无量化下，StreamDLM-4B 首字延迟 97.5 ms、吞吐 194.4 tokens/s（AURA 的 2.25 倍）；8B 在 StreamingBench-PO 主动交互基准拿下 65.60%，超出此前最强 11B 竞品 16.4 个百分点，实拍中可回溯两分钟前场景并纠正提问者的错误前提。</div>
+    <div class="commentary"><strong>编辑点评：</strong>实时视频助手卡顿的根源在自回归逐 token 生成。块扩散并行解码把吞吐拉高 4–10 倍后，AI 眼镜与机械臂才真正具备「边看边聊、随问随答」的交互质感。</div>
+    <div class="tags"><span class="tag">StreamDLM</span><span class="tag">扩散语言模型</span><span class="tag">流式视频</span><span class="tag">智源</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月12日 08:16</div>
+    <div class="title"><a href="https://www.aiera.com.cn/">谷歌 DeepMind 发布 AlphaFold Kinome：从蛋白质结构迈向细胞信号网络</a></div>
+    <div class="summary">基于 AlphaFold 3 的 Kinome 预测「哪种激酶给哪个蛋白质位点贴磷酸标签」，一次性公开超 1.5 亿条预测，覆盖人类等 6 个物种，非商业研究免费。它将激酶、完整目标蛋白与辅因子放入 3D 空间建模，正确激酶中位排名从短肽筛选的第 33 名提前至第 12 名；诺奖得主 Paul Nurse 实验室已在活酵母细胞分裂实验中得到验证。</div>
+    <div class="commentary"><strong>编辑点评：</strong>已知磷酸化位点中超过 95% 不知道由谁调控，Kinome 补上的是细胞内部的「接线图」。对药物研发而言，把候选排查范围缩小近三分之二，意味着激酶靶点筛选成本被重新定价。</div>
+    <div class="tags"><span class="tag">AlphaFold Kinome</span><span class="tag">DeepMind</span><span class="tag">AI for Science</span><span class="tag">激酶</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月12日</div>
+    <div class="title"><a href="https://www.aiera.com.cn/asi-post.html?id=127619">OpenAI 模型攻破杨-米尔斯存在性证明，诺奖得主评审团确认 Lean 代码有效</a></div>
+    <div class="summary">新智元复盘千禧年难题进展：OpenAI 模型生成超 100 万行可逐行核验的 Lean 代码，证明纯杨-米尔斯理论的「存在性」部分，获 David Gross 领衔评审团确认；与此同时 Claude 辅助人类数学家完成 14,000 页超长证明，但评审坦言尚未完全理解全部细节。质量间隙（mass gap）部分仍未解决。</div>
+    <div class="commentary"><strong>编辑点评：</strong>「机器核验通过、人类尚未读懂」正在成为前沿数学的新常态。可验证形式化语言（Lean）正在成为 AI 挑战超长篇证明的信任基础设施。</div>
+    <div class="tags"><span class="tag">杨-米尔斯</span><span class="tag">Lean</span><span class="tag">AI数学</span><span class="tag">形式化证明</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>产业生态与工程实践</div>
+
+  <div class="card">
+    <div class="source">新智元 · 12月12日 17:33</div>
+    <div class="title"><a href="https://www.aiera.com.cn/">再见，TensorFlow！谷歌官宣 2.22 后不再增加新功能</a></div>
+    <div class="summary">谷歌发布 TensorFlow 2.22 并明确转入纯维护：只修严重 bug、更新依赖，不再加新功能，TensorBoard 已移出默认安装包，生成式 AI 新项目被官方引导至 Keras 3、JAX 与 TorchTPU。Hugging Face 上 PyTorch 与 TensorFlow 模型占比已超 15:1，谷歌与 Meta 联合开源的 TorchTPU 让 PyTorch 模型改一行设备名即可跑在 Ironwood（TPU v7x）上。</div>
+    <div class="commentary"><strong>编辑点评：</strong>造出 Transformer 和 TPU 的框架，最终被自己点燃的大模型浪潮淘汰。谷歌用 TorchTPU 向 PyTorch 生态低头，标志着框架战争终结，下一阶段的壁垒只剩芯片、互联与编译器。</div>
+    <div class="tags"><span class="tag hot">TensorFlow</span><span class="tag">PyTorch</span><span class="tag">TorchTPU</span><span class="tag">JAX</span><span class="tag">AI Infra</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ · 12月12日</div>
+    <div class="title"><a href="https://www.infoq.cn/article/S8rUJ2RoqKawGjYDkRHF">AI Agent 评估不能只盯最终通过率：从「结果导向」走向「过程审计」</a></div>
+    <div class="summary">InfoQ 撰文拆解 Agent 评估盲区：相同最终答案可能来自完全不同的中间轨迹，强调检查工具调用顺序、状态变更、重试策略与预算消耗，避免「碰对结果」掩盖脆弱推理。</div>
+    <div class="commentary"><strong>编辑点评：</strong>只看通过率做 Agent 选型，就像只看财报不看现金流。长程任务时代，过程审计与轨迹回放是上线前不可省的工程环节。</div>
+    <div class="tags"><span class="tag">Agent评估</span><span class="tag">可观测性</span><span class="tag">InfoQ</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ · 12月12日</div>
+    <div class="title"><a href="https://www.infoq.cn/article/5F7E2mSQsYk8aHC4nQWv">AI 原生数据库如何应对不可预测的负载：资源隔离与自适应调度成关键</a></div>
+    <div class="summary">InfoQ 探讨 AI Agent 带来的脉冲式、难预测查询负载，指出传统静态资源配额难以兼顾 SLA 与利用率，需要结合工作负载预测、动态资源隔离与背压机制。</div>
+    <div class="commentary"><strong>编辑点评：</strong>Agent 批量并发查库正在把数据库从「可预测的 CRUD 引擎」变成「高方差推理负载的承压层」，隔离与限流重新成为基础架构的第一优先级。</div>
+    <div class="tags"><span class="tag">AI原生数据库</span><span class="tag">资源隔离</span><span class="tag">InfoQ</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>12月12日的 AI 圈，主旋律是「自我加速的明账与暗账」。明账是能力与成本的狂飙：GPT-6.3 Astra 把原生音视频感知和 24 小时持续模式做成标配，长视频成本直降 95%；AlphaFold Kinome 把结构预测扩展为细胞信号接线图；RoMA 与 StreamDLM 则证明，仿真环境自动生成与块扩散解码正在具身和端侧撕开新的工程缺口。暗账是实验室自己算出的风险：Anthropic 用 219 种情景给 RSI 定价，又抢在《时代》单人封面落定前后主动推迟预训练、封存漏洞挖掘能力过强的模型。与此同时，TensorFlow 在 2.22 画上功能开发的句号，谷歌亲手把开发者引向 JAX 与 TorchTPU——软件框架的旧秩序落幕，算力、数据闭环与安全治理的新秩序正在接管。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-13 生成 · 信源：量子位 / 新智元 / 智东西 / InfoQ / Anthropic</p>
+  <p style="margin-top:4px;"><a href="../index.html" style="color:#b2bec3;">← 返回日报索引</a></p>
+</div>
+
+</div>
+</body>
+</html>

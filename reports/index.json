@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-12T00:03:16.128248+00:00",
+  "generated_at": "2026-12-12T17:19:25.779131+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -778,8 +778,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 125,
+      "count": 126,
       "items": [
+        {
+          "date": "2026-12-13",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261213.html",
+          "overview": "周六的 AI 圈围绕「自我改进的代价与速度」展开：Anthropic 经济团队发布 45 页 RSI 工作论文，219 种情景中有 69% 推演到 2028 年底 AECI 突破 300，同期《时代》将年度人物单独授予 Dario Amodei，而 Anthropic 已主动推迟下一代预训练至少六周。模型侧，OpenAI 正式发布 GPT-6.3 Astra，原生打通动态画面与声音感知，长视频理解成本暴降 95%，开发者实测密集刷屏；谷歌 DeepMind 推出 AlphaFold Kinome，把蛋白质结构预测推进到激酶信号网络，并一次性公开 1.5 亿条预测。工程与端侧侧，谷歌 TensorFlow 定格 2.22 转入纯维护，官方改推 JAX、Keras 3 与 TorchTPU；智源与北大的 StreamDLM、南洋理工的 RoMA 则分别在流式视频理解与零样本真机操作上给出可复现的开源答卷。",
+          "digest": "12月12日的 AI 圈，主旋律是「自我加速的明账与暗账」。明账是能力与成本的狂飙：GPT-6.3 Astra 把原生音视频感知和 24 小时持续模式做成标配，长视频成本直降 95%；AlphaFold Kinome 把结构预测扩展为细胞信号接线图；RoMA 与 StreamDLM 则证明，仿真环境自动生成与块扩散解码正在具身和端侧撕开新的工程缺口。暗账是实验室自己算出的风险：Anthropic 用 219 种情景给 RSI 定价，又抢在《时代》单人封面落定前后主动推迟预训练、封存漏洞挖掘能力过强的模型。与此同时，TensorFlow 在 2.22 画上功能开发的句号，谷歌亲手把开发者引向 JAX 与 TorchTPU——软件框架的旧秩序落幕，算力、数据闭环与安全治理的新秩序正在接管。"
+        },
         {
           "date": "2026-12-12",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261212.html",

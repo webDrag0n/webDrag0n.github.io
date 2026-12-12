@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:19:25 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-13</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261213.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261213.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
+      <description>周六的 AI 圈围绕「自我改进的代价与速度」展开：Anthropic 经济团队发布 45 页 RSI 工作论文，219 种情景中有 69% 推演到 2028 年底 AECI 突破 300，同期《时代》将年度人物单独授予 Dario Amodei，而 Anthropic 已主动推迟下一代预训练至少六周。模型侧，OpenAI 正式发布 GPT-6.3 Astra，原生打通动态画面与声音感知，长视频理解成本暴降 95%，开发者实测密集刷屏；谷歌 DeepMind 推出 AlphaFold Kinome，把蛋白质结构预测推进到激酶信号网络，并一次性公开 1.5 亿条预测。工程与端侧侧，谷歌 Tenso</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-12</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261212.html</link>
