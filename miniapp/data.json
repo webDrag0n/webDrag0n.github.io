@@ -1,5 +1,5 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "21:45",
   "weather": {
     "main": "21°C Patchy rain nearby",
     "sub": "今日 15~22°C，湿度 81%，体感 20°C"
@@ -18,7 +18,7 @@
     {
       "time": "21:45",
       "text": "演出散场轻关怀：今晚 20:00–21:30 莉莉周她說深圳 HOU LIVE / 18:00 IN",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
