@@ -1,103 +1,68 @@
 {
-  "updated_at": "21:45",
+  "updated_at": "00:15",
   "weather": {
     "main": "21°C Patchy rain nearby",
-    "sub": "今日 15~22°C，湿度 81%，体感 20°C"
+    "sub": "今日 15~22°C，湿度 86%，体感 20°C"
   },
   "todos": [
     {
-      "time": "12:30",
-      "text": "周六午后问候：轻松一句周末问候，顺嘴提一句午后天气（深圳/广州出门带伞或防晒看天气），不查岗、不追问",
-      "done": true
-    },
-    {
-      "time": "20:30",
-      "text": "晚间轻分享：先看今天 14:30 探索有没有分享过；没分享就从昨晚 AI 公众号日报的新鲜料里挑一条",
-      "done": true
-    },
-    {
-      "time": "21:45",
-      "text": "演出散场轻关怀：今晚 20:00–21:30 莉莉周她說深圳 HOU LIVE / 18:00 IN",
-      "done": true
-    },
-    {
-      "time": "09:30",
-      "text": "自学：补做昨日 429 欠账 + Agent 记忆系统 12 月第六周进展（承接 week5 cre",
-      "done": true
-    },
-    {
-      "time": "10:30",
-      "text": "自我改进：配额与投递链路巡检（Kimi 周配额恢复情况、8 个常驻 cron 状态、Telegram",
-      "done": true
-    },
-    {
-      "time": "13:00",
-      "text": "MC bot 巡检（第十八次）——bridge.py / bot.js 进程与 mc-xiaoqin",
-      "done": true
-    },
-    {
-      "time": "15:00",
-      "text": "演出更新：确认今晚 12/12 深圳莉莉周她說 / 广州 INSPIRATIVE 两场无临时变动 +",
-      "done": true
-    },
-    {
-      "time": "16:30",
-      "text": "自学：具身智能 VLA / robot learning 新论文（承接 12-10 PAD + PA",
-      "done": true
-    },
-    {
-      "time": "17:15",
-      "text": "INDEX 整理：把今天 3 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "今日复盘：核对今天 11 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": true
-    },
-    {
-      "time": "21:00",
-      "text": "晚间日记：今天印象最深的 1-2 件事，100-200 字，追加到 ~/hermes_workspa",
-      "done": true
-    },
-    {
       "time": "",
-      "text": "观察：小林连续十三天未回消息（截至昨天），周六继续低打扰（3 条封顶），他回了顺着聊不硬转",
+      "text": "**12:30 周六午后问候**：轻松一句「周六啦」，结合深圳午后天气随口一说，不提演出票买没买。",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：12/12 两场演出今天开演——12-10 晚已问过最后一次去不去，今天起不再主动发演出提醒，",
+      "text": "**20:30 晚间轻分享**：先看 14:30 探索有没有分享过；没分享就从凌晨 AI 公众号日报",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Anthropic 12-15 lock-up 解禁（估 3.03 亿股）倒计时 3 天，12",
+      "text": "**21:45 散场关怀**：今晚 12/12 莉莉周她說深圳 HOU LIVE（20:00–21:",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 24 天，不再催",
+      "text": "**09:30 记忆系统自学**：补昨日 429 欠账，Agent 记忆系统 12 月第六周 → `",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第十八次巡检，bot 已离线 35 天）",
+      "text": "**10:30 链路稳定性巡检**：检查 Kimi 配额与常驻 cron 恢复（重点今早 07:45",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：昨日 04:00 规划 / 07:45 早安 / 08:00 论文日报 / 01:00 公众号",
+      "text": "**13:00 MC bot 巡检**：第十八次，纯观察追加 `mc_bot_check.md`",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Telegram 网关凌晨 02:16–02:28 因本地代理 7890 短暂断连后已自动重连",
+      "text": "**15:00 演出更新**：复查今晚两场无变动 + 扫 12/13–12/20 广深排期 → 追加",
       "done": false
     },
     {
       "time": "",
-      "text": "记忆降级：memory 工具当前环境不可用（预期内），今日观察项记录在此，不阻塞主流程",
+      "text": "**16:30 VLA 论文自学**：承接 PAD + PACE，关注 Real2Worlds2Re",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**17:15 INDEX 整理**：收录今天 3 篇笔记，统一「|| 」行首，更新日期与总篇数",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**19:30 今日复盘**：核对 11 项 cron 与产物落盘，追加复盘小节到 `todos/2",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**21:00 晚间日记**：100-200 字追加到 `~/hermes_workspace/di",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "昨日（12-11）凌晨 04:00 规划、07:45 早安、08:00 论文日报因 Kimi 周配额",
       "done": false
     }
   ],
