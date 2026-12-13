@@ -1,8 +1,8 @@
 {
-  "updated_at": "13:00",
+  "updated_at": "15:05",
   "weather": {
-    "main": "22°C Light rain shower",
-    "sub": "今日 19~24°C，湿度 88%，体感 25°C"
+    "main": "23°C Partly Cloudy ",
+    "sub": "今日 19~24°C，湿度 81%，体感 26°C"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "15:00",
       "text": "演出更新：复查今日 12/13 深圳三场（蒋明&空山 HOU / 象乐队 MAO / 布衣 B10）",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
