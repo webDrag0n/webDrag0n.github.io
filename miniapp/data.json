@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "21°C Patchy rain nearby",
-    "sub": "今日 19~24°C，湿度 91%，体感 22°C"
+    "main": "21°C Light drizzle",
+    "sub": "今日 19~24°C，湿度 92%，体感 23°C"
   },
   "todos": [
     {
@@ -93,33 +93,33 @@
   ],
   "news": [
     {
-      "title": "Qwen-SVG：用纯代码表示统一视觉、语言与音频生成",
-      "url": "https://arxiv.org/abs/2612.15631",
+      "title": "ZAYA1.5-8B-Diffusion：同一组权重同时起草与验证的自投机扩散语言模型",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
       "tag": "论文"
     },
     {
-      "title": "PyRUA-Coder 1.0：面向实时开放世界的代码式机器人智能体",
-      "url": "https://arxiv.org/abs/2612.17172",
+      "title": "地平线发布具身世界模型 HWM-0：约九成训练数据来自人类第一视角视频",
+      "url": "https://technode.com/2026/12/10/horizon-robotics-unveils-hwm-0-world-model-trained-largely-on-human-video/",
       "tag": "论文"
     },
     {
-      "title": "Skild AI 在线强化学习：双臂 AirPods 装配成功率从 64% 提升至 92%",
-      "url": "https://www.unite.ai/airpods-assembly-success-rose-from-64-to-92-in-skild-ai-tests/",
+      "title": "StruC：用分层轮廓潜流从位图还原结构化可编辑 SVG",
+      "url": "https://arxiv.org/abs/2612.15910",
       "tag": "论文"
     },
     {
-      "title": "3D Coding：基础、表示、方法、基准与应用（附 Awesome-3D-Coding）",
-      "url": "https://arxiv.org/abs/2612.17181",
+      "title": "KTransformers-FineTune：面向异构 MoE 微调的协同计算，突破 PCIe 卸载瓶颈",
+      "url": "https://arxiv.org/abs/2612.13730",
       "tag": "论文"
     },
     {
-      "title": "Rethinking Search Agents Beyond Weights：通过递归自我改进演化智能体外壳（Sear",
-      "url": "https://arxiv.org/abs/2612.15230",
+      "title": "Into the Continuum：低数据成本将自回归 LLM 转为半连续扩散语言模型（SC-dLLM）",
+      "url": "https://arxiv.org/abs/2612.16310",
       "tag": "论文"
     },
     {
-      "title": "Mini-Frontier-Lab：智能体能自动做 AI 研究并从零训练大模型吗？",
-      "url": "https://arxiv.org/abs/2612.17333",
+      "title": "B-MEM：以显式信念状态驾驭技能检索，避免智能体「生搬硬套」历史经验",
+      "url": "https://arxiv.org/abs/2612.16400",
       "tag": "论文"
     }
   ],
