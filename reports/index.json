@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-12T17:19:25.779131+00:00",
+  "generated_at": "2026-12-13T00:05:37.062834+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 128,
+      "count": 129,
       "items": [
+        {
+          "date": "2026-12-13",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261213.html",
+          "overview": "周末窗口，研究前沿的焦点转向「把决策依据显式化」：StruC 用分层轮廓潜流从位图还原可编辑 SVG，EditAnimate 以指令对比损失破解角色动画的「参考捷径」，B-MEM 与 MobileRUA 分别用信念状态和家庭移动操作分层原语提升长程智能体可靠性。模型与系统侧，Zyphra 开源自投机扩散语言模型 ZAYA1.5-8B-Diffusion（同权重起草+验证，解码提速 2.1 倍），SC-dLLM 仅用约 1/41 训练 token 把自回归 LLM 转为半连续扩散生成，KTransformers-FineTune 则以 CPU-GPU 协同计算把万亿 MoE 微调的吞吐量推高 4–16 倍。具身智能赛道持续高热：地平线发布主要用 9.8 万小时人类第一视角视频训练的具身世界模型 HWM-0，MobileRUA 与 PhysHow 探索无需逐任务训练的机器人智能体，Mecka 以 14 亿美元估值完成 1.26 亿美元 C 轮，具身数据资产化趋势愈发清晰。",
+          "digest": "本期有两条主线：「让生成与决策有据可查」，以及「用系统与数据效率换落地速度」。多模态侧，StruC 还原可编辑 SVG 图层，EditAnimate 用指令对比治「参考捷径」；智能体侧，B-MEM 先判断环境信念再调技能，MobileRUA 把可达性画进提示。工程侧，ZAYA1.5 自投机扩散与 KTransformers 协同微调继续压低推理和训练门槛。具身赛道最该盯地平线 HWM-0 的「人类视频主粮」路线，以及 Mecka 14 亿美元估值背后的数据资产化——接下来就看真机长程任务的第三方复现了。"
+        },
         {
           "date": "2026-12-12",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261212.html",

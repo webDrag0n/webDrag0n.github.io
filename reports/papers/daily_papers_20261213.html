@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速报 — 2026 年 12 月 13 日 · 星期日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 每日前沿速报</h1>
+  <div class="date">2026 年 12 月 13 日 · 星期日</div>
+  <div class="subtitle">大模型 · 智能体 · 具身智能 · 开源动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>周末窗口，研究前沿的焦点转向「把决策依据显式化」：StruC 用分层轮廓潜流从位图还原可编辑 SVG，EditAnimate 以指令对比损失破解角色动画的「参考捷径」，B-MEM 与 MobileRUA 分别用信念状态和家庭移动操作分层原语提升长程智能体可靠性。模型与系统侧，Zyphra 开源自投机扩散语言模型 ZAYA1.5-8B-Diffusion（同权重起草+验证，解码提速 2.1 倍），SC-dLLM 仅用约 1/41 训练 token 把自回归 LLM 转为半连续扩散生成，KTransformers-FineTune 则以 CPU-GPU 协同计算把万亿 MoE 微调的吞吐量推高 4–16 倍。具身智能赛道持续高热：地平线发布主要用 9.8 万小时人类第一视角视频训练的具身世界模型 HWM-0，MobileRUA 与 PhysHow 探索无需逐任务训练的机器人智能体，Mecka 以 14 亿美元估值完成 1.26 亿美元 C 轮，具身数据资产化趋势愈发清晰。</p>
+</div>
+
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 开源模型新范式</div>
+    <div class="card">
+      <div class="source">Zyphra · Artificial Intelligence News · 2026-12-10</div>
+      <div class="title"><a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion">ZAYA1.5-8B-Diffusion：同一组权重同时起草与验证的自投机扩散语言模型</a></div>
+      <div class="summary">Zyphra 发布 Apache 2.0 开源的 8.8B（1.3B 激活）MoE 模型 ZAYA1.5-8B-Diffusion：单次前向中先用掩码扩散起草 token 块，再以自回归方式验证，在保持相同输出分布的前提下解码速度最高达标准自回归的 2.1 倍；SWE-bench Verified 61.1%、SWE-bench Pro v2 58.3%、Terminal-Bench 2.1 27.7%。编辑点评：把「并行起草 + 串行验收」折叠进同一组权重，省掉了独立草稿模型的显存与调度开销——扩散语言模型正从玩具 Demo 变成真正能压低智能体推理延迟的工程选项。</div>
+      <div class="tags"><span class="tag hot">开源模型</span><span class="tag">扩散语言模型</span><span class="tag">投机解码</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 具身智能产业</div>
+    <div class="card">
+      <div class="source">TechNode / Robot Overflow · 2026-12-10（重要性 2）</div>
+      <div class="title"><a href="https://technode.com/2026/12/10/horizon-robotics-unveils-hwm-0-world-model-trained-largely-on-human-video/">地平线发布具身世界模型 HWM-0：约九成训练数据来自人类第一视角视频</a></div>
+      <div class="summary">地平线推出融合任务理解、物理变化预测与动作生成的具身世界模型 HWM-0，训练数据约 10.7 万小时，其中人类第一视角视频约 9.8 万小时；官方自报在 DROID 八项真机任务上平均任务进度达 75.75%。编辑点评：真机遥操作数据昂贵且慢，把海量人类第一视角视频作为世界模型的主粮，正在成为国产智驾与机器人公司切入 Physical AI 的差异化路线；75.75% 的进度分能否转化为稳定任务成功率，有待第三方实测。</div>
+      <div class="tags"><span class="tag hot">具身智能</span><span class="tag">世界模型</span><span class="tag">第一视角视频</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 可编辑多模态生成</div>
+    <div class="card">
+      <div class="source">arXiv:2612.15910 · HuggingFace Daily Papers（40↑） · 2026-12-10</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.15910">StruC：用分层轮廓潜流从位图还原结构化可编辑 SVG</a></div>
+      <div class="summary">将 SVG 表示为有序图层的粗轮廓占用与携带几何/外观属性的局部轮廓片段，以空间采样的轮廓点解耦几何学习与曲线参数化，再通过结构化潜流联合生成轮廓支撑与局部内容，支持开放描边、闭合形状与复合填充，在 SVG-Stack 上结构恢复与可编辑性优于基线。编辑点评：图像矢量化的难点从来不是「描得像」，而是还原图层顺序、填充规则与开放路径——StruC 让生成结果真正能进设计软件继续改，而不是一张矢量风格截图。</div>
+      <div class="tags"><span class="tag hot">多模态生成</span><span class="tag">SVG</span><span class="tag">可编辑设计</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型、训练与智能体</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.13730 · HuggingFace Daily Papers（16↑） · GitHub: kvcache-ai/ktransformers</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.13730">KTransformers-FineTune：面向异构 MoE 微调的协同计算，突破 PCIe 卸载瓶颈</a></div>
+    <div class="summary">用 CPU-GPU 协同计算取代单纯参数卸载：布局感知内存引擎消除重排开销，偏斜容忍调度避免长上下文 OOM，LoRA Experts 利用剩余显存加速收敛。在多个前沿 MoE 上微调吞吐量达此前卸载系统的 4.0–16.1 倍，支持 128K 上下文，并可用仅 10 GB 显存以 BF16 微调 671B DeepSeek（2K 上下文）。编辑点评：「小显存跑大模型」之后，「小显存微调大模型」也在去玄学化——让 CPU 真正参与专家计算而非当搬运工，本地私有化适配万亿 MoE 的硬件门槛又降了一截。</div>
+    <div class="tags"><span class="tag">MoE 微调</span><span class="tag">异构计算</span><span class="tag">KTransformers</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.16310 · HuggingFace Daily Papers（21↑） · GitHub: xyangzhou/SC-dLLM</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.16310">Into the Continuum：低数据成本将自回归 LLM 转为半连续扩散语言模型（SC-dLLM）</a></div>
+    <div class="summary">让同一预测器同时适配 MASK 输入、连续隐状态与干净 token 上下文：每个块从离散掩码出发，未确定位置在随机连续状态中逐步细化，高置信位置则提交为离散 token 提供上下文。7B 模型仅需约 11 亿额外训练 token（约为 ELF OpenWebText 训练预算的 1/41），在代码、数学、指令遵循与知识问答等 7 项基准上取得有竞争力的表现。编辑点评：连续扩散效果好但重训太贵，SC-dLLM 的折中很务实——已想清楚的字先落袋为安，没想清楚的留在连续空间慢慢磨。</div>
+    <div class="tags"><span class="tag">扩散语言模型</span><span class="tag">低成本转换</span><span class="tag">生成范式</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.16400 · HuggingFace Daily Papers · GitHub: kms0805/B-Mem</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.16400">B-MEM：以显式信念状态驾驭技能检索，避免智能体「生搬硬套」历史经验</a></div>
+    <div class="summary">针对技能 RAG 直接拼接上下文易导致执行不可行流程的问题，B-MEM 从过往动作与观察中维护自然语言信念状态（环境 + 任务进度），先评估检索技能的适用性与效用，再将其改写为当前可执行指导。推理时在 ALFWorld/WebShop 上以更少环境步数取得最高成功率；结合 RL 训练在 ALFWorld 达 98.8%、WebShop 达 90.3。编辑点评：技能库越积越多，「什么时候不该用这条经验」比「怎么检索到它」更关键——先更新对世界的判断，再决定调用哪份 SOP。</div>
+    <div class="tags"><span class="tag">Agent 记忆</span><span class="tag">技能复用</span><span class="tag">强化学习</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Grafana Labs · Artificial Intelligence News · 2026-12-10</div>
+    <div class="title"><a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">Grafana 开源 O11y-1 Flash：基于 Qwen3.8-27B 微调的运维可观测性模型</a></div>
+    <div class="summary">Grafana Labs 发布 Apache 2.0 开放权重模型 O11y-1 Flash（27B，另有 FP8 版），面向自托管基础设施自动构建仪表盘、执行查询与排查事故，在 o11y-bench 三次尝试中完成 64 项任务中的 52 项（81.3%）。编辑点评：通用大模型做运维常在查询语法与内部指标口径上翻车，用领域模型直接接管「查指标—建看板—定位故障」闭环，是企业私有化落地最愿意付费的场景之一。</div>
+    <div class="tags"><span class="tag">开源模型</span><span class="tag">AIOps</span><span class="tag">领域微调</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Weight Space Labs · 2026-12-08</div>
+    <div class="title"><a href="https://weightspacelabs.ai/theta/">Theta：首个直接以神经网络权重为训练数据的基础模型</a></div>
+    <div class="summary">Weight Space Labs 开源 200M/1B/3B 系列权重空间基础模型，把模型权重编码进紧凑可微的潜空间并解码回功能性网络；最大 3B 检查点在 5 万个开源模型上训练，在 CIFAR-10 上相比 Adam 减少约 2.8 倍训练步数。编辑点评：如果「模型权重」本身也能像文本和像素一样被预训练建模，模型合并、架构迁移与初始化生成都会多出一套通用先验——这是条很早期但想象力很大的路线。</div>
+    <div class="tags"><span class="tag">权重空间</span><span class="tag">开源模型</span><span class="tag">元学习</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🎬</span>多模态与视频生成</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.15464 · HuggingFace Daily Papers（42↑） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.15464">EditAnimate：用「指令对比」破解角色动画中的参考捷径</a></div>
+    <div class="summary">角色动画需要在复刻参考视频动作的同时按文本修改局部属性（如朝向、肢体姿态）。作者发现直接微调会让模型走「参考捷径」——忽略指令直接抄参考动作；为此在 flow-matching 目标中加入指令对比项，迫使模型关注文本引起的细粒度动作差异。编辑点评：条件越多，模型越容易挑最省力的条件抄答案——图像和参考视频已经决定了 90% 的画面，剩下的指令就必须靠对比目标硬掰过来，这个教训对所有多条件生成任务都适用。</div>
+    <div class="tags"><span class="tag">角色动画</span><span class="tag">指令编辑</span><span class="tag">视频生成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2611.38678 · HuggingFace Daily Papers（27↑） · 2026-12-11 更新</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.38678">Causal Self Forcing：让因果教师在高噪声历史下打分，训练交互式少步视频世界模型</a></div>
+    <div class="summary">挑战「双向教师蒸馏因果学生必然更优」的共识：DMD 中因果教师只需给学生 rollout 打分而无需自己采样，因此在重度加噪的历史上下文上打分可大幅掩盖 rollout 误差累积。Causal Self Forcing（CSF）据此让 Diffusion-Forcing 因果教师指导少步自回归学生，缓解架构错位与误差传播。编辑点评：评分不必在干净上下文里做——把学生已经跑偏的历史「打码」后再让教师判断下一步，既保留了因果架构的一致性，又切断了误差滚雪球。</div>
+    <div class="tags"><span class="tag">视频蒸馏</span><span class="tag">世界模型</span><span class="tag">因果生成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17336 · HuggingFace Daily Papers（24↑） · GitHub: cdfan0627/Agentic-Video-Motion-Editing</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17336">Agentic Video Motion Editing：用点轨迹做「改事件而不改画风」的视频编辑</a></div>
+    <div class="summary">面向「让传球传到队友脚下」「让球击倒全部十个球瓶」这类改变动作及其因果事件、同时保持画面其余部分不变的需求，提出文本驱动的智能体视频运动编辑框架，以点轨迹为桥梁衔接指令规划与视频生成。编辑点评：「把球传给队友」不是局部重绘能解决的——物体轨迹变了，后续碰撞与遮挡都得跟着变，显式轨迹中间层让视频编辑开始具备物理因果意识。</div>
+    <div class="tags"><span class="tag">视频编辑</span><span class="tag">点轨迹</span><span class="tag">智能体框架</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.14377 · HuggingFace Daily Papers（30↑） · GitHub: kaname-madoka18/MobileRUA</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.14377">MobileRUA：空间提示 + 双层原语，无需逐任务训练的家庭移动操作智能体</a></div>
+    <div class="summary">把单臂可达性掩码投影到头戴视角辅助站位与选臂，在线 SLAM 构建 TSDF 地图，并以目标级/运动级双层原语减少大模型查询次数。免逐任务训练下，在 BEHAVIOR-1K 100 项任务上取得 42.00% 成功率（RoboHarness V2 为 26.00%），在 RobotAgentBench 37 项任务上五维均分 70.5。编辑点评：家庭机器人的难不在单次抓取，而在「跨房间找东西 + 双臂协同」的长循环——把空间可达性显式画给大模型看，比让它对着第一人称画面瞎猜站位靠谱得多。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">移动操作</span><span class="tag">BEHAVIOR-1K</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17324 · arXiv cs.RO / cs.AI · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17324">PhysHow：把「冲洗试管」式文字教程落地为机器人的物理经验</a></div>
+    <div class="summary">软件任务有单元测试可当反馈，物理操作流程却没有：网上 20 多万篇指南会写「冲洗试管」，却不会写「注水要在水流正下方、倾斜会洒」。PhysHow 将书面操作流程映射到仿真与物理尝试中，补齐隐性物理约束，让机器人从文字规程中获得可检验的操作经验。编辑点评：互联网教程是给人看的，大量默认常识对机器人全是盲区——把文字 SOP 转成可交互试错的环境，或许是盘活海量人类操作知识的一条捷径。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">程序性知识</span><span class="tag">仿真到现实</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow 综合（TechCrunch / Unite.AI / 新浪科技） · 2026-12-08</div>
+    <div class="title"><a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/">具身数据与跨本体技能：Mecka 获 1.26 亿美元 C 轮，Generalist AI 一天预训练超 8 个月前代</a></div>
+    <div class="summary">机器人数据公司 Mecka（2025 年 4 月成立，向 AI 实验室出售人类实物任务第一视角视频）完成 Lightspeed 领投的 1.26 亿美元 C 轮，估值 14 亿美元，称年化收入已超 1 亿美元；Generalist AI 发布 GEN-1.6，仅用约 1.4% 算力、一天预训练即超越耗时 8 个月的 GEN-1.5，未见任务平均误差降低约 15%；开源侧另有 qiayuanl/roto 提供全轨迹 SQP 人体到人形机器人重定向工具。编辑点评：一边是数据公司两个月内估值再上一层楼，一边是模型公司把预训练周期压到「一天」——具身智能正在重演 LLM 早期「数据资产重估 + 算法效率突变」的双重叙事。</div>
+    <div class="tags"><span class="tag">具身数据</span><span class="tag">融资动态</span><span class="tag">Generalist AI</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与 Awesome 动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending 日榜 / 周榜 · 2026-12-13</div>
+    <div class="title"><a href="https://github.com/stablyai/orca">GitHub Trending：Agent 舰队调度、安全审计与消费级推理引擎持续霸榜</a></div>
+    <div class="summary">日榜：stablyai/orca 本周新增 19,818★（用自有订阅同时跑 Claude Code/Grok/Codex 等 bot 舰队）；cloudflare/security-audit-skill 今日 +1,416★（总 86.3k★，多阶段机器可读安全审计）；mksglu/context-mode 今日 +1,274★（总 37.9k★，沙箱 + SQLite FTS5 削减 99% 上下文）；weave-os/router（&lt;50ms 智能体模型路由，号称降本 40–70%）。周榜：magnitudedev/magnitude（周增 8,325★，跨 GPU/RAM/SSD 的 Rust 推理引擎）、HKUDS/Game-Anything（12 月 6 日新建，已 6.5k★）。编辑点评：模型越强，「同时管好多个 Agent、把工具输出挡在上下文外、按任务自动选模型」就越值钱——Agent 工程化正在形成独立的中间件生态。</div>
+    <div class="tags"><span class="tag">GitHub Trending</span><span class="tag">Agent 基础设施</span><span class="tag">本地推理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Awesome 生态 · 2026-12-12</div>
+    <div class="title"><a href="https://github.com/x-zheng16/Awesome-Embodied-AI-Safety">Awesome 列表动态：具身安全与 VLA 索引密集更新，主仓进入维护期</a></div>
+    <div class="summary">sindresorhus/awesome 主仓近期以清理归档列表为主（8 月移除 8 个归档列表，9 月微调 Meta 条目）。细分生态 12 月 12 日集中更新：x-zheng16/Awesome-Embodied-AI-Safety（167★，500+ 篇具身智能风险/攻击/防御论文，覆盖感知、认知、规划、交互与智能体系统）、zchoi/Awesome-Embodied-Robotics-and-Agent（1,935★）、ai4s-research/awesome-vision-language-action（29★，聚焦 2025–2026 VLA 模型/基准/数据集）、chang-xinhai/Awesome-Embodied-3DV（3D/4D 感知与仿真资产）；AI 生图/3D 方向另有 Frank-ZY-Dou/awesome-ai-3d-modeling-robotics（102★）。编辑点评：当 VLA 与具身世界模型密集落地，「怎么攻击和防御机器人」迅速从边缘议题变成 500+ 篇论文的独立分支——做具身部署的团队值得把 Awesome-Embodied-AI-Safety 加进书架。</div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">具身安全</span><span class="tag">VLA</span></div>
+  </div>
+</div>
+
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>本期有两条主线：「让生成与决策有据可查」，以及「用系统与数据效率换落地速度」。多模态侧，StruC 还原可编辑 SVG 图层，EditAnimate 用指令对比治「参考捷径」；智能体侧，B-MEM 先判断环境信念再调技能，MobileRUA 把可达性画进提示。工程侧，ZAYA1.5 自投机扩散与 KTransformers 协同微调继续压低推理和训练门槛。具身赛道最该盯地平线 HWM-0 的「人类视频主粮」路线，以及 Mecka 14 亿美元估值背后的数据资产化——接下来就看真机长程任务的第三方复现了。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-13 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>
