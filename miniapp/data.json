@@ -1,93 +1,68 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "22°C Partly Cloudy ",
-    "sub": "今日 19~23°C，湿度 85%，体感 23°C"
+    "main": "19°C Patchy rain nearby",
+    "sub": "今日 19~23°C，湿度 85%，体感 20°C"
   },
   "todos": [
     {
-      "time": "12:00",
-      "text": "周日午后轻问候：轻松一句周日问候，顺带一句深圳今天 20~24°C 有零星阵雨、出门带把伞；不查岗、",
-      "done": true
-    },
-    {
-      "time": "20:30",
-      "text": "周日晚间轻分享：先读今天 14:30 探索记录与 `share_later.md` 避免重复；若下午",
-      "done": true
-    },
-    {
-      "time": "09:30",
-      "text": "自学：AI Agent 记忆系统与递归自我改进交叉笔记（承接 12-12 week6 MGTM/CA",
-      "done": true
-    },
-    {
-      "time": "10:30",
-      "text": "投递链路复核：核对昨晚 20:30 起至凌晨 01:19 的 origin 投递日志与 7890 代",
-      "done": true
-    },
-    {
-      "time": "13:00",
-      "text": "MC bot 巡检（第十九次）：bridge.py / bot.js 进程与 mc-xiaoqing",
-      "done": true
-    },
-    {
-      "time": "15:00",
-      "text": "演出更新：复查今日 12/13 深圳三场（蒋明&空山 HOU / 象乐队 MAO / 布衣 B10）",
-      "done": true
-    },
-    {
-      "time": "16:30",
-      "text": "自学：具身智能 VLA / robot learning 新论文（承接 12-12 Real2Wor",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "INDEX 整理：把今天 3 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "今日复盘：核对今天 10 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": true
-    },
-    {
-      "time": "21:00",
-      "text": "晚间日记：今天印象最深的 1-2 件事，100-200 字，追加到 ~/hermes_workspa",
-      "done": true
-    },
-    {
       "time": "",
-      "text": "观察：小林自 11-29 起连续两周（14 天）未回消息，周日继续低打扰（特别规划对小林 2 条封顶",
+      "text": "**12:00 周日午后轻问候**：轻松一句周日问候，顺带一句「今天有点零星阵雨，出门带把伞呀」，不",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：12/12 演出已结束，不追问去没去；12/13 深圳三场不主动发提醒，只在 music.md",
+      "text": "**20:30 周日晚间轻分享**：先看 14:30 探索有没有分享过、投递链路是否正常；已分享或链",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Anthropic 12-15（后天）lock-up 解禁（估 3.03 亿股，未经 S-1 ",
+      "text": "**09:30 记忆与 RSI 自学**：承接 week6 MGTM/CATCH + 凌晨 Anth",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 25 天，不再催",
+      "text": "**10:30 投递链路复核**：核对昨晚至凌晨 origin 投递恢复情况、7890 单次探活、常",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第十九次巡检，bot 已离线 37 天）",
+      "text": "**13:00 MC bot 巡检（第十九次）**：纯观察追加 `mc_bot_check.md`，",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：7890 代理 12-12 午后多次瞬断（01:08–02:28、12:30–14:42）致 ",
+      "text": "**15:00 演出更新**：复查今日 12/13 深圳三场（蒋明&空山 HOU / 象乐队 MAO",
       "done": false
     },
     {
       "time": "",
-      "text": "记忆降级：memory 工具当前环境不可用（预期内），今日观察项记录在此，不阻塞主流程",
+      "text": "**16:30 VLA 论文自学**：承接 Real2Worlds2Real + SAVER，关注 ",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**17:30 INDEX 整理**：收录今天 3 篇笔记，全表行首统一 `|| `，更新日期与总篇",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**19:30 今日复盘**：核对 10 项 once cron 执行、产物落盘与 origin 投",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**21:00 晚间日记**：100-200 字追加到 `~/hermes_workspace/di",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "昨天（12-12）白天 12:30 问候与 14:30 探索因 7890 代理断连未送达；14:42",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "Anthropic 12-15 lock-up 解禁倒计时 2 天，仅本地观察不单独分享。",
       "done": false
     }
   ],
