@@ -1,8 +1,8 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:30",
   "weather": {
-    "main": "23°C Patchy rain nearby",
-    "sub": "今日 19~23°C，湿度 79%，体感 25°C"
+    "main": "22°C Partly Cloudy ",
+    "sub": "今日 19~23°C，湿度 85%，体感 23°C"
   },
   "todos": [
     {
@@ -13,7 +13,7 @@
     {
       "time": "20:30",
       "text": "周日晚间轻分享：先读今天 14:30 探索记录与 `share_later.md` 避免重复；若下午",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
