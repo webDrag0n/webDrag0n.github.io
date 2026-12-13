@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-13T00:05:37.062834+00:00",
+  "generated_at": "2026-12-13T17:08:38.288306+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -784,8 +784,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 126,
+      "count": 127,
       "items": [
+        {
+          "date": "2026-12-14",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261214.html",
+          "overview": "",
+          "digest": ""
+        },
         {
           "date": "2026-12-13",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261213.html",
