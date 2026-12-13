@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:33",
   "weather": {
     "main": "23°C Partly Cloudy ",
     "sub": "今日 19~24°C，湿度 81%，体感 26°C"
@@ -38,7 +38,7 @@
     {
       "time": "16:30",
       "text": "自学：具身智能 VLA / robot learning 新论文（承接 12-12 Real2Wor",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
