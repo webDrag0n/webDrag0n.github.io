@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:31",
   "weather": {
     "main": "23°C Patchy rain nearby",
     "sub": "今日 19~23°C，湿度 79%，体感 25°C"
@@ -48,7 +48,7 @@
     {
       "time": "19:30",
       "text": "今日复盘：核对今天 10 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
