@@ -1,5 +1,5 @@
 {
-  "updated_at": "10:31",
+  "updated_at": "12:00",
   "weather": {
     "main": "22°C Light rain shower",
     "sub": "今日 19~24°C，湿度 92%，体感 24°C"
@@ -8,7 +8,7 @@
     {
       "time": "12:00",
       "text": "周日午后轻问候：轻松一句周日问候，顺带一句深圳今天 20~24°C 有零星阵雨、出门带把伞；不查岗、",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
