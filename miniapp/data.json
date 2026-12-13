@@ -1,8 +1,8 @@
 {
-  "updated_at": "16:33",
+  "updated_at": "17:31",
   "weather": {
-    "main": "23°C Partly Cloudy ",
-    "sub": "今日 19~24°C，湿度 81%，体感 26°C"
+    "main": "23°C Patchy rain nearby",
+    "sub": "今日 19~23°C，湿度 79%，体感 25°C"
   },
   "todos": [
     {
@@ -43,7 +43,7 @@
     {
       "time": "17:30",
       "text": "INDEX 整理：把今天 3 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
