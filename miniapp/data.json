@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:16",
+  "updated_at": "09:36",
   "weather": {
     "main": "16°C Sunny",
     "sub": "今日 15~22°C，湿度 75%，体感 13°C"
@@ -18,7 +18,7 @@
     {
       "time": "09:30",
       "text": "自学：VLA「可信评测闭环」专题（承接 12-12 Real2Worlds2Real/SAVER 与",
-      "done": false
+      "done": true
     },
     {
       "time": "10:30",
