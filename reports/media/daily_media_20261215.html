@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 科技媒体日报 · 2026-12-15</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --ink: #1a1d24;
+      --ink-soft: #3f4652;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #1f4e79;
+      --accent-soft: #eef4f8;
+      --gold: #9a6b2f;
+      --radius: 10px;
+      --max: 960px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      padding: 40px 20px 60px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: var(--max); margin: 0 auto; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .topbar a { color: var(--accent); text-decoration: none; }
+    .topbar a:hover { text-decoration: underline; }
+    .hero {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 36px 40px;
+      margin-bottom: 28px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.03);
+    }
+    .hero h1 {
+      font-family: "Songti SC", "STSong", "SimSun", serif;
+      font-size: 34px; font-weight: 700; letter-spacing: 1px; margin-bottom: 10px;
+    }
+    .hero .sub {
+      font-family: "SFMono-Regular", Consolas, "JetBrains Mono", monospace;
+      font-size: 12px; color: var(--muted); margin-bottom: 22px;
+    }
+    .overview {
+      font-size: 15px; color: var(--ink-soft); line-height: 1.9;
+      padding: 16px 18px; background: #fafbfc; border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0;
+      margin-bottom: 24px;
+    }
+    .editor-note {
+      background: #fbfaf7;
+      border: 1px solid #ede7dc;
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+    }
+    .editor-note .label {
+      font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 2px; margin-bottom: 8px;
+    }
+    .editor-note p {
+      font-family: "Songti SC", "STSong", "SimSun", serif;
+      font-size: 16px; line-height: 1.95; color: #2b2d31; text-align: justify;
+    }
+    .section-title {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin: 34px 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+    }
+    .section-title h2 {
+      font-family: "Songti SC", "STSong", "SimSun", serif;
+      font-size: 22px; font-weight: 700;
+    }
+    .section-title h2 span {
+      display: inline-block; font-family: monospace; font-size: 12px; font-weight: 500;
+      color: var(--accent); margin-right: 10px; vertical-align: middle;
+    }
+    .section-title .count { font-size: 12px; color: var(--muted); }
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 24px 28px; margin-bottom: 16px; transition: box-shadow .15s ease, border-color .15s ease;
+    }
+    .card:hover { border-color: #cfd6df; box-shadow: 0 4px 14px rgba(31,78,121,.06); }
+    .card-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .badge {
+      font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 4px;
+      background: var(--accent-soft); color: var(--accent); letter-spacing: .5px;
+    }
+    .badge.bench { background: #f2f6ec; color: #4f6b32; }
+    .badge.safety { background: #fdf1ee; color: #a04432; }
+    .badge.policy { background: #f3effa; color: #5c3d8f; }
+    .badge.industry { background: #fff6e5; color: #8a5a00; }
+    .badge.product { background: #eaf5f5; color: #236b6b; }
+    .badge.tool { background: #eef0f6; color: #3c4b7c; }
+    .badge.hottie { background: #fef3c7; color: #92400e; }
+    .source { font-size: 12px; color: var(--muted); }
+    .time { font-size: 12px; color: #9ca3af; margin-left: auto; font-family: monospace; }
+    .card h3 { font-size: 18px; font-weight: 700; line-height: 1.5; margin-bottom: 8px; }
+    .card h3 a { color: var(--ink); text-decoration: none; }
+    .card h3 a:hover { color: var(--accent); }
+    .summary { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 14px; }
+    .comment {
+      font-size: 13.5px; color: #2c3e50; background: #f8fafc; border-left: 3px solid #94a3b8;
+      padding: 10px 14px; border-radius: 0 6px 6px 0;
+    }
+    .comment strong { color: var(--accent); font-weight: 600; }
+    .card-foot { margin-top: 12px; font-size: 12px; color: var(--muted); }
+    .card-foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .card-foot a:hover { text-decoration: underline; }
+    .sources {
+      margin-top: 36px; padding: 22px 26px; background: var(--paper); border: 1px solid var(--line);
+      border-radius: var(--radius); font-size: 13px; color: var(--ink-soft);
+    }
+    .sources h4 { font-size: 14px; color: var(--ink); margin-bottom: 8px; }
+    .sources p { margin-bottom: 6px; line-height: 1.8; }
+    .footer {
+      margin-top: 28px; text-align: center; font-size: 12px; color: var(--muted); line-height: 1.9;
+    }
+    @media (max-width: 640px) {
+      body { padding: 20px 12px 40px; }
+      .hero { padding: 24px 20px; }
+      .hero h1 { font-size: 26px; }
+      .card { padding: 20px 18px; }
+      .time { margin-left: 0; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span>AI &amp; TECH MEDIA DAILY · VOL. 20261215</span>
+      <a href="https://webdrag0n.github.io/reports/">← 返回报告索引</a>
+    </div>
+
+    <header class="hero">
+      <h1>AI 科技媒体日报</h1>
+      <div class="sub">2026 年 12 月 15 日 · 覆盖 12 月 14 日发布内容 · 15 条精选</div>
+
+      <div class="overview">
+        <strong>今日速览：</strong>12 月 14 日的中文 AI 媒体围绕“模型落地深水区”展开密集讨论。大模型侧，OpenAI 扩展黎曼证明通过 MIT 数学家 23 分钟独立复核，字节 Seed3D 3.0 与快手可灵 4.5 Preview 同日更新，分别推进 3D 资产生成与 45 秒视频直出；Agent 侧，豆包手机助手正式下线手机 GUI 操作，AWS 推出带形式化校验的 Greenlight 策略管控服务，微软亚洲研究院则重提人机分工——代码提交量暴涨 240%，真实软件发布仅增 30%。当生成不再稀缺，验证、交付与平台博弈成为新的主线。
+      </div>
+
+      <div class="editor-note">
+        <div class="label">编辑点评</div>
+        <p>昨天最该留意的不是又一款模型登顶，而是“代码很多，交付很少”。NBER 追踪超 50 万 GitHub 开发者发现：编程 Agent 让代码提交增加 240%、项目数增加 80%，真实软件发布却只增 30%——测试与上线验证正成为新瓶颈。同一天，豆包手机助手下线 GUI 操作，150 多款 App 把“模拟点击”挡在门外；AWS 用形式化校验给 Agent 工具调用立规矩，微软亚洲研究院也提醒：人机协作未必胜过 AI 单干。当生成越来越便宜，能把结果验清楚、把权限管住的系统，才真正值钱。</p>
+      </div>
+    </header>
+
+    <section class="section-title">
+      <h2><span>01</span>大模型与基础模型</h2>
+      <span class="count">5 条</span>
+    </section>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">大模型</span>
+        <span class="source">量子位 · 新智元 · 机器之心</span>
+        <span class="time">12-14 08:58</span>
+      </div>
+      <h3><a href="https://www.qbitai.com/2026/12/517230.html" target="_blank" rel="noopener">OpenAI 扩展黎曼猜想证明通过独立复核！Claude 23 分钟验完 20 万行 Lean 代码</a></h3>
+      <p class="summary">继 12 月 13 日 OpenAI 公开 12 篇数学手稿后，MIT 数学家 Andrew Sutherland 借 Claude 在 23 分钟内完成扩展黎曼猜想证明的独立机器核验，近 20 万行 Lean 形式化代码全程零报错。与此同时，10 位数学名家逐篇拆解 OpenAI 对千禧年难题 NS 方程的最新攻坚手稿，评价其路径“疯狂”却富有启发。</p>
+      <div class="comment"><strong>编辑解读：</strong>从发布到第三方独立复核仅隔一天，机器形式化验证正在把数学突破的检验周期压缩到小时级，但自然语言层面的同行评审才刚刚起步。</div>
+      <div class="card-foot">原文链接：<a href="https://www.qbitai.com/2026/12/517230.html" target="_blank" rel="noopener">qbitai.com/2026/12/517230.html</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge product">多模态</span>
+        <span class="source">机器之心 · 36氪</span>
+        <span class="time">12-14 17:09</span>
+      </div>
+      <h3><a href="https://www.jiqizhixin.com/articles/2026-12-14-4" target="_blank" rel="noopener">字节发布 Seed3D 3.0：几何分辨率最高 4K，纹理支持 8K</a></h3>
+      <p class="summary">字节跳动 Seed 团队推出 Seed3D 3.0，官方称为当前细节最丰富的 3D 生成模型。模型通过原生 3D 几何生成、VAE 潜空间压缩与级联生成管线，支持最高 4K 几何分辨率与 8K 纹理分辨率，并新增多视图参考生成与部件级精修，可在保拓扑的前提下编辑局部区域，直接对接工业级生产管线。</p>
+      <div class="comment"><strong>编辑解读：</strong>多视图参考与部件级精修补齐了 3D 生成最难的“可控性”短板，让 AI 建模从一次性出图走向可进入生产管线的可编辑资产。</div>
+      <div class="card-foot">原文链接：<a href="https://www.jiqizhixin.com/articles/2026-12-14-4" target="_blank" rel="noopener">jiqizhixin.com/articles/2026-12-14-4</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge product">视频生成</span>
+        <span class="source">36氪快讯 · 钛媒体</span>
+        <span class="time">12-14 23:03</span>
+      </div>
+      <h3><a href="https://www.36kr.com/newsflashes/4112197033756162" target="_blank" rel="noopener">快手可灵 Kling 4.5 Preview 上线：支持 45 秒视频直出与“样片模式”</a></h3>
+      <p class="summary">可灵 AI 发布 Kling 4.5 Preview，支持单次最长 45 秒视频直出，强化复杂提示词理解、高速运动与细微角色表演；新增“样片模式”，先用 480p 验证创意再生成 1080p 正片以降低成本。多语种对白扩展至法语、泰语等数十种语言及多种方言口音，并向会员与部分开发者开放，支持 MCP 和 CLI 调用。</p>
+      <div class="comment"><strong>编辑解读：</strong>“先出低成本样片、再渲高清正片”切中了视频生成的核心痛点——抽卡试错成本，45 秒直出则让一镜到底的完整叙事更具可行性。</div>
+      <div class="card-foot">原文链接：<a href="https://www.36kr.com/newsflashes/4112197033756162" target="_blank" rel="noopener">36kr.com/newsflashes/4112197033756162</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge product">端侧多模态</span>
+        <span class="source">APPSO（爱范儿） · 新智元</span>
+        <span class="time">12-14 21:14</span>
+      </div>
+      <h3><a href="https://www.ifanr.com/1701221" target="_blank" rel="noopener">实测商汤 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出动画短片</a></h3>
+      <p class="summary">商汤发布日日新 SenseNova 6.9 Flash，以代码生成方式完成 3D 建模、Code2Video 动画短片与沉浸式交互网页，并接入小浣熊、Seko 等产品。模型训练与线上推理引入摩尔线程、寒武纪、沐曦等国产芯片，API 输入 1 元/百万 Token、输出 4 元/百万 Token，缓存命中仅 0.1 元。</p>
+      <div class="comment"><strong>编辑解读：</strong>用代码构建三维空间与动态叙事，绕开了像素级生成的“黑盒感”；Flash 级模型也能驾驭复杂视觉创作，意味着视觉 Agent 的调用成本正快速下探。</div>
+      <div class="card-foot">原文链接：<a href="https://www.ifanr.com/1701221" target="_blank" rel="noopener">ifanr.com/1701221</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">行业研判</span>
+        <span class="source">36氪 · 智能涌现</span>
+        <span class="time">12-14 23:51</span>
+      </div>
+      <h3><a href="https://36kr.com/p/4112243841779465" target="_blank" rel="noopener">AI 摧毁数学一间屋，但数学还有一个宇宙</a></h3>
+      <p class="summary">深度走访北大数院、中科院及海外数学博士生群体：有人一个多月做出的算法被 AI 几小时以更优方法复现，也有人从“博士生”变成带 20 个 AI 博士生的“博导”。随着黎曼猜想被 AI 攻克，数学研究者的职业分化加速，国内 AI4M 创业自 9 月起也吸引了红杉、高瓴等机构入场。</p>
+      <div class="comment"><strong>编辑解读：</strong>AI 压缩的是繁琐推导与验证的时间，放大的是提出好问题的价值；数学“反馈明确、逻辑严谨”的特性，使其成为检验大模型科研能力的天然试金石。</div>
+      <div class="card-foot">原文链接：<a href="https://36kr.com/p/4112243841779465" target="_blank" rel="noopener">36kr.com/p/4112243841779465</a></div>
+    </article>
+
+    <section class="section-title">
+      <h2><span>02</span>Agent 工程与研发效能</h2>
+      <span class="count">5 条</span>
+    </section>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge bench">研发效能</span>
+        <span class="source">InfoQ · AWS re:Invent 2026</span>
+        <span class="time">12-14</span>
+      </div>
+      <h3><a href="https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1" target="_blank" rel="noopener">Think Tasks, Not Tokens：代码提交增 240%，真实软件发布为何只增 30%？</a></h3>
+      <p class="summary">AWS 副总裁 Marc Brooker 披露个人借助 Kiro 年写代码量从 3000 行增至超 30 万行；但 NBER 分析超 50 万名 GitHub 开发者发现，编程 Agent 使代码提交活动累计增加 240%、项目数增加 80%，实际软件发布仅增加 30%。测试、集成和上线验证的积压，抵消了代码生成的提速。</p>
+      <div class="comment"><strong>编辑解读：</strong>“代码量”正在变成 Agent 时代的虚荣指标，评价 AI 研发效能必须看向端到端任务交付率与缺陷率，而非 Token 消耗。</div>
+      <div class="card-foot">原文链接：<a href="https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1" target="_blank" rel="noopener">infoq.cn/article/lfD7RfLSYeh12eFzVFb1</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge safety">Agent 安全</span>
+        <span class="source">InfoQ · AWS</span>
+        <span class="time">12-14</span>
+      </div>
+      <h3><a href="https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp" target="_blank" rel="noopener">亚马逊云科技推出 Greenlight：为 Agent 工具调用生成策略并做形式化验证</a></h3>
+      <p class="summary">AWS Greenlight 自动为智能体工具调用生成策略草案，借助自动化推理与求解器排查规则冲突和违规调用序列，并在 AgentCore Gateway 或本地 Strands Box 强制执行。策略可复用 Dogwood 语言，支持历史调用重放与属性检查；但实测显示 24 小时回溯窗口、金额精度及 Shell 命令绕过仍是边界。</p>
+      <div class="comment"><strong>编辑解读：</strong>把“退款不超过 500 美元”从系统提示词挪到模型外的确定性网关，是 Agent 安全治理的关键一步；不过形式化验证能证明“策略无漏洞”，无法保证“自然语言被准确翻译”。</div>
+      <div class="card-foot">原文链接：<a href="https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp" target="_blank" rel="noopener">infoq.cn/article/CUUoEbxcVXDQERH7Sewp</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge tool">开发工具</span>
+        <span class="source">量子位 · 硅星GenAI</span>
+        <span class="time">12-14 11:12</span>
+      </div>
+      <h3><a href="https://www.qbitai.com/2026/12/517110.html" target="_blank" rel="noopener">刚用上 TRAE Agent Team，我的 AI 同事开始 7×24 小时全自动干活了</a></h3>
+      <p class="summary">实测字节 TRAE Agent Team：前台“超级助理”只负责接收需求与调度，后台产品、研发、测试子 Agent 并行推进，可自动产出交互原型、推送代码至 GitHub。配套的 Agent Flow 支持将测试、发布、更新日志与飞书同步编排成可视化 SOP，在云端按规则自动触发，减少跨会话手动搬运上下文。</p>
+      <div class="comment"><strong>编辑解读：</strong>把开发、测试拆成独立 Session 并非形式主义，而是用角色隔离对抗上下文污染与自我幻觉；标准化发版流程是 Agent Team 最先算得过账的场景。</div>
+      <div class="card-foot">原文链接：<a href="https://www.qbitai.com/2026/12/517110.html" target="_blank" rel="noopener">qbitai.com/2026/12/517110.html</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge bench">人机协作</span>
+        <span class="source">InfoQ · 微软亚洲研究院</span>
+        <span class="time">12-14</span>
+      </div>
+      <h3><a href="https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C" target="_blank" rel="noopener">“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工</a></h3>
+      <p class="summary">微软亚洲研究院罗翀团队援引研究指出：106 项实验、370 组对比中，人机组合常不如单独表现最优的一方；对 319 名知识工作者的研究则显示，越信任 AI，批判性思考投入越少。团队提出“人类负责构想、系统负责探索”，并探索二维空间化认知界面 Huabu 与长期记忆“认知底座”。</p>
+      <div class="comment"><strong>编辑解读：</strong>当顶级模型基准差距缩至个位数，竞争焦点正从模型本身转向记忆、技能与人机编排——好的系统设计应放大人的判断力，而非让人沦为末端审批员。</div>
+      <div class="card-foot">原文链接：<a href="https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C" target="_blank" rel="noopener">infoq.cn/article/J1iQNXpkyyFw6E6xVP6C</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge product">端侧视觉</span>
+        <span class="source">InfoQ</span>
+        <span class="time">12-14</span>
+      </div>
+      <h3><a href="https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw" target="_blank" rel="noopener">不抽帧、不上云，如何让多模态大模型实时看懂视频？</a></h3>
+      <p class="summary">LLaVA-OneVision-2.5 面向物理 AI 与端侧场景，支持视频流边输入边推理，既不因抽帧漏掉转瞬即逝的异常，也不依赖云端回传。模型支持帧级事件触发（如进球即时提醒），并能在流式推理过程中响应历史片段回查，同一权重兼顾实时检测与离线分析。</p>
+      <div class="comment"><strong>编辑解读：</strong>工业机械臂与安防现场既要“不漏帧”又要“数据不出厂”，流式多模态小模型正成为边缘视觉从录像回放走向实时决策的支点。</div>
+      <div class="card-foot">原文链接：<a href="https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw" target="_blank" rel="noopener">infoq.cn/article/WSolFmmYpsRoNhxjjFqw</a></div>
+    </article>
+
+    <section class="section-title">
+      <h2><span>03</span>产业落地与商业变局</h2>
+      <span class="count">5 条</span>
+    </section>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge industry">平台博弈</span>
+        <span class="source">极客公园 · 社会观察</span>
+        <span class="time">12-14 16:24</span>
+      </div>
+      <h3><a href="https://www.geekpark.net/news/375362" target="_blank" rel="noopener">刚发售一个月，豆包手机助手就下线了核心功能</a></h3>
+      <p class="summary">搭载豆包手机助手的努比亚 NaviX Ultra 上市仅一个月，GUI 模拟点击操作功能于 12 月 14 日下线，销量也大幅下滑。此前豆包已公示超 150 款拒绝代操作的 App（含微信、淘宝、美团），微信更在 12 月 3 日明确严禁模拟按键与自动化脚本。核心矛盾在于 AI 接管屏幕会绕过平台广告与推荐流，并带来风控与责任划分难题。</p>
+      <div class="comment"><strong>编辑解读：</strong>技术从来不是手机 Agent 最大的拦路虎，商业模式才是——当 AI 替用户跳过信息流直接下单，平台就失去了卖流量的根基。</div>
+      <div class="card-foot">原文链接：<a href="https://www.geekpark.net/news/375362" target="_blank" rel="noopener">geekpark.net/news/375362</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge industry">具身智能</span>
+        <span class="source">InfoQ · 深度访谈</span>
+        <span class="time">12-14</span>
+      </div>
+      <h3><a href="https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9" target="_blank" rel="noopener">大晓机器人王晓刚：具身智能不存在卖模型的生意，“ChatGPT 时刻”或大幅提前</a></h3>
+      <p class="summary">商汤联合创始人、大晓机器人董事长王晓刚表示，通用大模型已展现出零样本具身探索能力，一次多小时探索的经验可沉淀为代码或模型，将后续推理压缩到一分钟内，因此人形机器人“ChatGPT 时刻”可能远早于 2027 年底。他强调“只做世界模型的公司没有前途”，未来两三年轮式底盘加双臂夹爪将在酒店、零售、工业先落地。</p>
+      <div class="comment"><strong>编辑解读：</strong>从“真机数据不够”到“通用大模型自主探索+经验沉淀”，具身智能的数据飞轮正在换挡；但进家庭之前，可靠性与成本仍是硬门槛。</div>
+      <div class="card-foot">原文链接：<a href="https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9" target="_blank" rel="noopener">infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge industry">AI 影视</span>
+        <span class="source">极客公园</span>
+        <span class="time">12-14 18:00</span>
+      </div>
+      <h3><a href="https://www.geekpark.net/news/375370" target="_blank" rel="noopener">对话 OST 传媒与《持械入宋》主创：AI 短剧 180 亿播放背后，工业化和手搓谁更赚钱？</a></h3>
+      <p class="summary">OST 传媒自产短视频 AI 渗透率已超 80%；AI 短剧《持械入宋》8 月上线以来全网播放 180 亿次，6 名非科班主创远程协作、按独立剧情单元全栈负责。对话揭示了两套商业逻辑：投流驱动型追求极致低废片率（控制在 1 抽 3 左右）与素材规模，自然流与精品剧则容忍更高抽卡率以换取质感。</p>
+      <div class="comment"><strong>编辑解读：</strong>当制作门槛被 AI 拉平，稀缺能力重新回到剧本、审美与发行渠道——“一人全栈”的创作者组织正在挑战传统影视流水线。</div>
+      <div class="card-foot">原文链接：<a href="https://www.geekpark.net/news/375370" target="_blank" rel="noopener">geekpark.net/news/375370</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge policy">开源生态</span>
+        <span class="source">InfoQ · 昇腾开源软件大会</span>
+        <span class="time">12-14</span>
+      </div>
+      <h3><a href="https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO" target="_blank" rel="noopener">3500 万行代码、90+ 社区：昇腾开源生态迈入原生共建阶段</a></h3>
+      <p class="summary">2026 昇腾开源软件大会披露，CANN 社区一年开源超 3500 万行代码，外部贡献占比超 50%，与 90 多个主流开源社区深度融合，并宣布原生对接 Triton、PyTorch、vLLM、SGLang、verl，支撑下一代 10T 级模型预训练。现场 MiniMax 披露 2.74 万亿参数 M4 模型通过芯模协同使单 Token KV 容量下降 4 倍，Prefilling 与 Decoding 吞吐分别提升 4.48 倍和 8 倍。</p>
+      <div class="comment"><strong>编辑解读：</strong>外部贡献过半意味着国产算力软件栈开始摆脱厂商“独角戏”，与主流开源框架原生共建才是降低开发者迁移成本的关键。</div>
+      <div class="card-foot">原文链接：<a href="https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO" target="_blank" rel="noopener">infoq.cn/article/TisUOum0V9NGDBEu0dbO</a></div>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <span class="badge industry">具身融资</span>
+        <span class="source">36氪首发 · 硬氪</span>
+        <span class="time">12-14 10:36</span>
+      </div>
+      <h3><a href="https://36kr.com/p/4111461511071235" target="_blank" rel="noopener">清华团队做实时理解生理与情绪的基座模型，微面科技获蚂蚁、英诺领投超亿元融资</a></h3>
+      <p class="summary">微面科技完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投。其 FacePhys VLM 通过普通摄像头捕捉面部细微变化，结合状态空间模型与万人级临床数据集，最快 3–5 秒输出心率，并可提取呼吸率、HRV、眼动、情绪等超 120 项指标，CNAS 测试心率平均误差 1.10bpm。</p>
+      <div class="comment"><strong>编辑解读：</strong>非接触式“扫脸读心”正在从单点生理检测升级为多模态人体状态基座模型，若能解决隐私与跨场景泛化，有望切入座舱、医疗与主动式交互。</div>
+      <div class="card-foot">原文链接：<a href="https://36kr.com/p/4111461511071235" target="_blank" rel="noopener">36kr.com/p/4111461511071235</a></div>
+    </article>
+
+    <div class="sources">
+      <h4>编辑说明</h4>
+      <p>本期覆盖：机器之心（jiqizhixin.com / 公众号）、量子位（qbitai.com / QbitAI）、新智元（aiera.com.cn / 公众号 ASI 启示录）、36氪（36kr.com 人工智能 / 硬氪）、极客公园（geekpark.net / 公众号早报）、智东西（zhidx.com / zhidxcom）、InfoQ（infoq.cn）、少数派（sspai.com）及公众号 AI科技评论、夕小瑶科技说、PaperWeekly、将门创投等。</p>
+      <p>筛选标准：优先选取 2026-12-14 发布、具有独立信息增量或技术深度的原创内容；对同一事件的多家转载（如 OpenAI 扩展黎曼复核、Seed3D 3.0、SenseNova 6.9 Flash、Kling 4.5 Preview）合并去重，共保留 15 条。机器之心官网正文处于数据服务迁移期，部分报道经官方转载源交叉核对。</p>
+    </div>
+
+    <footer class="footer">
+      <div>AI 科技媒体日报 · 编辑整理 · 2026-12-15</div>
+      <div><a href="https://webdrag0n.github.io/reports/" style="color:var(--accent);text-decoration:none;">查看历史日报 →</a></div>
+    </footer>
+  </div>
+</body>
+</html>

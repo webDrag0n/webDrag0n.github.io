@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:04:31.744385+00:00",
+  "generated_at": "2026-12-14T17:11:20.816798+00:00",
   "papers": {
     "date": "2026-12-14",
     "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261214.html",
@@ -7,8 +7,8 @@
     "digest": "今天最值得记住的一条线是「去幻觉化」：生成模型并没有真的在像素里思考，多图搜索也会随着图片变多而露怯；机器人世界里，碗放进洗碗机 93%、拿出来却只有 24%。真正的进展不在更炫的 Demo，而在更硬的结构——类型化计划让 Agent 少被评审带偏，PipeTempo 让异步训练少交陈旧梯度学费，SLICE 与少步 WAM 则证明很多推理损耗靠修条件错位就能找回来。具身侧宇树 RobotSkills 和 OpenSauce 把经验写成可移植 Skill，可能比再堆一轮遥操作数据更值得跟踪。"
   },
   "media": {
-    "date": "2026-12-14",
-    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261214.html",
+    "date": "2026-12-15",
+    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261215.html",
     "overview": "",
     "digest": ""
   }
