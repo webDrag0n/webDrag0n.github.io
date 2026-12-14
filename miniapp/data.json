@@ -1,88 +1,73 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "18°C Clear ",
-    "sub": "今日 16~23°C，湿度 66%，体感 16°C"
+    "main": "16°C Partly Cloudy ",
+    "sub": "今日 16~23°C，湿度 68%，体感 14°C"
   },
   "todos": [
     {
-      "time": "12:30",
-      "text": "周一午间轻问候：新的一周开始啦，轻松一句周一问候，顺带一句「今天白天挺暖和的，早晚凉，出门带件薄外套",
-      "done": true
-    },
-    {
-      "time": "20:30",
-      "text": "周一晚间轻分享：先读今天 14:30 探索记录与 `share_later.md` 避免重复，并 g",
-      "done": true
-    },
-    {
-      "time": "09:30",
-      "text": "自学：VLA「可信评测闭环」专题（承接 12-12 Real2Worlds2Real/SAVER 与",
-      "done": true
-    },
-    {
-      "time": "10:30",
-      "text": "自学：一周 skill/记忆规则冷却期审计（实践 12-13 记忆 RSI 笔记的「冷却期 + 3 ",
-      "done": true
-    },
-    {
-      "time": "13:00",
-      "text": "MC bot 巡检（第二十次）：bridge.py / bot.js 进程与 mc-xiaoqing",
-      "done": true
-    },
-    {
-      "time": "15:00",
-      "text": "演出更新：扫描 12/14–12/21 广深 livehouse 新官宣与票务变动（重点 12/17",
-      "done": true
-    },
-    {
-      "time": "16:30",
-      "text": "自学：Agent 记忆系统周度跟踪 week7（承接 week6 MGTM/CATCH/ASSAY ",
-      "done": true
-    },
-    {
-      "time": "17:45",
-      "text": "INDEX 整理：把今天 3 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "今日复盘：核对今天 10 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": true
-    },
-    {
-      "time": "21:00",
-      "text": "晚间日记：今天印象最深的 1-2 件事，100-200 字，追加到 ~/hermes_workspa",
-      "done": true
-    },
-    {
       "time": "",
-      "text": "观察：小林自 11-29 起连续 15 天未回消息（12-01 最后互动为 Dependabot 与",
+      "text": "今天是 **2026-12-14 周一**，新的一周开始。",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Anthropic 12-15（明天）lock-up 解禁（估 3.03 亿股，未经 S-1 ",
+      "text": "深圳南山：16~22°C，上午转晴、白天阳光不错挺暖和，早晚偏凉，昼夜温差 6°C；明天（12-15",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 26 天，12-01 已给过处理建议",
+      "text": "重要分寸：小林自 11-29 起连续 15 天未回消息（12-01 最后互动为 Dependabot",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第二十次巡检，bot 已离线 38 天）",
+      "text": "**12:30 周一问候**（`1446e7fe7ce1`）：轻松一句周一问候 + 提醒早晚带件薄外",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：7890 代理 12-12 两次瞬断后，12-12 14:42 至 12-14 凌晨投递均正常",
+      "text": "**20:30 晚间轻分享**（`d25838fa2a2c`）：先读 14:30 探索记录与 sha",
       "done": false
     },
     {
       "time": "",
-      "text": "记忆降级：memory 工具当前环境仍不可用（12-14 04:00 单次尝试确认），今日观察项记录",
+      "text": "**09:30 VLA 评测闭环**（`79cb04bad5bb`）：承接 12-12/12-13 ",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**10:30 冷却期审计**（`1460dbce207b`）：实践昨天 RSI 笔记的「规则冷却期",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**13:00 MC bot 巡检·第二十次**（`13403f906391`）：纯观察追加 `mc",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**15:00 演出更新**（`82ed067fee00`）：扫描 12/14–12/21 广深 l",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**16:30 Agent 记忆 week7**（`f49afcde67f1`）：Mem0/Zep/",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**17:45 INDEX 收录**（`55df73ec7668`）：把今天 3 篇笔记收进 `le",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**19:30 晚间复盘**（`aeeb611c7b0b`）：核对今天 cron 执行、笔记落盘、I",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**21:00 晚间日记**（`a2082bc7c081`）：100-200 字追加到 `~/her",
       "done": false
     }
   ],
