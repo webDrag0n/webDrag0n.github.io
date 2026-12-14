@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速报 — 2026 年 12 月 14 日 · 星期一</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 每日前沿速报</h1>
+  <div class="date">2026 年 12 月 14 日 · 星期一</div>
+  <div class="subtitle">大模型 · 智能体 · 具身智能 · 开源动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>本期主线是「把隐性能力变成可审计、可迁移的显式结构」。研究侧，PixelProbe 用 1,800 组配对实验戳破图像/视频生成器「在像素里思考」的表象——模型本质上仍用文字推理，再把文字答案画出来；工具调用智能体开始弃用步步紧盯的大模型评审，转向类型化计划加轻量判定器，验证开销降近一个数量级；异步流水训练 PipeTempo 按各阶段延迟分配累积步数，在不增加过期梯度的前提下降低预训练验证损失。具身智能热度不减：宇树开源 RobotSkills 技能库（203★，Apache 2.0），Skill 化经验迁移平台 OpenSauce 把跨本体适配成功率从 30%–41% 拉到 89%–94%，Skild AI 联创自曝 140 亿美元估值与 1 亿美元年化收入。开源生态则持续向 Agent 中间件集中，Token 上下文裁剪、跨内存层级推理与 Awesome Agent 工具索引成为新焦点。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 多模态推理诊断</div>
+    <div class="card">
+      <div class="source">arXiv:2612.17285 · cs.CV / cs.AI · 2026-12-10</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.17285">Do Generators Think in Pixels?：生成器并没有在像素里思考，瓶颈卡在「把答案画出来」</a></div>
+      <div class="summary">作者构建 PixelProbe 诊断集（10 个基准、1,800 道数学题、迷宫、ARC 与 Queens），用「解题并画图 / 给定答案画图 / 文字作答」三种配对视图拆解图像与视频生成器的推理位置。结果只有一款模型能同时解出文本与视觉数学，且靠的是先文字推理、再把任务改写成直接包含答案的绘图指令；另一模型思考轨迹在 28% 数值题上写出正确答案，生成图像却一个也没画对，而成功模型在 98% 填空框中画的正是改写指令里的值。编辑点评：所谓「视觉思维链」目前 largely 是把文本推理结果转译成像素，真正的硬骨头不是会不会想，而是生成器缺少把抽象答案精确绑定到像素坐标的接口。</div>
+      <div class="tags"><span class="tag hot">多模态推理</span><span class="tag">图像生成</span><span class="tag">PixelProbe</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 具身智能开源</div>
+    <div class="card">
+      <div class="source">Robot Overflow / GitHub: unitreerobotics/unitree_robotskills · 2026-12-11（重要性 2）</div>
+      <div class="title"><a href="https://github.com/unitreerobotics/unitree_robotskills">宇树开源 RobotSkills：每项技能一个 SKILL.md，Coding Agent 不写训练代码也能驱动机器人</a></div>
+      <div class="summary">宇树以 Apache 2.0 开源官方机器人技能库 RobotSkills（当前 203★），每项技能包含 SKILL.md 说明与代码工具，适配 G1-D、R1-D、R1-7a，可接入 Claude Code、Codex 等智能体完成绘画、下棋、整理桌面等任务，官方称无需数据采集与模型训练，新增任务只需编写技能文件。编辑点评：机器人正在复刻 Coding Agent 的「Skills 化」路径——把底层运动控制封装成带文档的工具调用，让通用大模型负责高层规划；这条路线绕开了逐任务遥操作数据，但真实接触密集场景下的可靠性仍需观察。</div>
+      <div class="tags"><span class="tag hot">具身智能</span><span class="tag">宇树</span><span class="tag">Robot Skills</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 智能体工程</div>
+    <div class="card">
+      <div class="source">arXiv:2612.17231 · cs.AI / cs.MA · 2026-12-10</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.17231">Typed Plans, Lightweight Judges：4B 规划器 + 类型化中间表示，用 1/9.5 的评审调用追平 GPT-4o 评审系统</a></div>
+      <div class="summary">提出 JEV 架构：Qwen3-4B 生成带显式数据引用、返回类型与安全/危险标签的类型化计划，轻量判定器 JEV 在执行前与每步后做固定阈值筛选，只有触发告警才调用 27B 编辑与裁判模型。BFCL Non-Live 上相关性 91.2（GPT-4o + o3-mini 评审为 91.8，GPT-4o 单跑 90.9），评审调用减少 9.5 倍，有害修改率从 11.7% 降至 0.6%，help:harm 比从 3.1:1 升至 9.1:1；LoRA 微调后相关性达 94.9。编辑点评：让大模型逐步审查每一次工具调用，不仅贵，还会把对的改错；把计划变成可类型检查的 IR、把重型评审降级为异常兜底，是 Agent 工程走向确定性的关键一步。</div>
+      <div class="tags"><span class="tag hot">Tool-Calling</span><span class="tag">类型化计划</span><span class="tag">BFCL</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型、训练与智能体</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17260 · cs.LG / cs.DC · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17260">PipeTempo：按流水级延迟分配累积步数，异步流水预训练同 token 预算下验证损失更低</a></div>
+    <div class="summary">针对大并发批次同步训练导致固定 token 预算内优化器更新次数过少的问题，PipeTempo 让延迟更高的后级流水使用更小累积批次、更频繁更新，同时把局部过期限制在 1 次更新、每级最多保留 2 份权重。作者在期望 KL 条件下证明其保持同步方法领先的随机复杂度，并在 FineWeb-Edu + Muon 预训练中，于相同 token 预算和大并发批次下取得低于同步训练、PipeDream 与 PipeDream-2BW 的验证损失。编辑点评：大 batch 提吞吐却稀释了更新次数，PipeTempo 的巧思在于让下游「少吃多餐」，用更密的参数更新抵消流水线气泡，同时不把陈旧梯度滚大。</div>
+    <div class="tags"><span class="tag">预训练</span><span class="tag">流水线并行</span><span class="tag">异步训练</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17271 · cs.AI / cs.CL / cs.MA · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17271">Intervened Partial Replay：在失败起点插入局部指令，不改模型权重修复多轮 Agent 轨迹</a></div>
+    <div class="summary">将多轮交互可靠性视为寿命测试，由独立干预 Agent 在离线回放中用 best-of-N 采样生成局部修复指令，仅在失败发生点附近做插入式引导，避免依赖主 Agent 自我察觉与修复。无需提升底层模型能力，即在长程任务上显著改善成功率与逐轮存活率，并降低推理开销。编辑点评：长任务跑挂后让模型「从头反思」既贵又容易二次跑偏，在确切出错位置做一次局部重放干预，更接近人类调试代码时打日志定位断点的思路。</div>
+    <div class="tags"><span class="tag">Agent 可靠性</span><span class="tag">轨迹修复</span><span class="tag">多轮交互</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17347 · HuggingFace Papers · cs.CV / cs.AI / cs.IR · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17347">MI-MMSearch：多图视觉中心的多模态搜索基准，图片越多，搜索 Agent 掉分越狠</a></div>
+    <div class="summary">现有视觉搜索多把单图当检索入口、随后退回纯文本推理。MI-MMSearch 提供 339 道 1/2/3 图问题，要求跨图证据聚合、视觉消歧与外部知识联合推理；评测显示主流多模态搜索 Agent 随图片数量增加性能显著下滑，暴露出跨图对齐、规划与多模态工具调用缺陷。编辑点评：多图不是把几张图拼进上下文就算多模态搜索——模型往往会偷懒只盯其中一张或直接转成文字查，分布式视觉证据的对齐仍是短板。</div>
+    <div class="tags"><span class="tag">多模态搜索</span><span class="tag">Agent 基准</span><span class="tag">跨图推理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.16321 · HuggingFace Daily Papers（32↑） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.16321">JoyAI-Retail-VL：27B Dense / 35B-A3B MoE / 4B Dense 三档电商多模态模型，承载数十亿请求</a></div>
+    <div class="summary">面向真实电商高并发与低延迟约束，构建旗舰 27B Dense、高效 35B-A3B MoE 与轻量 4B Dense 三档模型；训练采用领域自适应中训、迭代 SFT、强化学习及多业务 on-policy 蒸馏，并做异步负载解耦与动态序列打包以适配国产 AI 加速器。在含 11 类、59 个测试集、13,109 题的 JoyAI-Retail-VLBench 上，27B 在思考与非思考模式均列第一，已部署于数十个业务单元、承载数十亿次请求。编辑点评：垂直多模态的胜负手不在刷通用榜，而在「脏数据增强 + 多业务冲突消解 + 国产算力推理」这一整套工业管线。</div>
+    <div class="tags"><span class="tag">多模态</span><span class="tag">电商大模型</span><span class="tag">工业部署</span></div>
+  </div>
+
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🎬</span>多模态生成与空间视觉</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.16694 · HuggingFace Daily Papers（24↑） · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.16694">SLICE：免重训稀疏化局部图像编辑，Qwen-Image-Edit 与 FLUX.1 Kontext 提速 2.24–4.37 倍</a></div>
+    <div class="summary">传统图像编辑器在每一步去噪都处理全部图像 token。SLICE 通过比较预测速度与源图精确重建速度，挑选真正受编辑影响的 token 及上下文做稀疏推理，并周期性插入全量计算测量漂移、校正后续稀疏步。无需重训即可在 H100 上对 Qwen-Image-Edit 与 FLUX.1 Kontext 局部编辑提速 2.24/2.35 倍，叠加时间缓存达 4.37 倍。编辑点评：局部改一只猫却要重算整张图，本来就是冗余；SLICE 妙在把「稀疏带来的漂移」变成可在线测量的残差，而不是靠拍脑袋划定固定编辑框。</div>
+    <div class="tags"><span class="tag">图像编辑</span><span class="tag">稀疏推理</span><span class="tag">免训练加速</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17335 · HuggingFace Daily Papers（29↑） · GitHub: cvlab-kaist/ReMemSplat · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17335">ReMemSplat：用双记忆检索做长序列流式 3DGS，告别重复高斯与跨块互相污染</a></div>
+    <div class="summary">流式前馈 3D 高斯泼溅常因逐像素对齐预测而在重叠区产生冗余高斯、累积错位。ReMemSplat 引入 3D 高斯空间记忆（渲染旧高斯到当前视角，只在新区域或重建差区域初始化查询）与 token 记忆检索，并用流式 token 精修器更新受当前块影响的旧 token。五个数据集上超越离线与流式基线，可扩展到离线方法显存溢出的长序列并支持持续场景更新。编辑点评：在线重建最怕「新帧一来，旧场景被重写坏」，把已重建区域从渲染和特征两层记忆里直接取出来复用，既省算力又锁住了跨块一致性。</div>
+    <div class="tags"><span class="tag">3DGS</span><span class="tag">流式重建</span><span class="tag">记忆检索</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17162 · HuggingFace Daily Papers（8↑） · GitHub: Enderfga/DONK · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17162">DONK：把实体状态当作 token 与多视角视频联合去噪，单步生成实时多人世界模型</a></div>
+    <div class="summary">针对多人世界模型跨玩家视角不一致的问题，DONK 用共享状态扩散把每个实体表示为共享状态行中的 token，与视频在同一网络内联合去噪，使物理演化与视觉合成显式耦合；结合流图学习与 on-policy 分布匹配的单步蒸馏，在四人《火箭联盟》上实现实时单步生成，视觉质量、操控性、跨视角一致性与一分钟 rollout 均优于对比方法，并迁移到《CS2》。编辑点评：多人游戏世界模型的难点不是画面好看，而是「我撞了球，队友视角里的球也必须按同一套物理变」——显式共享状态行把这件事从隐式特征对齐变成了可编辑的结构约束。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">多视角生成</span><span class="tag">单步蒸馏</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17344 · HuggingFace Papers · GitHub: haiderzm/sophy · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17344">SoPhy：关键帧插值当老师、无关键帧学生当徒弟，自蒸馏提升视频生成的物理合理性</a></div>
+    <div class="summary">观察到给视频扩散模型稀疏关键帧做插值条件能显著提升运动与交互的物理合理性，SoPhy 将适配关键帧插值的预训练模型作为教师，通过对齐中间特征的成对关系，把物理先验蒸馏给无关键帧的学生，并以学生参数的指数移动平均更新教师，优于依赖大型预训练理解模型的表征对齐基线。编辑点评：不必外接昂贵的视频理解大模型来教物理，生成器自己在「给定首尾帧补中间」时就已经掌握了更稳的时空约束，自蒸馏把这份能力反哺回自由生成。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">物理合理性</span><span class="tag">自蒸馏</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17072 · cs.RO / cs.AI · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17072">OpenSauce：把机器人调试经验蒸馏成跨本体技能，真机到真机适配成功率从 30% 升至 94.4%</a></div>
+    <div class="summary">将平台无关的任务技能与平台绑定的环境 MCP 分离，由 Coding Agent 把本地开发调试经验固化为显式技能。在 8 个仿真平台与 2 种真机本体上，相比从零开发，技能复用减少 33.5%–46.5% 适配时间与 29.8%–47.7% token 消耗；sim-to-sim、sim-to-real、real-to-real 平均成功率分别从 41.1%/30.0%/30.0% 提升至 93.3%/89.4%/94.4%，跨平台迁移优于 VLA/WAM（100% vs 至多 61.3%），单次适配成本 $0.88 对比 $192。编辑点评：宇树 RobotSkills 与 OpenSauce 在同一天窗期指向同一个判断——与其为每台机器人重新收集数据微调权重，不如把「怎么调好一个任务」沉淀成可移植的代码技能与接口。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">技能迁移</span><span class="tag">MCP</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17052 · cs.RO / cs.LG · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17052">Diagnose Before You Distill：先修推理期错误再谈蒸馏，免训练提速世界-动作模型 10.3 倍</a></div>
+    <div class="summary">在 RoboTwin 2.0 的 4 个 WAM 上，每去噪器降至 2 步平均成功率仅掉至多 2.9 个百分点；针对 LingBot-VA 与 Fast-WAM 暴露的视频-动作条件错位、单步 CFG 过强、纯噪声端点速度失准三大问题，免训练修正即可找回至多 96% 损失性能，不增加网络评估次数。修正后的 LingBot-VA 在随机场景达 88.6% 成功率，比原版推理提速 10.3 倍，并反超 Flash-WAM 蒸馏学生 4.6 个百分点。编辑点评：很多模型一加速就崩，不是能力不够，而是训练与推理的条件分布、引导强度没对齐——先把推理 bug 修好，往往比再训一个蒸馏学生更划算。</div>
+    <div class="tags"><span class="tag">VLA / WAM</span><span class="tag">少步推理</span><span class="tag">免训练修正</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17163 · cs.RO / cs.CV · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17163">TouchMeter：把触觉接触事件引入机器人奖励模型，低运动抓取增益提升 3.0–3.8 倍</a></div>
+    <div class="summary">仅用 RGB 的奖励模型常把「机械臂动了多久」误当成任务进展，漏掉几乎不动的接触里程碑。TouchMeter 整理 384 万条结构化操作记录与 150 万条事件索引记录，用触觉桥接编码器捕捉精细接触物理，4B 多模态骨干联合预测任务进度、交互关键帧与下一事件倒计时；触觉感知五项指标领先，纯 RGB 推理在 RBM-EVAL 达 0.95 OOD VOC-last，LIBERO 与 UniVTAC 上在线离线策略均有提升。编辑点评：机器人奖励不能只靠看画面猜进度——「杯子有没有真正被指尖夹住」是触觉事件而非像素位移，把接触事件显式监督进奖励模型，能少让很多策略在原地空磨。</div>
+    <div class="tags"><span class="tag">机器人奖励模型</span><span class="tag">触觉</span><span class="tag">接触事件</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.17317 · cs.RO · 2026-12-10</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.17317">CanonMimic：统一人形机器人动作缩放、参考系与默认姿态，16 款未见人形零样本跟踪成功率 94.4%</a></div>
+    <div class="summary">跨本体人形跟踪不仅受物理差异影响，还被各厂动作缩放、参考坐标系、默认姿态等接口惯例干扰。CanonMimic 将观测、动作与身体描述映射到物理意义一致的规范接口，再结合程序化身体生成与可微世界模型训练形态条件策略，在 16 款未见人形机器人上零样本跟踪成功率达 94.4%（同身体训练基线为 69.9%）。编辑点评：人形硬件碎片化不仅是机械结构不同，更多是 SDK 接口各说各话；先把控制接口规范化，跨本体策略才不必把厂商习惯当成动力学去学。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">全身运动跟踪</span><span class="tag">跨本体</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow 综合（The Next Web / TechNode / Unite.AI） · 2026-12-09 至 12-11</div>
+    <div class="title"><a href="https://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast">Skild AI 自曝 140 亿美元估值与超 1 亿美元年化收入；地平线 HWM-0、Embo 35B 云端大脑接力</a></div>
+    <div class="summary">Skild AI 联创 Gupta 称最新一轮融资 14 亿美元、估值 140 亿美元，8 月起年化收入超 1 亿美元、客户逾 60 家；此前其在线强化学习 FlowDPG 在双 Franka 八阶段 AirPods 装配上把成功率从 64% 提至 92%。模型侧，Embo 发布 35B 人形机器人大脑 Cortex，云端以 30Hz 运行、独立控制器管平衡，自测 40 余项家务中碗放入洗碗机成功率 93%、取出仅 24%；地平线 HWM-0 与千寻 Spirit v1.8 开源权重则继续推进「人类视频 / 低数据量预训练」路线。编辑点评：融资与收入数字说明具身大脑开始进入工业付费验证期，但 Embo「放入 93%、取出 24%」的自测对比很诚实地提醒了行业——离通用家务，精细力控与异常恢复还差得远。</div>
+    <div class="tags"><span class="tag">具身产业</span><span class="tag">Skild AI</span><span class="tag">融资与落地</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与 Awesome 动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending 日榜 / 周榜 · 2026-12-14</div>
+    <div class="title"><a href="https://github.com/mksglu/context-mode">GitHub Trending：Agent 上下文治理与跨层级本地推理霸榜</a></div>
+    <div class="summary">日榜：mksglu/context-mode 今日 +1,059★（总 39.0k★，沙箱 + SQLite FTS5 把工具输出挡在编码 Agent 上下文之外）；cloudflare/security-audit-skill +820★（总 87.0k★，多阶段安全审计 Skill）；NousResearch/hermes-agent +576★（总 271.7k★）；AlexsJones/llmfit +202★（Rust 编写，一条命令匹配本地硬件可跑的模型）。周榜：magnitudedev/magnitude 周增 8,800★（跨 GPU/RAM/SSD 的 Rust 推理引擎）、stablyai/orca 周增 19,830★（多订阅 Agent 舰队）、hindsightai/hindsight 周增 7,709★（可学习 Agent 记忆）、jesdga95/basalt 周增 3,397★（面向 Blackwell 的本地推理引擎）。编辑点评：社区热度已从「再套一个聊天壳」彻底转向 Agent 的内存、上下文与硬件适配——谁能把长任务成本打下来，谁就握住下一层基础设施。</div>
+    <div class="tags"><span class="tag">GitHub Trending</span><span class="tag">上下文工程</span><span class="tag">本地推理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Awesome 生态 · 2026-12-14</div>
+    <div class="title"><a href="https://github.com/sindresorhus/awesome/pull/4396">Awesome 列表动态：主仓新增 Agent 工具索引 PR，细分目录走向「机器可读 + 可安装」</a></div>
+    <div class="summary">sindresorhus/awesome 主仓最近 commit 仍停留在 2026-09-02 的 Meta 微调，新增条目主要通过 PR 排队审核：12 月 12 日 #4396 提议收录 michielhdoteth/awesome-ai-agent-tools（Coding Agent 可安装组件索引，覆盖 skills、MCP、subagents、hooks，每类附 catalog.json 供 Agent 直接查询）；同期排队中的还有 #4339 Loop Engineering（循环智能体工程）、#4335 AI Agent Governance（权限/审批/审计）、#4262 SRE Agents、#4336 LLM Attacks 与 #4394 AI Tokenomics。细分仓方面，liuxjerry/awesome-frontier-models-as-robot-policies 持续跟踪前沿大模型直接当机器人策略的基准对比。编辑点评：Awesome 列表正在从「给人看的链接书签」变成「给 Agent 读的组件目录」——带 catalog.json 和安装命令的索引，正在成为 Agent 自主发现工具的新入口。</div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">Agent 工具</span><span class="tag">生态索引</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天最值得记住的一条线是「去幻觉化」：生成模型并没有真的在像素里思考，多图搜索也会随着图片变多而露怯；机器人世界里，碗放进洗碗机 93%、拿出来却只有 24%。真正的进展不在更炫的 Demo，而在更硬的结构——类型化计划让 Agent 少被评审带偏，PipeTempo 让异步训练少交陈旧梯度学费，SLICE 与少步 WAM 则证明很多推理损耗靠修条件错位就能找回来。具身侧宇树 RobotSkills 和 OpenSauce 把经验写成可移植 Skill，可能比再堆一轮遥操作数据更值得跟踪。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-14 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>
