@@ -1,8 +1,8 @@
 {
-  "updated_at": "13:01",
+  "updated_at": "15:03",
   "weather": {
-    "main": "19°C Sunny",
-    "sub": "今日 16~22°C，湿度 67%，体感 17°C"
+    "main": "22°C Sunny",
+    "sub": "今日 16~22°C，湿度 59%，体感 20°C"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "15:00",
       "text": "演出更新：扫描 12/14–12/21 广深 livehouse 新官宣与票务变动（重点 12/17",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
