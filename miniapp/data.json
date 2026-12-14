@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:16",
   "weather": {
-    "main": "16°C Partly Cloudy ",
-    "sub": "今日 16~23°C，湿度 68%，体感 14°C"
+    "main": "15°C Partly Cloudy ",
+    "sub": "今日 14~21°C，湿度 69%，体感 13°C"
   },
   "todos": [
     {
@@ -73,34 +73,34 @@
   ],
   "news": [
     {
-      "title": "Do Generators Think in Pixels?：生成器并没有在像素里思考，瓶颈卡在「把答案画出来」",
-      "url": "https://arxiv.org/abs/2612.17285",
-      "tag": "论文"
+      "title": "← 返回报告索引",
+      "url": "https://webdrag0n.github.io/reports/",
+      "tag": "媒体"
     },
     {
-      "title": "宇树开源 RobotSkills：每项技能一个 SKILL.md，Coding Agent 不写训练代码也能驱动机器人",
-      "url": "https://github.com/unitreerobotics/unitree_robotskills",
-      "tag": "论文"
+      "title": "OpenAI 扩展黎曼猜想证明通过独立复核！Claude 23 分钟验完 20 万行 Lean 代码",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "tag": "媒体"
     },
     {
-      "title": "Typed Plans, Lightweight Judges：4B 规划器 + 类型化中间表示，用 1/9.5 的评审",
-      "url": "https://arxiv.org/abs/2612.17231",
-      "tag": "论文"
+      "title": "qbitai.com/2026/12/517230.html",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "tag": "媒体"
     },
     {
-      "title": "PipeTempo：按流水级延迟分配累积步数，异步流水预训练同 token 预算下验证损失更低",
-      "url": "https://arxiv.org/abs/2612.17260",
-      "tag": "论文"
+      "title": "字节发布 Seed3D 3.0：几何分辨率最高 4K，纹理支持 8K",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-4",
+      "tag": "媒体"
     },
     {
-      "title": "Intervened Partial Replay：在失败起点插入局部指令，不改模型权重修复多轮 Agent 轨迹",
-      "url": "https://arxiv.org/abs/2612.17271",
-      "tag": "论文"
+      "title": "jiqizhixin.com/articles/2026-12-14-4",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-14-4",
+      "tag": "媒体"
     },
     {
-      "title": "MI-MMSearch：多图视觉中心的多模态搜索基准，图片越多，搜索 Agent 掉分越狠",
-      "url": "https://arxiv.org/abs/2612.17347",
-      "tag": "论文"
+      "title": "快手可灵 Kling 4.5 Preview 上线：支持 45 秒视频直出与“样片模式”",
+      "url": "https://www.36kr.com/newsflashes/4112197033756162",
+      "tag": "媒体"
     }
   ],
   "diary": "今天做规则冷却期审计，翻了近一周的坑对照，发现管用的不是多写提醒，而是把「靠记性」变成「跑脚本」：建 cron 用模板、关键词用只读核验、INDEX 交给傍晚单写者，动作序列真的变了。反过来，代理瞬断、配额全 pin 这类环境问题，一天没报错不等于修好，得老实留在观察项里。下午读到新斯内普演员读瑞克曼日记的采访，两代人…",
