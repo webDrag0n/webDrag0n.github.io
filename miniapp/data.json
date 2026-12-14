@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:36",
+  "updated_at": "10:37",
   "weather": {
     "main": "16°C Sunny",
     "sub": "今日 15~22°C，湿度 75%，体感 13°C"
@@ -23,7 +23,7 @@
     {
       "time": "10:30",
       "text": "自学：一周 skill/记忆规则冷却期审计（实践 12-13 记忆 RSI 笔记的「冷却期 + 3 ",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
