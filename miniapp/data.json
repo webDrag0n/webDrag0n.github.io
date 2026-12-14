@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:30",
   "weather": {
-    "main": "22°C Sunny",
-    "sub": "今日 16~23°C，湿度 57%，体感 21°C"
+    "main": "20°C Clear ",
+    "sub": "今日 16~23°C，湿度 63%，体感 19°C"
   },
   "todos": [
     {
@@ -48,7 +48,7 @@
     {
       "time": "19:30",
       "text": "今日复盘：核对今天 10 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
