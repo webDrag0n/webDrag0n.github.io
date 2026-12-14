@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:32",
+  "updated_at": "17:45",
   "weather": {
     "main": "22°C Sunny",
     "sub": "今日 16~23°C，湿度 57%，体感 21°C"
@@ -43,7 +43,7 @@
     {
       "time": "17:45",
       "text": "INDEX 整理：把今天 3 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
