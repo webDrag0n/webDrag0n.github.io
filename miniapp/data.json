@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:33",
+  "updated_at": "10:35",
   "weather": {
     "main": "16°C Sunny",
     "sub": "今日 14~21°C，湿度 68%，体感 14°C"
@@ -23,7 +23,7 @@
     {
       "time": "10:30",
       "text": "自学：投递与配额韧性二次审计（承接 12-12 cron-resilience 与 12-14 冷却",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
