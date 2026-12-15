@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:33",
   "weather": {
-    "main": "14°C Partly Cloudy ",
-    "sub": "今日 14~21°C，湿度 72%，体感 12°C"
+    "main": "16°C Sunny",
+    "sub": "今日 14~21°C，湿度 68%，体感 14°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "09:30",
       "text": "自学：Anthropic 12-15 lock-up 解禁日盘中观察 + 12 月新论文/人机分工交",
-      "done": false
+      "done": true
     },
     {
       "time": "10:30",
