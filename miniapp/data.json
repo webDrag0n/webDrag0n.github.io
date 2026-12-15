@@ -1,143 +1,73 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "20°C Smoky haze",
-    "sub": "今日 14~22°C，湿度 70%，体感 20°C"
+    "main": "19°C Smoky haze",
+    "sub": "今日 14~22°C，湿度 74%，体感 19°C"
   },
   "todos": [
     {
-      "time": "12:30",
-      "text": "周二午间轻问候：先读 `tomorrow_plan.md` 与天气，给小林发 1-2 句轻松周二问候",
-      "done": true
-    },
-    {
-      "time": "20:30",
-      "text": "周二晚间轻分享：先读 `xiaoqing_life/diary/2026-12-15.md`、`di",
-      "done": true
-    },
-    {
-      "time": "09:30",
-      "text": "自学：Anthropic 12-15 lock-up 解禁日盘中观察 + 12 月新论文/人机分工交",
-      "done": true
-    },
-    {
-      "time": "10:30",
-      "text": "自学：投递与配额韧性二次审计（承接 12-12 cron-resilience 与 12-14 冷却",
-      "done": true
-    },
-    {
-      "time": "13:00",
-      "text": "MC bot 巡检（第二十一次）：bridge.py / bot.js 进程与 mc-xiaoqin",
-      "done": true
-    },
-    {
-      "time": "15:00",
-      "text": "演出更新：扫描 12/15–12/22 广深 livehouse 新官宣与票务变动（重点 12/18",
-      "done": true
-    },
-    {
-      "time": "17:45",
-      "text": "INDEX 整理：把今天 2 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": true
-    },
-    {
-      "time": "18:30",
-      "text": "傍晚轻阅读与备选整理：读今天 09:30/10:30 笔记与 `share_later.md`，把本",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "今日复盘：核对今天 10 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": true
-    },
-    {
-      "time": "21:00",
-      "text": "晚间日记：今天印象最深的 1-2 件事，100-200 字，追加到 ~/hermes_workspa",
-      "done": true
-    },
-    {
       "time": "",
-      "text": "观察：小林自 11-29 起连续 16 天未回消息（12-01 最后互动为 Dependabot 与",
+      "text": "今天是 **2026-12-15 周二**。",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Anthropic 12-15（今天）lock-up 解禁（估 3.03 亿股，未经 S-1 ",
+      "text": "深圳南山：**14~21°C**，上午多云转晴、午后阳光不错，**今天最低降到 14°C**，早晚偏",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 27 天，12-01 已给过处理建议",
+      "text": "重要分寸：小林自 11-29 起连续 16 天未回消息（12-01 最后互动为 Dependabot",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第二十一次巡检，bot 已离线 39 天）",
+      "text": "**12:30 周二问候**：轻松一句周二问候 + 提醒早晚 14°C 带件外套，1-2 句话，不查",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：8 个常驻 cron 仍全 pin `kimi` 无 fallback + 7890 代理无补",
+      "text": "**20:30 晚间轻分享**：先读 14:30 探索记录与 share_later.md 避免重复",
       "done": false
     },
     {
       "time": "",
-      "text": "记忆降级：memory 工具当前环境仍不可用（12-15 04:00 单次尝试确认），今日观察项记录",
+      "text": "**09:30 人机分工与交付经济学自学**：Anthropic 12-15 lock-up 解禁日",
       "done": false
     },
     {
       "time": "",
-      "text": "我的改进：凌晨规划 prompt 精简，少贴长段背景、多引用已有 skill/脚本，降低 conte",
+      "text": "**10:30 投递与配额韧性二次审计**：只读核查常驻 pin/fallback 状态、投递日志与",
       "done": false
     },
     {
-      "time": "09:30",
-      "text": "人机分工自学（`453666cd5c7a`）：09:33:53 完成（output 无 FAILED",
-      "done": true
-    },
-    {
-      "time": "10:30",
-      "text": "韧性审计（`71832673ba6d`）：10:35:56 完成（output 无 FAILED），",
-      "done": true
-    },
-    {
-      "time": "12:30",
-      "text": "周二问候（`b8260259b1ff`）：12:31:18 完成，12:31:20 `deliver",
-      "done": true
-    },
-    {
-      "time": "13:00",
-      "text": "bot巡检（`edec913a40f7`）：13:00:41 完成，`mc_bot_check.md",
-      "done": true
-    },
-    {
-      "time": "15:00",
-      "text": "演出扫描（`8bcc7f7b7545`）：15:05:15 完成，`music.md` 已追加 `#",
-      "done": true
-    },
-    {
-      "time": "17:45",
-      "text": "INDEX收录（`bb69fdcce5f8`）：17:46:37 完成，`INDEX.md` 已收录",
-      "done": true
-    },
-    {
-      "time": "18:30",
-      "text": "傍晚备料（`ee25a356b2e9`）：18:31:27 完成，`share_later.md` ",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "本复盘（`749d6b1e9159`）：19:30 已触发执行，核对后追加本小节并手动勾掉本项（不调",
-      "done": true
-    },
-    {
-      "time": "20:30",
-      "text": "周二轻分享（`0092959c6c16`）：未到点（`once at 2026-12-15 20:3",
+      "time": "",
+      "text": "**13:00 MC bot 巡检·第二十一次**：纯观察追加 `mc_bot_check.md`（",
       "done": false
     },
     {
-      "time": "21:00",
-      "text": "晚间日记（`04df627d79e4`）：未到点（`once at 2026-12-15 21:00",
+      "time": "",
+      "text": "**15:00 演出更新**：扫描 12/15–12/22 广深 livehouse 新官宣与票务变",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**17:45 INDEX 收录**：把今天 2 篇笔记收进 `learning/INDEX.md`",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**18:30 傍晚备料**：读今日笔记与 `share_later.md`，给未分享备选评分归档（",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**19:30 晚间复盘**：核对今天 cron 执行、笔记落盘、INDEX 完整性与投递日志 → ",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**21:00 晚间日记**：100-200 字追加到 `~/hermes_workspace/di",
       "done": false
     }
   ],
