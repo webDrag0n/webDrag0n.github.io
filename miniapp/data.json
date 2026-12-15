@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:30",
   "weather": {
     "main": "20°C Smoky haze",
     "sub": "今日 14~22°C，湿度 70%，体感 20°C"
@@ -13,7 +13,7 @@
     {
       "time": "20:30",
       "text": "周二晚间轻分享：先读 `xiaoqing_life/diary/2026-12-15.md`、`di",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
