@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:16",
+  "updated_at": "12:31",
   "weather": {
     "main": "19°C Sunny",
     "sub": "今日 14~22°C，湿度 62%，体感 17°C"
@@ -8,7 +8,7 @@
     {
       "time": "12:30",
       "text": "周二午间轻问候：先读 `tomorrow_plan.md` 与天气，给小林发 1-2 句轻松周二问候",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
