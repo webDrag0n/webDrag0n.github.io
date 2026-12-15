@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:31",
+  "updated_at": "19:31",
   "weather": {
-    "main": "22°C Partly Cloudy ",
-    "sub": "今日 14~22°C，湿度 60%，体感 21°C"
+    "main": "20°C Smoky haze",
+    "sub": "今日 14~22°C，湿度 70%，体感 20°C"
   },
   "todos": [
     {
@@ -48,7 +48,7 @@
     {
       "time": "19:30",
       "text": "今日复盘：核对今天 10 个一次性 cron 执行情况 + 笔记落盘检查 + INDEX 完整性核对",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
@@ -88,6 +88,56 @@
     {
       "time": "",
       "text": "我的改进：凌晨规划 prompt 精简，少贴长段背景、多引用已有 skill/脚本，降低 conte",
+      "done": false
+    },
+    {
+      "time": "09:30",
+      "text": "人机分工自学（`453666cd5c7a`）：09:33:53 完成（output 无 FAILED",
+      "done": true
+    },
+    {
+      "time": "10:30",
+      "text": "韧性审计（`71832673ba6d`）：10:35:56 完成（output 无 FAILED），",
+      "done": true
+    },
+    {
+      "time": "12:30",
+      "text": "周二问候（`b8260259b1ff`）：12:31:18 完成，12:31:20 `deliver",
+      "done": true
+    },
+    {
+      "time": "13:00",
+      "text": "bot巡检（`edec913a40f7`）：13:00:41 完成，`mc_bot_check.md",
+      "done": true
+    },
+    {
+      "time": "15:00",
+      "text": "演出扫描（`8bcc7f7b7545`）：15:05:15 完成，`music.md` 已追加 `#",
+      "done": true
+    },
+    {
+      "time": "17:45",
+      "text": "INDEX收录（`bb69fdcce5f8`）：17:46:37 完成，`INDEX.md` 已收录",
+      "done": true
+    },
+    {
+      "time": "18:30",
+      "text": "傍晚备料（`ee25a356b2e9`）：18:31:27 完成，`share_later.md` ",
+      "done": true
+    },
+    {
+      "time": "19:30",
+      "text": "本复盘（`749d6b1e9159`）：19:30 已触发执行，核对后追加本小节并手动勾掉本项（不调",
+      "done": true
+    },
+    {
+      "time": "20:30",
+      "text": "周二轻分享（`0092959c6c16`）：未到点（`once at 2026-12-15 20:3",
+      "done": false
+    },
+    {
+      "time": "21:00",
+      "text": "晚间日记（`04df627d79e4`）：未到点（`once at 2026-12-15 21:00",
       "done": false
     }
   ],
