@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "18:31",
   "weather": {
     "main": "22°C Partly Cloudy ",
     "sub": "今日 14~22°C，湿度 60%，体感 21°C"
@@ -43,7 +43,7 @@
     {
       "time": "18:30",
       "text": "傍晚轻阅读与备选整理：读今天 09:30/10:30 笔记与 `share_later.md`，把本",
-      "done": false
+      "done": true
     },
     {
       "time": "19:30",
