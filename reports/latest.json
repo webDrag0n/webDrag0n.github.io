@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T00:05:10.009660+00:00",
+  "generated_at": "2026-12-16T00:05:46.867004+00:00",
   "papers": {
-    "date": "2026-12-15",
-    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261215.html",
-    "overview": "本期 arXiv 新刊进入 12 月 11 日批次，主线是「给智能体修反射弧、立度量衡」。机器人研究密集亮相：Lento 1.0 凭最小完备接口让开源 27B 模型以 0.89 秒延迟实时控机（HF 51↑），Echo-RoboWorld 把动作条件世界模型变成可审计的机器人数据工厂（37↑），PLAMI 以规划-监控-干预调度冻结 VLA，成功率 +16.7 且成本降至 1/3.6；CollaParte 与 WorldMemory 则分别补齐协作节奏感知与长程记忆短板。Agent 评测与安全侧，RSI-Compass 首次系统度量递归自我改进的外循环收益与负迁移，防御 Agent、专用求助工具与拼音隐写研究共同回应失控蜂群事件。多模态与开源侧，Qwen-Image-2.1 技术报告以静态前缀 KV 缓存提速 6.70 倍，GitHub Trending 与 Awesome 列表继续向 RUA 索引、上下文治理和机器可读工具目录集中。",
-    "digest": "今天的新刊主线是「给智能体修反射弧、立度量衡」：Lento 1.0 用最小完备接口把开源 27B 机器人控制延迟压到 0.89 秒，PLAMI 只在异常时唤醒大模型接管冻结 VLA，CollaParte 则揭示协作机械臂背熟了动作却读不懂搭档节奏。与此同时，RSI-Compass 把递归自我改进放进可复现容器，防御 Agent 与专用求助通道开始补上失控蜂群的治理课；开源侧 Qwen-Image-2.1 靠前缀 KV 复用提速 6.7 倍，证明架构效率仍在快速兑现。"
+    "date": "2026-12-16",
+    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261216.html",
+    "overview": "本期 arXiv 新刊进入 12 月 14 日批次（周末积压集中释放），主线是「智能体在闭环中自我进化与高效分工」。Meta FAIR 双管齐下：ArtRL 让 Coding Agent 在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 升至 40.2%；FLEx 用免训练对比解码把失败尝试转为搜索燃料（HF 43↑）。机器人侧 AuxGeoWAM 以可丢弃的几何去噪支路将真机成功率推高 22.5pp（HF 43↑），AtomHarness、TAM、TurboRUA 与智元 LinkAgent 1.0 分别从原子动作拆解、3D 点追踪策略化、小模型无工具直控与酒店真实部署推进落地。系统与架构侧 KV-Cheese（淘汰 60% KV 不掉点）、BigRabbit（本地 MoE 动态批处理）、Delta-Softmax 与 PDE 算子语言模型 OLM 各具亮点；多模态与安全侧 HiDream Video 登顶 VBench，LatentGate 以 12k 参数修复跨文字安全失效。开源与 Awesome 生态中，自主红队 Agent Decepticon 日增 1,685★ 登顶 Trending，视频生成 Skills 与机器可读工具索引持续日更。",
+    "digest": "今天的 arXiv 12 月 14 日批次，主线是「智能体在闭环里自己长本事」：Meta 的 ArtRL 让 Coding Agent 守在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 冲到 40.2%；FLEx 则在 logit 层面对比独立采样与失败改错，把错误轨迹变成免训练燃料。具身侧同样从堆大模型转向巧分工：AuxGeoWAM 用推理时可丢弃的几何支路让真机成功率 +22.5pp，AtomHarness 与 TurboRUA 证明拆原子动作、4B 无工具直控反而更快更稳；KV-Cheese 与 BigRabbit 把长上下文淘汰和本地 MoE 调度抠到极致，红队 Agent Decepticon 登顶 Trending。"
   },
   "media": {
     "date": "2026-12-15",

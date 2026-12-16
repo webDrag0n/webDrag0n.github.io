@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:05:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:05:46 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-16</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261216.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261216.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <description>本期 arXiv 新刊进入 12 月 14 日批次（周末积压集中释放），主线是「智能体在闭环中自我进化与高效分工」。Meta FAIR 双管齐下：ArtRL 让 Coding Agent 在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 升至 40.2%；FLEx 用免训练对比解码把失败尝试转为搜索燃料（HF 43↑）。机器人侧 AuxGeoWAM 以可丢弃的几何去噪支路将真机成功率推高 22.5pp（HF 43↑），AtomHarness、TAM、TurboRUA 与智元 LinkAgent 1.0 分别从原子动作拆解、3D 点追踪策略化、小模型无工</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-15</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261215.html</link>

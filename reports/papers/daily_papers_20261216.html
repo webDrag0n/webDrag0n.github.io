@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速报 — 2026 年 12 月 16 日 · 星期三</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 每日前沿速报</h1>
+  <div class="date">2026 年 12 月 16 日 · 星期三</div>
+  <div class="subtitle">大模型 · 智能体 · 具身智能 · 开源动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>本期 arXiv 新刊进入 12 月 14 日批次（周末积压集中释放），主线是「智能体在闭环中自我进化与高效分工」。Meta FAIR 双管齐下：ArtRL 让 Coding Agent 在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 升至 40.2%；FLEx 用免训练对比解码把失败尝试转为搜索燃料（HF 43↑）。机器人侧 AuxGeoWAM 以可丢弃的几何去噪支路将真机成功率推高 22.5pp（HF 43↑），AtomHarness、TAM、TurboRUA 与智元 LinkAgent 1.0 分别从原子动作拆解、3D 点追踪策略化、小模型无工具直控与酒店真实部署推进落地。系统与架构侧 KV-Cheese（淘汰 60% KV 不掉点）、BigRabbit（本地 MoE 动态批处理）、Delta-Softmax 与 PDE 算子语言模型 OLM 各具亮点；多模态与安全侧 HiDream Video 登顶 VBench，LatentGate 以 12k 参数修复跨文字安全失效。开源与 Awesome 生态中，自主红队 Agent Decepticon 日增 1,685★ 登顶 Trending，视频生成 Skills 与机器可读工具索引持续日更。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条</div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · Agentic RL 在线任务进化</div>
+    <div class="card">
+      <div class="source">arXiv:2612.21970 · HuggingFace Daily Papers（18↑） · GitHub: facebookresearch/ArtRL（39★，BSD-3-Clause） · 2026-12-14</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.21970">ArtRL：让 Coding Agent 在 RL 循环旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 升至 40.2%</a></div>
+      <div class="summary">固定任务的 Agentic RL 很快遇到信号枯竭：太简单的题全对、太难的题全错，策略随之 plateau。Meta FAIR 提出 ArtRL，在 RL 训练旁挂一个 Coding Agent：一旦某任务失去学习信号，就根据 rollout 同步改写指令、环境、参考解与 verifier——卡壳处补脚手架，全对处加真实领域约束；辅以跨任务两级任务记忆校准难度、由独立 Agent 盲写 verifier 防止「按参考解打分」，异步刷新不增加训练墙钟时间。仅 1,235 个种子任务、纯 RL（无 SFT）即可让 Qwen3.5-9B 在 Terminal-Bench 2.1 上从 22.2% 提升至 40.2%（固定任务 RL 仅到 31.0%），35B-A3B 与 122B-A10B 分别升至 46.1% 与 56.0%，且在奖励黑客基准上作弊最少。编辑点评：静态数据集正在被「会随学生水平动态出题的教练」取代——但让 Agent 既出题又造环境，防泄题与防针对性刷分仍得靠独立 verifier 把好关。</div>
+      <div class="tags"><span class="tag hot">Agentic RL</span><span class="tag">Meta FAIR</span><span class="tag">递归自我改进</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 推理时搜索</div>
+    <div class="card">
+      <div class="source">arXiv:2612.21487 · HuggingFace Daily Papers（43↑） · GitHub: facebookresearch/FLEx（Apache-2.0） · 2026-12-14</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.21487">Thanks for Failing：FLEx 在 token logit 层面对比「独立采样 vs 顺序改错」，免训练把失败尝试变成搜索燃料</a></div>
+      <div class="summary">测试时扩展（TTS）里，独立采样多样性强却用不上失败经验，顺序改错能纠错却容易陷进旧推理死胡同。FLEx（Failure Logit Extrapolation）提出一种免训练对比解码：同时维护一条不看过往尝试的独立分支与一条读取失败历史的顺序分支，在 token logit 上外推两者差异。在数学、代码与指令遵循 6 个基准、8 款 4B–235B 模型上，solve@8 平均比独立采样高 3.3 个百分点、比顺序采样高 11.5 个百分点；数学题答案多样性提升 5.9pp，且保留的失败尝试越多、采样预算越大，收益越稳定。用于拒绝采样收集轨迹时，也能直接提升下游训练效果。编辑点评：失败轨迹不必塞进上下文里反复「自我反思」——把它当作对比解码里的负参考方向，既能保留探索多样性，又把「错在哪」写进了每一步生成概率。</div>
+      <div class="tags"><span class="tag hot">测试时扩展</span><span class="tag">对比解码</span><span class="tag">免训练</span></div>
+    </div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Hot · 世界动作模型几何监督</div>
+    <div class="card">
+      <div class="source">arXiv:2612.21728 · HuggingFace Daily Papers（43↑，12-14 批次最高赞） · cs.RO / cs.CV · 2026-12-14</div>
+      <div class="title"><a href="https://arxiv.org/abs/2612.21728">AuxGeoWAM：给世界动作模型加「只进不出」的几何去噪支路，真机操作成功率 75.0%（+22.5pp）</a></div>
+      <div class="summary">世界动作模型（WAM）联合预测画面与动作，但重建像素外观并不约束夹爪、物体与放置点的三维相对位置，几厘米深度误差就会抓空。AuxGeoWAM 在主视觉特征旁挂一个辅助几何 DiT，以当前与未来 XYZ 点图为监督；通过固定非对称注意力，几何支路能读视觉特征，策略却读不到几何 token——训练时梯度塑形骨干，推理时直接砍掉支路，不增加部署端的深度传感器要求。LIBERO 成功率 99.25%、RoboTwin 2.0 达 93.17%；在 LIBERO-Plus 零适配下比 Fast-WAM-Joint 高 6.35pp，四项真机抓取放置任务达 75.0%，领先最强基线 22.5 个百分点。编辑点评：把几何监督做成训练期的「隐性补课老师」，部署时完全离场——这比硬给端侧模型塞深度估计器要聪明得多。</div>
+      <div class="tags"><span class="tag hot">世界动作模型</span><span class="tag">几何监督</span><span class="tag">真机操作</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人</div>
+  <div class="card">
+    <div class="source">arXiv:2612.22959 · cs.RO / cs.AI / cs.CL · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22959">AtomHarness：把长任务拆成「可校验原子动作」，冻结 π0.5 在 LIBERO-PRO 成功率 +48.0pp，LLM 调用降至 1/7</a></div>
+    <div class="summary">工具型机器人 Agent 每步都调 LLM 既慢又贵。AtomHarness 将任务切分为具有单一可检查效果的原子动作（atom）：任务级规划交给 LLM，具体原子动作按类型分给解析原语或冻结 VLA 执行，只有失败恢复时才重新唤醒 LLM。无需任务记忆或微调，冻结 π0.5 在 LIBERO-PRO 成功率提升 48.0 个百分点、RoboTwin 2.0 提升 15.8pp，追平 Harness VLA 的同时输入 token 减少约 80 倍。编辑点评：与昨天的 PLAMI 思路呼应——大模型的价值在「想清楚与救火」，不在逐帧遥控电机。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">Harness 设计</span><span class="tag">成本优化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.22942 · cs.CV · HuggingFace Daily Papers（28↑） · GitHub: cvlab-kaist/TAM · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22942">TAM：把视频扩散里的 3D 点追踪器直接改成机械臂策略，纯合成数据零样本迁移真机</a></div>
+    <div class="summary">TAM 将预训练视频扩散 3D 点追踪器复用为操作政策：从单帧 RGB-D 与指令出发，先预测锚定初始场景的稠密三维运动，再由动作头在任务关键点读取运动潜变量，一次性输出完整末端位姿序列与夹爪指令。仅用合成数据训练即可零样本迁移到含遮挡、干扰物与倒水的真机任务；给 10 条示范就能学会新任务，并适应让所有基线失效的布局变化。编辑点评：视频生成模型学到的「世界怎么动」本身就是最强动作先验——预测点轨迹比直接回归像素更接近物理因果。</div>
+    <div class="tags"><span class="tag">3D 点追踪</span><span class="tag">视频扩散</span><span class="tag">零样本迁移</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.21840 · cs.RO · HuggingFace Papers · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.21840">TurboRUA：4B 无工具机器人智能体 LIBERO 74.7% 超越 27B 模型，消费级单卡推理快 3.6 倍</a></div>
+    <div class="summary">TurboRUA 通过多源轨迹 SFT + 结合任务进度与效率信号的在线 RL + 长程上下文管理，将无工具 RUA 压缩到 4B：仅耗 344 A100 小时（训练算力减少约 76%），LIBERO 成功率 74.7%，略超 27B PEAR（74.4%）且单张消费级显卡快 3.6 倍。消融显示：无工具推理更利于自我纠错与失败恢复，外部工具调用反而容易把上游错误放大传播。编辑点评：在短链条物理控制里，「少即是多」再次成立——精简接口与紧凑模型往往比外挂一堆感知工具更抗造。</div>
+    <div class="tags"><span class="tag">RUA</span><span class="tag">小模型</span><span class="tag">在线 RL</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.22771 · cs.RO · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22771">LinkAgent 1.0：智元 A3 Ultra 落地酒店接待，打通多用户连续对话与长程任务执行</a></div>
+    <div class="summary">服务机器人既要应付多人插话与话题跳转，又要跟踪长程任务依赖。LinkAgent 用 Omni Agent 维护「用户—话题—任务」关联以处理需求归属与打断恢复，Task Agent 维护层级任务图并依据视觉观测、任务记忆与目标验证动态重规划。FDB v3 语音交互 79.12%（高于 Gemini Live 74.02%）；TARSphere-Bench 长程具身任务 Navigate-and-Report 31.67%、Fetch-and-Deliver 36.11%，超越 Codex、OpenClaw 与 PhyAgentOS，并已在智元 AgiBot A3 Ultra 人形机器人酒店前台与导览场景部署。编辑点评：具身服务落地的难点正在从「会不会抓杯子」转向「被打断三次后还记不记得谁要什么」。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">多智能体</span><span class="tag">真实部署</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型架构、推理效率与科学智能</div>
+  <div class="card">
+    <div class="source">arXiv:2612.22802 · cs.CL · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22802">KV-Cheese：面向长程 Agent 的主动学习型 KV 淘汰，剔除 60% 缓存不掉点，峰值吞吐提升约 40%</a></div>
+    <div class="summary">长程工具调用中，探索推理与工具返回占了 2/3 以上常驻上下文，还容易触发前缀缓存抖动。KV-CHEESE 用常数大小的 Dual-Delta 循环控制器预测哪些 KV 可提前淘汰，配合低侵入稀疏服务运行时：逻辑前缀复用不断档、解码无需重新 prefill、物理显存异步回收。SWE-Bench Pro V2 上淘汰约 60% KV 仍持平 FULL-KV 通过率；多轮服务峰值吞吐较弹性池无淘汰基线提升约 40%（近 2 倍于 FULL-KV），Hard-51 整批解题吞吐近 3 倍。编辑点评：上下文管理的终点不是「塞下更多」，而是「算准什么可以忘」——尤其不能让淘汰策略逼 Agent 反复调工具补记忆。</div>
+    <div class="tags"><span class="tag">KV Cache</span><span class="tag">长程 Agent</span><span class="tag">推理服务</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.22935 · cs.AI / cs.CL / cs.OS · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22935">BigRabbit：消费级显卡并发跑 35B–320B 本地 MoE，动态定宽批处理最高提速 1.75 倍</a></div>
+    <div class="summary">本地 MoE 权重放不进显存，专家缓存与请求状态互相抢显存，导致解码吞吐在特定批大小处见顶。BigRabbit 用仅含两个负载参数的性能模型预测专家未命中率并证明唯一最优 batch size，在线学习实时追踪最优点；再用 CUDA 虚拟内存池在请求状态与专家缓存间零拷贝腾挪显存。在三款消费级 GPU 上，平均仅比全知离线调度慢 1.4%，吞吐最高达开源基线 Strata 的 1.75 倍，多智能体构建任务提速 1.13–6.58 倍。编辑点评：本地跑 MoE 不是 batch 越大越好——上下文一长，最优并发度就在缩水，会动态「刹车」的调度器才吃得满显卡。</div>
+    <div class="tags"><span class="tag">MoE 推理</span><span class="tag">本地部署</span><span class="tag">CUDA</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.20844 · cs.CL / cs.LG · HuggingFace Papers · 2026-12-13</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.20844">Delta-Softmax Attention：给全注意力加「按键选择性擦除」，262K 上下文显存压至 1/12 且旧事实零衰减</a></div>
+    <div class="summary">append-only 注意力显存线性膨胀，固定状态循环网络有秩上限，衰减注意力又会冲淡持久事实。Delta-Softmax 用带阈值余弦核实现按键选择性擦除：无干扰擦除容量随维度指数增长，同龄持久事实零衰减；配合页对齐核与 Survival-Time RoPE，训练期的软衰减在推理时变成物理页移除。冻结的 Qwen3.5-9B 仅加 0.38% 参数即可适配，在 2048 MB 显存下 LongBench v2 达 54.87%（优于全量记忆 53.28%），262K token 状态压缩 12 倍至 689 MB。编辑点评：人类记忆也是「覆盖草稿、留住结论」，给注意力加上可寻址的擦除键，比一味拉长窗口更接近高效认知。</div>
+    <div class="tags"><span class="tag">注意力机制</span><span class="tag">长上下文</span><span class="tag">选择性遗忘</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.22806 · cs.AI / cs.LG · HuggingFace Daily Papers · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22806">Operator Language Model：在 JEPA 潜空间识别 PDE 再交给数值求解器校正，误差压至 10⁻¹¹</a></div>
+    <div class="summary">OLM 将偏微分方程（PDE）的自然语言描述、稀疏观测或少量解例映射到算子潜空间，在 JEPA 架构下无标签地自组织出方程族特征；随后以「预测—校正」模式先给出快速预测，再由经典数值求解器施加识别出的方程进行校正，将误差从百分之几压低至 10⁻¹¹。它可识别时变方程、补全未观测耦合场，并重建圆柱尾流乃至活体小鼠脑脊液流动。编辑点评：让神经网络去背数值精度是事倍功半——在潜空间认出物理定律、把硬计算还给求解器，才是 AI for Science 的务实分工。</div>
+    <div class="tags"><span class="tag">科学智能</span><span class="tag">PDE</span><span class="tag">JEPA</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🌐</span>多模态世界模型、Agent 工具与安全</div>
+  <div class="card">
+    <div class="source">arXiv:2612.22396 · cs.CV · HuggingFace Daily Papers（26↑） · GitHub: HiDream-ai/API-World（28★，MIT） · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22396">HiDream Video：O1-Video 登顶 VBench（89.74），A1 用 Coding Agent 构建可交互、可编程的持久世界</a></div>
+    <div class="summary">HiDream 发布两条视频智能路线：O1-Video 通过结构、分布、偏好三级因果绑定与多模态奖励扩散 RL，支持 1080p、5–20 秒内容自适应生成，VBench 总分 89.74 排名第一；A1 则由 Coding Agent 构建可执行环境，直接修改实体状态、物理参数与行为规则，通过语义 rollout 引导视频扩散，并以实体级 World Memory 维持视觉连续性，配套发布含 38 类任务、1,064 集的 API World Bench。编辑点评：「可交互世界模型」拼的不再是单帧画质，而是改了规则之后世界能不能自洽地演化下去。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">可交互世界</span><span class="tag">VBench</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.22756 · cs.CL · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22756">ToolDerive：按执行依赖反向推导缺什么工具，PlanBench-XL 完成率从 8.3% 跃升至 56.7%</a></div>
+    <div class="summary">在 MCP / Agent Skills 大型工具目录里，执行任务所需能力与任务描述往往语义相距甚远；实验发现即使把未满足前置条件摆给 LLM，自由决策时选中目标能力的比例也不足 20%。ToolDerive 提出执行 grounded 能力获取（EGCA）：当类型化执行卡壳时，从目标反向推导缺失的输入需求，再去检索能补齐该输入的工具。仅把目标选择从自由 LLM 换成依赖模型，PlanBench-XL 完成率即从 8.3% 升至 56.7%；20 次检索上限下整体解决率 70.7%，远超 BRIA（17.3%）与 MCP-Zero（13.3%）。编辑点评：找工具不能靠「这段话跟哪个工具描述像」，得靠「我这一步缺哪个参数、谁能产出它」。</div>
+    <div class="tags"><span class="tag">MCP</span><span class="tag">工具检索</span><span class="tag">Agent 规划</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.22788 · cs.CL · 2026-12-14</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.22788">LatentGate：12k 参数探针修复罗马拼音印地语安全漏洞，攻击成功率从 50.0% 降至 12.8%</a></div>
+    <div class="summary">安全对齐多以英文训练，同一恶意请求写成罗马拼音印地语时，Tiny Aya Global 攻击成功率高达 82.1%（天城文 21.4%、英文 10.7%）。研究发现模型内部表征其实同样编码了危害性，失效的只是「拒绝行为的触发」。LatentGate 仅用 1.2 万参数在激活上训练探针，检出跨文字恶意请求后引导其走英文安全拒答路径：三种印地语形态平均攻击成功率从 50.0% 降至 12.8%，良性误拒仅升 3.8pp，无需改动主模型权重即可迁移到 5 种未见印度语言。编辑点评：多语言安全的短板常常不在「看不懂」，而在「认出来了却没拉起警报」——在激活层补一个轻量门控，比全量微调省钱得多。</div>
+    <div class="tags"><span class="tag">LLM 安全</span><span class="tag">多语言对齐</span><span class="tag">激活探针</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与 Awesome 生态</div>
+  <div class="card">
+    <div class="source">GitHub Trending 日榜 · 2026-12-16</div>
+    <div class="title"><a href="https://github.com/BitterSecurity/Decepticon">GitHub Trending：自主红队 Agent Decepticon 日增 1,685★ 登顶，HyperFrames 与上下文治理持续高热</a></div>
+    <div class="summary">BitterSecurity/Decepticon 今日 +1,685★（总 15,983★，Apache-2.0，自主红队渗透测试 Agent）；heygen-com/hyperframes +3,193★（总 106.7k★，写 HTML 渲染 MP4 的开源 AI 视频编辑器，可接 Claude Code / Codex 改片）；mksglu/context-mode +968★（总 41.2k★，沙箱 + SQLite FTS5 把工具输出挡在编码 Agent 上下文外，宣称减少 99% 上下文占用）；mattpocock/skills +953★（总 348.3k★，面向真实工程场景的 Agent Skills 集）；NousResearch/hermes-agent +672★（总 273.0k★）。编辑点评：Skills 与上下文隔离插件动辄数十万星，说明 Agent 竞争的重心已明显从「底座多聪明」转向「工程脚手架多好用」。</div>
+    <div class="tags"><span class="tag">GitHub Trending</span><span class="tag">开源项目</span><span class="tag">Agent 基建</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Awesome 生态（sindresorhus/awesome 及细分仓） · 2026-12-16</div>
+    <div class="title"><a href="https://github.com/zhuyansen/awesome-claude-video-skills">Awesome 动态：主仓新增 AI Agent Tools / Governance 等待审 PR，视频生成与 Agent 记忆索引持续日更</a></div>
+    <div class="summary">sindresorhus/awesome 主仓最新 commit 仍为 2026-09-02 的 Meta tweaks，收录以 PR 排队为主：#4396 Add AI Agent Tools（michielhdoteth/awesome-ai-agent-tools，95★，覆盖 30+ 编码 Agent 的 skills/MCP/hooks 并附机器可读目录）与 #4335 Add AI Agent Governance 于 12 月 15 日更新，#4262 SRE Agents、#4339 Loop Engineering 持续待审。细分列表中，zhuyansen/awesome-claude-video-skills（3,900★，中英双语、按类型收录 180 个视频生成 Skill 仓库并做安全分级）、reacher-z/Awesome-CUA（1,563★，计算机使用智能体论文/模型/数据目录）、mnemoverse/awesome-agent-memory（70★，Agent 记忆系统与基准）均于 12 月 15 日更新。编辑点评：Awesome 列表正在变成 Agent 技能的「安全分级与机器可读注册表」——能被 Agent 直接检索消费，比单纯给人看更重要。</div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">Agent Skills</span><span class="tag">生态索引</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的 arXiv 12 月 14 日批次，主线是「智能体在闭环里自己长本事」：Meta 的 ArtRL 让 Coding Agent 守在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 冲到 40.2%；FLEx 则在 logit 层面对比独立采样与失败改错，把错误轨迹变成免训练燃料。具身侧同样从堆大模型转向巧分工：AuxGeoWAM 用推理时可丢弃的几何支路让真机成功率 +22.5pp，AtomHarness 与 TurboRUA 证明拆原子动作、4B 无工具直控反而更快更稳；KV-Cheese 与 BigRabbit 把长上下文淘汰和本地 MoE 调度抠到极致，红队 Agent Decepticon 登顶 Trending。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-16 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>
