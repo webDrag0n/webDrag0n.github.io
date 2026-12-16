@@ -1,8 +1,8 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:30",
   "weather": {
-    "main": "17°C Light rain shower",
-    "sub": "今日 15~18°C，湿度 79%，体感 15°C"
+    "main": "15°C Patchy rain nearby",
+    "sub": "今日 15~18°C，湿度 82%，体感 14°C"
   },
   "todos": [
     {
@@ -13,7 +13,7 @@
     {
       "time": "20:30",
       "text": "周三晚间轻分享：先读 `xiaoqing_life/diary/2026-12-16.md`、`di",
-      "done": false
+      "done": true
     },
     {
       "time": "09:00",
