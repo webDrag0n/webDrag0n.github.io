@@ -1,5 +1,5 @@
 {
-  "updated_at": "14:32",
+  "updated_at": "15:04",
   "weather": {
     "main": "17°C Patchy rain nearby",
     "sub": "今日 15~18°C，湿度 74%，体感 16°C"
@@ -38,7 +38,7 @@
     {
       "time": "15:00",
       "text": "演出更新：扫描 12/16–12/23 广深 livehouse 新官宣与票务变动（重点 12/18",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
