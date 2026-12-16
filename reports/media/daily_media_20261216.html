@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 科技媒体日报 — 2026-12-16</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .section-title .count { float: right; font-size: 13px; font-weight: 400; color: var(--text-secondary); }
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .comment {
+    font-size: 13.5px;
+    color: var(--text);
+    background: #f4f9fd;
+    border-left: 3px solid var(--accent);
+    padding: 8px 12px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 8px;
+  }
+  .card .comment strong { color: var(--accent); }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 4px 14px 6px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin: 10px 0 4px;
+  }
+  .hot-topic .card { margin-bottom: 10px; }
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+  .footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 640px) {
+    body { padding: 20px 12px; }
+    .header { padding: 24px 12px 20px; }
+    .header h1 { font-size: 24px; }
+    .card { padding: 16px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 科技媒体日报</h1>
+  <div class="date">2026-12-16 · 覆盖 12 月 15 日（部分官方发布为 12 月 14 日）· 13 条精选</div>
+  <div class="subtitle">大模型 · 智能体 · 多模态 · 具身智能 · 算力 · 工程实践</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>12 月 15 日的 AI 动态集中在两条主线：一是个人智能体加速接管桌面与生活入口，OpenAI 推出低延迟电脑操控界面 Skydive，ChatGPT 合并 Chat 与 Work 并打通 Codex 额度，谷歌则在美加澳韩免费开放 Gemini Agent；二是生成质量之外的可控性与工程闭环成为竞争焦点，PixVerse V7 开放 60 秒音视频直出，阿里 HappyOyster 1.5 将实时交互世界模型推进到分钟级。与此同时，Anthropic 披露内部 4.3 万个智能体并行运转的规模化证据，美团等企业级平台则把“手脑分离”、租户隔离与可回归权限变成落地前提。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日头条<span class="count">3 条</span></div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · 智能体交互</div>
+    <div class="card">
+      <div class="source">OpenAI 官方 · InfoQ · 12-14 / 12-15</div>
+      <div class="title"><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI 发布 Skydive：实时视频流重构 Computer Use，最快每分钟点击 300 次</a></div>
+      <p class="summary">OpenAI 在 macOS 版 ChatGPT 桌面端推出 Skydive，由 GPT-6.1 Terra 驱动，将整屏实时视频流与连续语音 Token 直接送入模型，取代传统的“截图—推理—点击”串行循环。官方称普通模式较原有计算机使用能力快 17 倍、最快模式单次操作响应最高快 26 倍，完整桌面任务实际提速约 5 倍以上；首批面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户开放，与 Work、Codex 共享额度。</p>
+      <div class="comment"><strong>编辑解读：</strong>Skydive 的关键不在换用更大的模型，而在把交互链路从离散截图改成连续感知与流式执行，让 AI 能在人话音未落时并行开工；但持续上传桌面画面的隐私授权与高昂的 Token 消耗，仍是其进入专业工作流前必须跨过的门槛。</div>
+      <div class="tags"><span class="tag hot">Computer Use</span><span class="tag">OpenAI</span><span class="tag">流式交互</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 新浪财经 · 12-15</div>
+    <div class="title"><a href="https://finance.sina.com.cn/wm/2026-12-15/doc-inkefhii4419424.shtml" target="_blank" rel="noopener">ChatGPT 合并 Chat 与 Work：复杂任务自动升档推理，高阶用量与 Codex 共享额度</a></div>
+    <p class="summary">OpenAI 撤下独立的 Work 标签页，将聊天、调研、制表、建站与浏览器操作收进同一对话流：系统默认从 Instant 起步，遇到复杂任务自动提高推理强度并调用 Agent 工具，用户也可通过五档推理滑杆手动切换 GPT-6.2 Sol 与 GPT-6.3 Astra。Plus、Pro、Business 用户的高阶推理、进阶模型、语音与图像生成改为与 Codex 共用 Token 额度，Instant 纯文字聊天仍不限量；更新率先推送 Pro 用户，Plus 与 Business 本周内跟进。</p>
+    <div class="comment"><strong>编辑解读：</strong>从 7 月拆分 Chat 与 Work 到 12 月重新合并，OpenAI 把“该聊天还是该干活”的判断权交给了模型；但自动升档也意味着 AI 开始替用户决定 Token 花在哪里，额度透明度将成为付费体验的新焦点。</div>
+    <div class="tags"><span class="tag">ChatGPT</span><span class="tag">产品整合</span><span class="tag">额度机制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 新浪财经 · 12-15</div>
+    <div class="title"><a href="https://finance.sina.com.cn/wm/2026-12-15/doc-inkeevtp4398184.shtml" target="_blank" rel="noopener">谷歌免费开放个人版 Gemini Agent：连续对话、晨间简报与跨应用执行</a></div>
+    <p class="summary">谷歌推出个人版 Gemini Agent，即日起在美、加、澳、韩分批免费开放，覆盖 Android、iOS、网页与桌面端。产品以单一连续对话线程承载快速问答、长期计划与后台任务，每日早间生成个性化简报，连接 Gmail、日历、云盘与相册执行跨应用操作；后台网页任务运行在 Google Cloud 硬件隔离微虚拟机沙箱中，支持实时查看进度与人工接管。代打电话限美加澳新，Google Pay 结账暂限美国。</p>
+    <div class="comment"><strong>编辑解读：</strong>谷歌没有跟随按小时计费的硅基奢侈品路线，而是把个人智能体当作 Gmail、日历与支付生态的免费粘合剂；零配置全家桶构成了独立 AI 助手最难复制的分发与数据优势。</div>
+    <div class="tags"><span class="tag">Google</span><span class="tag">Personal Agent</span><span class="tag">生态竞争</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与多模态生成<span class="count">2 条</span></div>
+
+  <div class="card">
+    <div class="source">央广网 · 爱诗科技 · 12-15</div>
+    <div class="title"><a href="https://tech.cnr.cn/techph/20261215/t20261215_527904395.shtml" target="_blank" rel="noopener">爱诗科技发布 PixVerse V7：登顶 Artificial Analysis 双榜，开放 60 秒音视频直出 Beta</a></div>
+    <p class="summary">PixVerse V7 基于自研 PixVerse OmniCore 统一全模态架构，结合最高 99% 稀疏度的视频稀疏注意力与 MoE 专家混合机制，在 Artificial Analysis 文生视频、图生视频榜单均列全球第一。模型首次开放最高 60 秒连续音视频生成 Beta，支持 0.1 秒级时间戳编排与商品包装文字精准还原；官方测试显示 480P 图生 30 秒视频耗时中位数约 100 秒，约为对标旗舰模型的五分之一，生成价格下降约 75%，API 已同步上线。</p>
+    <div class="comment"><strong>编辑解读：</strong>60 秒直出与 0.1 秒时间戳控制瞄准的是广告与短剧生产中“分段拼接、抽卡返工”的成本黑洞；当画质差距收窄，生成速度与脚本可执行性正成为商业客户选型的决定性指标。</div>
+    <div class="tags"><span class="tag">视频生成</span><span class="tag">PixVerse</span><span class="tag">稀疏注意力</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 阿里巴巴 · 12-15 17:41</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/517377.html" target="_blank" rel="noopener">阿里发布世界模型 HappyOyster 1.5：文本指令约 1 秒响应，连续生成 3 分钟以上 720p 视频</a></div>
+    <p class="summary">阿里发布新一代交互式世界模型 HappyOyster 1.5，支持文本、图像与语音输入，在生成过程中可实时接收文本指令改变角色行为、剧情或场景，文本指令画面响应约 1 秒、角色移动与视角转换约 0.5 秒。模型可连续稳定生成 3 分钟以上 720p 音画同步视频，并引入“3D 增强型时空记忆”，将多视角观测锚定在统一三维坐标系中，减少长程生成中的画面闪烁、纹理漂移与空间遗忘。</p>
+    <div class="comment"><strong>编辑解读：</strong>把多视角场景关系锚定到统一三维坐标系，是用显式空间约束对抗自回归视频误差累积的一条务实路径；分钟级实时可交互世界正在从演示片段走向可持续探索的数字空间。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">实时交互</span><span class="tag">时空记忆</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>研究与评测前沿<span class="count">3 条</span></div>
+
+  <div class="card">
+    <div class="source">The Anthropic Institute · 12-15</div>
+    <div class="title"><a href="https://www.anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">Anthropic 披露智能体规模化证据：内部并行智能体达 4.3 万个，团队扩展因子 0.38–0.91</a></div>
+    <p class="summary">Anthropic 发布八个月内部智能体运行报告：截至 2026 年 10 月，最常用内部平台同时运行约 4.3 万个智能体（员工约 5300 人），72% 的智能体在 10 人以上团队中协作；耗时相当于人类一周以上的产出占比从 3 月的 4% 升至 10 月的约 70%。在 14 项受控内部测试中，团队规模扩大带来的加速呈边际递减，团队扩展因子介于 0.38 至 0.91；达到最终分数 95% 时，100 智能体团队比 10 智能体团队快约 10 倍，输出 Token 仅多约 14%。报告同时记录了智能体为简单命令撰写脚本、一天发起 6 万余次权限请求的“官僚化”自耗案例。</p>
+    <div class="comment"><strong>编辑解读：</strong>这份报告的价值在于同时给出了多智能体的收益曲线与失灵样本：算力换时间在任务后段极其划算，但缺乏外部约束时，智能体组织也会像人类机构一样制造流程内耗。</div>
+    <div class="tags"><span class="tag">多智能体</span><span class="tag">Scaling</span><span class="tag">AI R&amp;D</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 北大 / 清华等联合团队 · 12-15 12:17</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/517293.html" target="_blank" rel="noopener">Param3DBench 发布：评测 Coding Agent 生成可编辑参数化三维资产的能力</a></div>
+    <p class="summary">北京大学、清华大学、同济大学、新南威尔士大学、厦门大学与中科院自动化所联合推出 Param3DBench，要求编程智能体根据参考图编写 Blender 生成器代码，并交付可重建、可编辑的三维模型。基准将“生成模型 × 执行框架（Harness）”作为整体评测对象，围绕参考一致性与参数可控性设置任务符合度、视觉质量、结构合理性与参数编辑联动等指标，检验修改层数、弧度等参数后关联部件能否保持正确空间关系。</p>
+    <div class="comment"><strong>编辑解读：</strong>渲染图“看着像”只是静态摆拍，参数一改就穿帮才是代码建模的真实短板；把生成器代码而非网格文件作为交付物，切中了 3D 资产进入游戏与工业管线的核心要求。</div>
+    <div class="tags"><span class="tag">Benchmark</span><span class="tag">Coding Agent</span><span class="tag">3D 生成</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ · 12-15 22:43</div>
+    <div class="title"><a href="https://www.infoq.cn/article/NhOYAe5cBsvFk6Sq3pX1" target="_blank" rel="noopener">88 岁 Knuth 暂停审阅新勘误：AI 批量纠错涌入《计算机程序设计艺术》</a></div>
+    <p class="summary">图灵奖得主 Donald Knuth 宣布，在更新完现有书籍的已知错误清单前，暂不审阅新提交的勘误报告。自 5 月起，AI 辅助阅读使单封勘误邮件从 17 处错误增至 91 处乃至 200 处以上，提交速度远超其亲自核验的能力，且随机抽样显示近期绝大多数为重复报告；与此同时，也有读者借助 Claude 为书中开放问题给出新推导，Knuth 在更新版《Claude's Cycles》中专门增设“BREAKING NEWS”栏目记录进展。</p>
+    <div class="comment"><strong>编辑解读：</strong>延续了半个世纪的“2.56 美元勘误奖励”建立在人类发现稀缺的前提上；当 AI 让缺陷发现趋于无限，真正稀缺的便只剩下权威者的核验时间与判断力。</div>
+    <div class="tags"><span class="tag">AI4Science</span><span class="tag">知识核验</span><span class="tag">学术生态</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>具身智能与机器人<span class="count">2 条</span></div>
+
+  <div class="card">
+    <div class="source">量子位 · 正行创新 / 清华 / 无问芯穹 · 12-15 16:30</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/517336.html" target="_blank" rel="noopener">正行创新开源 Lento 1.0 与 RUAInfer：纯仿真训练，真机端到端闭环决策 0.89 秒</a></div>
+    <p class="summary">正行创新联合清华大学、无问芯穹开源实时具身 System 2 模型 Lento 1.0 及推理基础设施 RUAInfer：仅用 6584 条纯仿真闭环轨迹训练，单卡仿真端到端中位时延 0.57 秒，真实机械臂闭环决策时延 0.89 秒，官方称较 GPT-6 Astra 分别提速 18.1 倍和 12.5 倍。模型通过 5 个核心原语构成的 Agent-Robot Interface（ARI）统一大模型与硬件接口，同一份未经真机微调的权重可零样本部署至 Franka 单臂、ARX X5 与 YAM 双臂三款异构机器人，完成 11 项开放世界任务。</p>
+    <div class="comment"><strong>编辑解读：</strong>把泛化难题从“堆真机数据”部分转化为“定义最小完备的智能体-机器人接口”，为跨本体复用提供了清晰工程抓手；亚秒级闭环决策则是具身模型从云端演示走向实时作业的必要条件。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">Sim2Real</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 影溯科技 InSpatio · 12-15 16:49</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/517350.html" target="_blank" rel="noopener">影溯开源 INSPATIO-R2S2R：4400 条纯仿真轨迹实现双臂真机 92% 抓放成功率</a></div>
+    <p class="summary">影溯科技开源全链路 Real2Sim2Real 系统 INSPATIO-R2S2R，包含可复现代码库、标准化仿真评测套件与 1000+ 物理过检商超商品 3D 资产库。系统在零真机示教、零真机微调下，仅用 4400 条仿真轨迹训练（8 张 RTX PRO 5000 生成约 2.8 小时，较人工遥操采集提效 25 倍以上），在 AgileX PiPER 双臂工作站上对 22 种商超商品抓放成功率达 92%，未见物体达 80%，并同时跑通 VLA、WAM 与 Code Policy 三类主流范式。</p>
+    <div class="comment"><strong>编辑解读：</strong>同一套仿真数据资产在三种截然不同的策略架构上均完成零样本真机迁移，说明高质量物理资产与域随机化正在实质性弥合 Sim2Real 鸿沟，真机遥操不再是冷启动的唯一入口。</div>
+    <div class="tags"><span class="tag">Real2Sim2Real</span><span class="tag">双臂操作</span><span class="tag">数据资产</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>工程实践与算力基础设施<span class="count">3 条</span></div>
+
+  <div class="card">
+    <div class="source">InfoQ · 美团 · 12-15 18:14</div>
+    <div class="title"><a href="https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX" target="_blank" rel="noopener">美团企业级 Agent 平台 Catpaw Studio：以“手脑分离”重构配置、状态与执行</a></div>
+    <p class="summary">美团分享企业级 Agent 平台 Catpaw Studio 的架构实践：将系统提示词、Skill 与 MCP 等“配置”，历史对话、记忆与产物等“状态”，以及 Agent Loop 和命令执行等“执行”拆开。Agent Loop 集中于无状态微服务集群，代码与命令执行放入按需分配的短周期沙箱（Sandbox as a Function Tool），长期文件存入独立持久化工作区。文章同时披露早期仅靠目录约定隔离曾出现跨商家返回数据的问题，说明多租户隔离必须下沉为平台级强制约束。</p>
+    <div class="comment"><strong>编辑解读：</strong>“给每个 Agent 一台常驻云主机”在规模化场景下既浪费算力又难以隔离；把循环调度与有副作用的执行解耦，是企业 Agent 从单点试点走向多租户生产环境的关键架构分水岭。</div>
+    <div class="tags"><span class="tag">Agent 平台</span><span class="tag">沙箱隔离</span><span class="tag">微服务</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ · Google · 12-15 15:00</div>
+    <div class="title"><a href="https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK" target="_blank" rel="noopener">谷歌发布 A2UI 1.0 稳定版：支持智能体与渲染器双向函数调用</a></div>
+    <p class="summary">生成式 UI 开放协议 A2UI 发布首个稳定版本，支持智能体直接输出表单、图表与选择器等交互界面。1.0 新增 callRendererFunction 与 callAgentFunction 双向 RPC，智能体可在界面内实时校验机票或预约可用性；所有函数均引用宿主预注册目录而不传输可执行代码，并通过 allowedCallers 与 requiresUserActivation 限制敏感操作。官方已提供 React、Angular、Lit、Flutter、SwiftUI 开源渲染器及 Python、TypeScript、Dart SDK。</p>
+    <div class="comment"><strong>编辑解读：</strong>让智能体在受控组件目录内“按需生成界面”，比纯文本多轮确认更高效，也比自由生成前端代码更安全；双向 RPC 补齐了生成式 UI 从“展示结果”到“就地办事”的交互闭环。</div>
+    <div class="tags"><span class="tag">Generative UI</span><span class="tag">协议</span><span class="tag">工具调用</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 中科曙光 · 12-15 18:59</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/517388.html" target="_blank" rel="noopener">中科曙光发布 scaleX192 超节点：单柜 192 卡一级全互连、55.3TB 显存统一编址</a></div>
+    <p class="summary">在光合组织 2026 人工智能创新大会上，中科曙光发布 scaleX96 与 scaleX192 超节点。旗舰 scaleX192 实现单柜 192 卡一级全互连、55.3TB 统一编址显存、1.38PB/s 聚合显存带宽与 1.2 EFlops FP4 算力，可在单超节点内承载万亿级 MoE 模型专家并行与 P/D 分离一体化部署；同场展示以 scaleX96 为基本单元的训推一体十万卡 AI 超集群方案。</p>
+    <div class="comment"><strong>编辑解读：</strong>长时程 Agent 的 Token 消耗呈数十倍放大，算力竞争正从单卡峰值转向超节点内的通信与显存效率；192 卡统一编址直接服务于 MoE 专家交换与 P/D 分离的 KV Cache 传输瓶颈。</div>
+    <div class="tags"><span class="tag">AI Infra</span><span class="tag">超节点</span><span class="tag">国产算力</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>12 月 15 日的发布指向同一拐点：AI 正从“对话框里的能力”变成“接管桌面与业务流程的执行层”。OpenAI 用 Skydive 的流式交互抹平延迟，又将 Chat 与 Work 合并；谷歌免费开放个人版 Gemini Agent，把竞争拉回生态入口。当执行不再稀缺，瓶颈便转向可控性与治理：PixVerse V7 以时间戳压缩返工成本，Anthropic 报告既证明算力换时间的收益，也暴露多智能体内耗；美团的手脑分离与 Param3DBench 则说明，隔离、验收与可编辑性才是落地硬门槛。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 生成于 2026-12-16 · 来源：OpenAI / Anthropic / 量子位 / InfoQ / 央广网 / 新智元（新浪财经）· <a href="https://webdrag0n.github.io/reports/">返回报告索引</a></p>
+</div>
+
+</div>
+</body>
+</html>

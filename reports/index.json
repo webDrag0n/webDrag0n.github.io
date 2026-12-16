@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-16T00:05:46.858454+00:00",
+  "generated_at": "2026-12-16T01:04:25.464056+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -802,8 +802,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 128,
+      "count": 129,
       "items": [
+        {
+          "date": "2026-12-16",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261216.html",
+          "overview": "12 月 15 日的 AI 动态集中在两条主线：一是个人智能体加速接管桌面与生活入口，OpenAI 推出低延迟电脑操控界面 Skydive，ChatGPT 合并 Chat 与 Work 并打通 Codex 额度，谷歌则在美加澳韩免费开放 Gemini Agent；二是生成质量之外的可控性与工程闭环成为竞争焦点，PixVerse V7 开放 60 秒音视频直出，阿里 HappyOyster 1.5 将实时交互世界模型推进到分钟级。与此同时，Anthropic 披露内部 4.3 万个智能体并行运转的规模化证据，美团等企业级平台则把“手脑分离”、租户隔离与可回归权限变成落地前提。",
+          "digest": "12 月 15 日的发布指向同一拐点：AI 正从“对话框里的能力”变成“接管桌面与业务流程的执行层”。OpenAI 用 Skydive 的流式交互抹平延迟，又将 Chat 与 Work 合并；谷歌免费开放个人版 Gemini Agent，把竞争拉回生态入口。当执行不再稀缺，瓶颈便转向可控性与治理：PixVerse V7 以时间戳压缩返工成本，Anthropic 报告既证明算力换时间的收益，也暴露多智能体内耗；美团的手脑分离与 Param3DBench 则说明，隔离、验收与可编辑性才是落地硬门槛。"
+        },
         {
           "date": "2026-12-15",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261215.html",
