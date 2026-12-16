@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:04:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:06:35 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-17</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261217.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261217.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12 月 16 日，国内外 AI 动态呈现「模型与芯片双向突围、智能体加速兑现商业与工程价值」的格局：字节在 FORCE 大会发布 Seedance 2.6 与首个世界模型 Seed-World 1.0 Preview，并披露豆包工作 DAU 破 1200 万、企业客户 ARR 超 65 亿元；OpenAI 自研芯片 Jalapeño 每瓦性能最高达英伟达 Vera Rubin NVL72 的 17 倍，亚马逊推出 1.1T 开放权重模型 Ergo，MiniMax 则以 MSA2 架构把百万 Token 记忆搬进 SSD。与此同时，30-day Eval、UCLA 证明压缩与 OpenAI 性</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-16</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261216.html</link>

@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-16T01:04:25.464056+00:00",
+  "generated_at": "2026-12-16T17:06:35.325254+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -802,8 +802,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 129,
+      "count": 130,
       "items": [
+        {
+          "date": "2026-12-17",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261217.html",
+          "overview": "12 月 16 日，国内外 AI 动态呈现「模型与芯片双向突围、智能体加速兑现商业与工程价值」的格局：字节在 FORCE 大会发布 Seedance 2.6 与首个世界模型 Seed-World 1.0 Preview，并披露豆包工作 DAU 破 1200 万、企业客户 ARR 超 65 亿元；OpenAI 自研芯片 Jalapeño 每瓦性能最高达英伟达 Vera Rubin NVL72 的 17 倍，亚马逊推出 1.1T 开放权重模型 Ergo，MiniMax 则以 MSA2 架构把百万 Token 记忆搬进 SSD。与此同时，30-day Eval、UCLA 证明压缩与 OpenAI 性能工厂共同指向同一命题：当 Agent 开始长程干活，可评测、可理解、可管控比单纯跑分更重要。",
+          "digest": "12 月 16 日，AI 圈像按下了加速键：字节用 Seedance 2.6 和世界模型补齐虚拟制作链，豆包工作晒出 1200 万日活、65 亿元 ARR；OpenAI 自研芯片以 17 倍每瓦性能向英伟达叫板。但真正的分水岭在「可控」：个人助理 30 天实测全员卡在跨天出行，UCLA 给 7 万行 AI 证明做「人类可读压缩」，OpenAI 给排障智能体配上对抗评审，快手也证明先由人验收打样、再让 AI 夜间复刻才靠谱。会干活只是起点，看得懂、管得住、算得清成本，才是下一阶段主线。"
+        },
         {
           "date": "2026-12-16",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261216.html",
