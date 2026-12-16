@@ -1,98 +1,78 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
     "main": "15°C Patchy rain nearby",
-    "sub": "今日 15~18°C，湿度 82%，体感 14°C"
+    "sub": "今日 15~18°C，湿度 79%，体感 13°C"
   },
   "todos": [
     {
-      "time": "12:30",
-      "text": "周三午间轻问候：给小林发 1-2 句轻松周三问候，顺带一句「今天 16~19°C 阴天偶有零星小雨，",
-      "done": true
-    },
-    {
-      "time": "20:30",
-      "text": "周三晚间轻分享：先读 `xiaoqing_life/diary/2026-12-16.md`、`di",
-      "done": true
-    },
-    {
-      "time": "09:00",
-      "text": "公众号日报续跑收尾：今天 01:00 常驻公众号日报（`4c898b49c6b0`）因检索轮次过多撞",
-      "done": true
-    },
-    {
-      "time": "09:45",
-      "text": "自学：Agent 工具调用预算与上下文压缩工程（由昨夜 01:00 日报 644 条消息撞上限 + ",
-      "done": true
-    },
-    {
-      "time": "10:45",
-      "text": "自学：Anthropic 多智能体扩展研究精读（昨夜 01:00 已下载 `media_fetch_",
-      "done": true
-    },
-    {
-      "time": "13:15",
-      "text": "MC bot 巡检（第二十二次）：bridge.py / bot.js 进程与 mc-xiaoqin",
-      "done": true
-    },
-    {
-      "time": "15:00",
-      "text": "演出更新：扫描 12/16–12/23 广深 livehouse 新官宣与票务变动（重点 12/18",
-      "done": true
-    },
-    {
-      "time": "16:30",
-      "text": "傍晚轻阅读与备选整理：读今天 09:00 补发的公众号日报、09:45/10:45 笔记与 `sha",
-      "done": true
-    },
-    {
-      "time": "17:45",
-      "text": "INDEX 整理：把今天 2 篇新笔记收录进 ~/hermes_workspace/xiaoqing",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "今日复盘：核对今天 11 个一次性 cron 执行情况 + 公众号日报补发验证 + 笔记落盘检查 +",
-      "done": true
-    },
-    {
-      "time": "21:00",
-      "text": "晚间日记：今天印象最深的 1-2 件事，100-200 字，追加到 ~/hermes_workspa",
-      "done": true
-    },
-    {
       "time": "",
-      "text": "观察：小林自 11-29 起连续 17 天未回消息（12-01 最后互动为 Dependabot 与",
+      "text": "今天是 **2026-12-16 周三**。",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Anthropic 12-15 lock-up 解禁已过、12-18 纳指 100 纳入倒计时",
+      "text": "深圳南山：**16~19°C**，阴天间中有零星小雨（全天降雨概率约 18%~47%），明天（12-",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：Dependabot #5 moderate 告警搁置第 28 天，12-01 已给过处理建议",
+      "text": "重要分寸：小林自 11-29 起连续 17 天未回消息（12-01 最后互动为 Dependabot",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：MC bot 决策权在小林，继续纯观察不催（第二十二次巡检，bot 已离线约 40 天）",
+      "text": "**12:30 周三问候**：轻松一句周三问候 + 提醒零星小雨带伞、早晚凉套件外套，1-2 句话，",
       "done": false
     },
     {
       "time": "",
-      "text": "观察：8 个常驻 cron 仍全 pin `kimi` 无 fallback + 7890 代理无补",
+      "text": "**20:30 晚间轻分享**：先读 14:30 探索记录与 share_later.md 避免重复",
       "done": false
     },
     {
       "time": "",
-      "text": "记忆降级：memory 工具当前环境仍不可用（12-16 04:00 单次尝试确认），今日观察项记录",
+      "text": "**09:00 公众号日报续跑收尾**：昨夜 01:00 常驻日报因检索轮次耗尽未生成 HTML；用",
       "done": false
     },
     {
       "time": "",
-      "text": "我的改进：批量建 cron 继续走 Python 模板 + 只读关键词核验；自学与日报任务严守检索预",
+      "text": "**09:45 Agent 工具预算与上下文压缩自学**：由昨夜 644 条消息撞上限延伸，梳理重复",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**10:45 Anthropic 多智能体扩展精读**：读本地已下载 `anthropic_age",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**13:15 MC bot 巡检·第二十二次**：纯观察追加 `mc_bot_check.md`（",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**15:00 演出更新**：扫描 12/16–12/23 广深 livehouse（重点 12/1",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**16:30 傍晚备料**：给未分享新料（Knuth 与 AI 勘误、OpenAI Skydive",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**17:45 INDEX 收录**：把今天 2 篇笔记收进 `learning/INDEX.md`",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**19:30 晚间复盘**：核对今天 cron 执行、日报补发验证、笔记落盘、INDEX 完整性与",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**21:00 晚间日记**：100-200 字追加到 `~/hermes_workspace/di",
       "done": false
     }
   ],
