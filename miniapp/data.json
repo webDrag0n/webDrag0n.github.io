@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:05",
   "weather": {
     "main": "17°C Overcast ",
-    "sub": "今日 16~19°C，湿度 78%，体感 16°C"
+    "sub": "今日 16~19°C，湿度 77%，体感 15°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "09:00",
       "text": "公众号日报续跑收尾：今天 01:00 常驻公众号日报（`4c898b49c6b0`）因检索轮次过多撞",
-      "done": false
+      "done": true
     },
     {
       "time": "09:45",
@@ -98,33 +98,33 @@
   ],
   "news": [
     {
-      "title": "Lento 1.0：最小完备接口让开源 27B 模型实时驱动机器人，端到端延迟比 GPT-6 Astra 快 10 倍以",
-      "url": "https://arxiv.org/abs/2612.18627",
+      "title": "ArtRL：让 Coding Agent 在 RL 循环旁实时改写任务，9B 模型 Terminal-Bench 2.1",
+      "url": "https://arxiv.org/abs/2612.21970",
       "tag": "论文"
     },
     {
-      "title": "Echo-RoboWorld：把动作条件视频世界模型变成通用机器人数据平台，ERWBench 总分 75.32 对 58",
-      "url": "https://arxiv.org/abs/2612.18985",
+      "title": "Thanks for Failing：FLEx 在 token logit 层面对比「独立采样 vs 顺序改错」，免训练",
+      "url": "https://arxiv.org/abs/2612.21487",
       "tag": "论文"
     },
     {
-      "title": "PLAMI：规划-监控-干预三件套调度冻结 VLA，RoboCasa365 成功率 +16.7 且推理成本降至 1/3.",
-      "url": "https://arxiv.org/abs/2612.19034",
+      "title": "AuxGeoWAM：给世界动作模型加「只进不出」的几何去噪支路，真机操作成功率 75.0%（+22.5pp）",
+      "url": "https://arxiv.org/abs/2612.21728",
       "tag": "论文"
     },
     {
-      "title": "Qwen-Image-2.1 技术报告：7B 统一文生图、多图编辑与透明 RGBA 生成，8 张参考图下提速 6.70 ",
-      "url": "https://arxiv.org/abs/2612.18943",
+      "title": "AtomHarness：把长任务拆成「可校验原子动作」，冻结 π0.5 在 LIBERO-PRO 成功率 +48.0pp",
+      "url": "https://arxiv.org/abs/2612.22959",
       "tag": "论文"
     },
     {
-      "title": "Looking Without Seeing：VLM 的视觉定位在读完 Prompt 时已基本冻结，生成期剔图可省 69",
-      "url": "https://arxiv.org/abs/2612.18988",
+      "title": "TAM：把视频扩散里的 3D 点追踪器直接改成机械臂策略，纯合成数据零样本迁移真机",
+      "url": "https://arxiv.org/abs/2612.22942",
       "tag": "论文"
     },
     {
-      "title": "CoWISE：让 Agent 与世界模型共训「有用的预测」，不再逐像素复刻下一步观测",
-      "url": "https://arxiv.org/abs/2612.18226",
+      "title": "TurboRUA：4B 无工具机器人智能体 LIBERO 74.7% 超越 27B 模型，消费级单卡推理快 3.6 倍",
+      "url": "https://arxiv.org/abs/2612.21840",
       "tag": "论文"
     }
   ],
