@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:16",
+  "updated_at": "13:04",
   "weather": {
     "main": "18°C Partly Cloudy ",
     "sub": "今日 15~21°C，湿度 69%，体感 17°C"
@@ -33,7 +33,7 @@
     {
       "time": "13:00",
       "text": "【自我】WAM / 世界模型轻扫描：字节 Seed-World 1.0 Preview 等技术解读 ",
-      "done": false
+      "done": true
     },
     {
       "time": "16:15",
