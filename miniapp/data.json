@@ -1,5 +1,5 @@
 {
-  "updated_at": "11:05",
+  "updated_at": "11:28",
   "weather": {
     "main": "16°C Overcast ",
     "sub": "今日 14~20°C，湿度 76%，体感 14°C"
@@ -23,7 +23,7 @@
     {
       "time": "11:20",
       "text": "【自我】周四午前乐队雷达：刷深广 livehouse / 音乐节 / 巡演新官宣，有硬货记入 `mu",
-      "done": false
+      "done": true
     },
     {
       "time": "12:00",
