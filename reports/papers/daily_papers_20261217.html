@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 每日前沿速报 — 2026 年 12 月 17 日 · 星期四</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .hot-topic .card { margin-bottom: 0; }
+  .card .comment, .hot-topic .comment {
+    font-size: 13px; color: var(--text); margin-top: 8px;
+    padding: 8px 12px; background: #f1f8ff;
+    border-radius: 6px; border-left: 3px solid var(--accent);
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <div class="icon">📡</div>
+  <h1>AI 每日前沿速报</h1>
+  <div class="date">2026 年 12 月 17 日 · 星期四</div>
+  <div class="subtitle">大模型 · 智能体 · 具身智能 · 开源动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>本期 arXiv 进入 12 月 15 日公告批次，主线是「给自进化与具身系统装上可靠的监控、评估与记忆」。上海 AI Lab 开源 Sage Evolve，以黑盒动态观测双循环让 35B MoE 持续自进化；浙大等提出 More Agents, More Echo，揭示多智能体越加越笨的回声陷阱，用 8 字节指纹反向信道把准确率从 30% 拉回 93.8%；CertMem 与 LoopDelta N-gram 分别用「确定答案」和自回归复述解决 Agent 长期记忆冲突与前向写入检索。机器人侧 Physical Intelligence 发布动作原生 π1（近 7 分钟长程任务），学术侧 Glancer（34.5 FPS 在线裁判）、HWM-0（10 万小时统一世界模型）、AMiND（KV 记忆直控）与 ExTra（免力传感器接触操作）密集落地；开源侧 OpenAI Codex 插件仓库、Theta 权重基础模型与自托管 AI 健康检查列表成为今日焦点。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日焦点</div>
+<div class="hot-topic">
+  <div class="label">HuggingFace 日榜 · 35 upvotes · InternLM 开源</div>
+  <div class="card">
+    <div class="source">arXiv:2612.24800 · cs.CL / cs.LG · HuggingFace Daily Papers · GitHub: InternLM/Sage-Evolve（Apache-2.0） · 2026-12-15</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.24800">Sage Evolve：黑盒动态观测驱动的自进化后训练框架，35B MoE 实现 RULER 128K 97.8</a></div>
+    <div class="summary">自进化后训练的难点不在训练执行，而在评估能否持续暴露真实能力缺口——固定公开基准很快饱和，还会诱发过拟合与评分标准投机。上海 AI Lab 的 Sage Evolve 1.0 采用双循环架构：Sage Atlas 评估环独立于训练反馈演化，将静态测试集升级为动态题库与能力矩阵，并用黑盒隔离、因果一致性检查与版本化归档防止数据泄漏；执行环通过实验树记忆、严格数据门禁与跨轮技能蒸馏，自动跑通「诊断—规划—数据构建—训练—评估」。在 35B MoE（3B 激活）上，Sage-Evolve-35B-A3B 超越多代基线，RULER 128K 达 97.8、MRCR v2 256K 达 95.8、IFBench 达 84.2。框架已开源，支持 verl / XTuner / slime 等 5 种训练后端与 Claude / Codex 等 4 种 Agent Harness。<div class="comment">编辑点评：自进化系统最大的敌人是「自己给自己出题自己答」——把评估环做成与训练完全隔离的黑盒，才让自我提升不再是左右互搏。</div></div>
+    <div class="tags"><span class="tag hot">自进化后训练</span><span class="tag">黑盒动态评估</span><span class="tag">InternLM 开源</span></div>
+  </div>
+</div>
+
+<div class="hot-topic">
+  <div class="label">Hot · 多智能体「隐藏档案」陷阱与去回声修复</div>
+  <div class="card">
+    <div class="source">arXiv:2612.24280 · cs.MA / cs.CL · HuggingFace Daily Papers · GitHub: EonHao/AgentEcho（MIT） · 2026-12-15</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.24280">More Agents, More Echo：多智能体为何忽略只有一人知道的关键事实？8 字节指纹反向信道破解群体回声</a></div>
+    <div class="summary">当支持正确答案的关键事实分散在不同智能体手里、而大家共享的事实指向错误选项时，LLM 多智能体会盲从共享信息，且智能体越多错得越离谱——这正是社会心理学中的「隐藏档案陷阱」。研究将其归因于系统自造的「回声」：智能体反复转述别人已经知道的事，每加一个智能体就让共享事实多获得一票权重。作者提出免训练的反向信道（back-channel）：各智能体广播 8 字节事实指纹，只转发接收方缺失的信息，即插即用于文本或潜在通信协议。在 HiddenBench 上，Gemma 准确率从 30.0% 升至 93.8%，Qwen3.6-Plus 从 20.7% 升至 96.6%，且 token 消耗更少；17 个 Gemma 智能体扩展时准确率仍保持 91% 以上，而默认机制跌至 10.2%。<div class="comment">编辑点评：群体讨论的价值在于互补盲区，而非把共识喊得更响——让每条事实只到达决策端一次，是比堆更多 Agent 更有效的集体智慧。</div></div>
+    <div class="tags"><span class="tag hot">多智能体协作</span><span class="tag">信息去重</span><span class="tag">群体决策</span></div>
+  </div>
+</div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>Agent 记忆与运行时优化</div>
+<div class="card">
+  <div class="source">arXiv:2612.24625 · cs.CL / cs.AI · HuggingFace Daily Papers（9↑） · GitHub: EonHao/CertMem（MIT） · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24625">CertMem：把不一致数据库「确定答案」引入 Agent 长期记忆，证据不全时敢于说「无法确定」</a></div>
+  <div class="summary">现有 Agent 记忆默认事实冲突必有唯一胜者，常用新版本覆盖旧版本或由模型现场裁决；一旦证据只有偏序关系（如深夜补录、未核实报告、无日期陈述）或事实间存在依赖变更，记忆就会自信地给出无依据答案。CertMem 将每次会话提取的信息存为带键约束、依赖规则与删除操作的版本，按来源与有效时间建立偏序优先级，仅当某个值在记忆的所有优选修复（preferred repair）中均成立时才返回，否则明确报告未确定及原因。在 3 个基准、2 种 Agent 框架与 3 款骨干模型上，CertMem 在依赖变更与删除场景大幅减少错误回答，标准冲突场景追平最强基线，且每问读取 token 比全上下文少数倍。<div class="comment">编辑点评：长期记忆最危险的不是遗忘，而是把不确定的线索拼成笃定的谎言——借用数据库修复理论给记忆加上「存疑」状态，是可靠 Agent 的必修课。</div></div>
+  <div class="tags"><span class="tag">Agent 记忆</span><span class="tag">不一致数据库</span><span class="tag">可靠性</span></div>
+</div>
+
+<div class="card">
+  <div class="source">arXiv:2612.24932 · cs.LG / cs.CL · HuggingFace Daily Papers（5↑） · GitHub: af-74413592/looped-delta-ngram · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24932">LoopDelta N-gram：冻结骨干权重，用自回归「复述」当地址检索前向写入的稀疏 N-gram 记忆</a></div>
+  <div class="summary">Delta N-gram 已证明语言模型可以仅靠前向传播把新事实写入稀疏 N-gram 表，但换种问法就难以读出。LoopDelta N-gram 将自回归生成本身用作记忆地址：冻结骨干把证据编码为 128-token 块，在频率缩放的径向上限与预算约束下写入归一化 1-3-gram 行；问答时上下文无需携带证据，模型先「复述—再作答」，通过生成的复述激活写入时的记忆行。无需更新主干权重即可持续写入事实，并在记忆问答任务上显著优于上下文学习与参数编辑方案。<div class="comment">编辑点评：把「怎么问」变成记忆索引的一部分，等于让模型用自己的语言习惯给新知识编目——不改权重也能拥有可擦写的长期记忆。</div></div>
+  <div class="tags"><span class="tag">N-gram 记忆</span><span class="tag">参数冻结</span><span class="tag">持续学习</span></div>
+</div>
+
+<div class="card">
+  <div class="source">arXiv:2612.25069 · cs.AI / cs.CL · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.25069">AnchorOpt：面向 Agent Harness 的结构化运行时优化，把工具调用与错误恢复拆解为可组合局部控制器</a></div>
+  <div class="summary">Agent Harness 掌管工具调用、持久状态修改与错误恢复等关键运行时决策，但介入位置、观测信号与策略相互耦合，局部改动会通过下游轨迹互相干扰。AnchorOpt 将耦合的运行时控制分解为固定 Agent 循环内的可解局部决策：先从残余失败反向定位关键决策点，在可用信号下搜索局部策略，卡壳时扩展信号表征；随后顺序安装已验证控制器，并以动态演进中的下游任务价值重新评估候选。在 BFCL Agent Memory 与 AppWorld 上跨宿主模型稳定提升，且能与 GEPA 等全局提示词优化叠加获得额外收益。<div class="comment">编辑点评：优化 Agent 不能只盯着系统提示词——把运行时拆成带显式触发语义的小控制器逐个拧紧，才是工程上可维护的调优路径。</div></div>
+  <div class="tags"><span class="tag">Agent Harness</span><span class="tag">运行时优化</span><span class="tag">工具调用</span></div>
+</div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>具身智能研究</div>
+<div class="card">
+  <div class="source">arXiv:2612.24607 · cs.RO / cs.CV · GitHub: Jackie-Li-0228/Glancer（MIT，权重与 50K 失败数据集） · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24607">Glancer：4B 高频在线裁判统一「做完没」与「出错没」，单卡 29ms（34.5 FPS）护航闭环具身 Agent</a></div>
+  <div class="summary">闭环具身 Agent 在执行中必须高频回答两个问题：当前子任务完成了吗？有没有出岔子？频繁调用前沿 VLM 大脑耗时数秒甚至数分钟，无法应对动态场景。Glancer 是策略无关的 4B 在线裁判，通过流式推理加速在单 GPU 上实现 29.0ms/次（34.5 FPS）检查。训练数据融合 11 个机器人与第一视角来源的 280 万条子任务完成查询、超 5 万条带时间标注的失败事件及配对成功轨迹。在分布内与未见机器人/任务上均大幅超越前沿决策 API 与专用奖励模型，零样本迁移真机且误报更少，在 Code-as-Policy 故障恢复与实时动态操作中带来显著提升。<div class="comment">编辑点评：大模型负责慢思考、小裁判负责快盯梢——高频视觉监控正是弥合「秒级规划」与「毫秒级物理世界」之间断层的关键拼图。</div></div>
+  <div class="tags"><span class="tag">在线裁判</span><span class="tag">故障检测</span><span class="tag">闭环控制</span></div>
+</div>
+
+<div class="card">
+  <div class="source">arXiv:2612.24933 · cs.RO · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24933">HWM-0：10 万小时人类/机器人/仿真经验训练统一世界模型，单检查点通吃五大机器人基准</a></div>
+  <div class="summary">通用机器人需要从超越机器人示范的多样世界经验中学习。HWM-0（Horizon World Model）将具身理解、世界预测与动作预测整合进同一模型，联合建模任务语义、视觉动态与共享任务空间动作，从超过 10 万小时的人类、机器人与仿真经验中学习。单一检查点无需针对基准后训练即可在五个机器人基准上取得领先表现；扩展第一视角经验可同时改善动作预测与闭环执行，真机实验展示了通用操作、灵巧适应与 Agent 引导执行能力。<div class="comment">编辑点评：把人类视频、仿真与真机示范压进同一个「理解—预测—行动」模型，验证了世界模型作为机器人通用底座的数据扩展路线。</div></div>
+  <div class="tags"><span class="tag">统一世界模型</span><span class="tag">数据扩展</span><span class="tag">通用机器人</span></div>
+</div>
+
+<div class="card">
+  <div class="source">arXiv:2612.24836 · cs.RO / cs.CV · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24836">AMiND：让推理 Agent 直接读写世界动作模型的原生 KV 缓存，记忆依赖操作成功率突破 92%</a></div>
+  <div class="summary">在记忆依赖操作中，后续步骤需要的信息早已离开视野；Agent 仅靠文字或框选指令难以让 WAM 恢复物体早先的精确位姿。AMiND 提出 Agent 化 KV 记忆控制：VLM 维护文本形式的长期任务状态并验证步骤成败，在每个动作块前将工作记忆直接写入 WAM 动作专家关注的原生 Key/Value 缓存——包括文本编码的进度 KV、历史关键帧 KV 与当前帧区域标记。动作专家像读取当前观测一样读取这份工作记忆，在 RMBench 与 RoboTwin-MeM 上平均成功率分别达 95.8% 与 92.1%。<div class="comment">编辑点评：与其让 Agent 站在模型外面喊话，不如直接往注意力缓存里递小抄——把高层推理与底层预测接进同一条表征总线。</div></div>
+  <div class="tags"><span class="tag">KV 记忆控制</span><span class="tag">世界动作模型</span><span class="tag">记忆操作</span></div>
+</div>
+
+<div class="card">
+  <div class="source">arXiv:2612.24864 · cs.RO · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24864">ExTra：无需力传感器教 VLA 做接触密集操作，利用指令与到达位置残差将真机成功率从 40% 提至 85%</a></div>
+  <div class="summary">插入、按压等接触密集任务不仅要知道往哪动，还要知道用多大劲，通常需要额外力/力矩或触觉传感器。ExTra 指出「力已经藏在示范里」：柔顺机械臂按压时，指令位置与实际到达位置存在微小接触偏移。该方法用到达位置训练 VLA 预测运动，再由轻量残差模块根据关节运动与电机出力估算外部关节力矩、预测接触偏移。无需力传感器、少量示范且不改动 VLA 架构，在四项真机接触任务上将 π0.5 成功率从 40% 提升至 85%，并可跨柔顺控制器迁移。<div class="comment">编辑点评：机器人「没够到」的那几毫米本身就是最诚实的力觉标签——把硬件成本省下来的思路，往往来自对物理细节的重新解读。</div></div>
+  <div class="tags"><span class="tag">接触操作</span><span class="tag">柔顺控制</span><span class="tag">VLA</span></div>
+</div>
+
+<div class="card">
+  <div class="source">arXiv:2612.24777 · cs.RO · 2026-12-15</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.24777">SLAP：视频生成模型后训练改为预测 DINO 语义潜变量，1/50 机器人数据、2 倍速度追平像素级 WAM</a></div>
+  <div class="summary">像素生成适合预训练以学习通用动态先验，却不适合后训练——光照、外观等与控制无关的干扰因素会损害策略鲁棒性。SLAP 将视频生成模型后训练为逆动力学模型：单次前向回归冻结 DINO 编码的未来语义潜变量，动作去噪直接复用其中的中间 KV，推理时彻底省去昂贵的迭代视频去噪。每任务仅 30 条真机示范即超越 π0.5，尤其在分布外扰动下优势明显；在 LIBERO-Plus 上追平 Flex-π (joint)，速度快 2 倍以上，机器人训练数据仅为其 1/50。<div class="comment">编辑点评：预训练看像素、后训练看语义——让模型在部署时忘掉光影细节、只盯物理状态，是视频世界模型走向实用控制的关键一步。</div></div>
+  <div class="tags"><span class="tag">语义潜变量</span><span class="tag">逆动力学</span><span class="tag">高效后训练</span></div>
+</div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>机器人产业动态</div>
+<div class="card">
+  <div class="source">Robot Overflow · Fortune / Physical Intelligence · 2026-12-16</div>
+  <div class="title"><a href="https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/">Physical Intelligence 发布机器人基础模型 π1：动作原生联合预训练，长程任务持续近 7 分钟</a></div>
+  <div class="summary">Physical Intelligence 发布新一代机器人基础模型 π1，核心理解模块约 80 亿参数，将语言、图像、视频与机器人动作联合训练，支持按自然语言细粒度指令完成做菜、卸杂货、整理线束等长序列任务（官方称物理任务持续近 7 分钟，较 π0.7 提升约 10 倍），并能在初次尝试失败时自我纠错。面对 OpenAI 语音电脑操作模型 Skydive 被开发者实时接管机械臂引发的「通用模型是否需要专用机器人模型」讨论，Sergey Levine 强调折叠衣物、工具滑脱恢复等技能依赖带动作标签的物理交互数据与「肌肉记忆」，而非纯语义推理。<div class="comment">编辑点评：π1 与 Skydive 的同期碰撞，把「语义规划能否替代物理经验」摆上了台面——后者的崛起反而印证了带动作数据的基础模型仍是硬门槛。</div></div>
+  <div class="tags"><span class="tag hot">π1 发布</span><span class="tag">机器人基础模型</span><span class="tag">长程操作</span></div>
+</div>
+
+<div class="card">
+  <div class="source">Robot Overflow · Boston Dynamics / 凤凰网科技 / Agility Robotics · 2026-12-15</div>
+  <div class="title"><a href="https://bostondynamics.com/news/boston-dynamics-and-veho-partner-to-bring-advanced-robotics-to-parcel-delivery/">波士顿动力 Spot 联手 Veho 试点包裹末端配送；至简动力发布 24 自由度轮臂平台 iX；Digit 5 定档 CES 2027</a></div>
+  <div class="summary">产业落地多点开花：波士顿动力与 Veho 合作，由 Spot 机器狗承担「从车到门口」的包裹末端配送，已在波士顿社区试点，计划 2027 年初培训司机、晚些时候扩大部署；至简动力发布旗舰级具身轮臂通用平台 iX（24 个主动自由度、七模块力控臂、可选 Thor 算力），首个落地为杭叉超市前置仓分拣，每小时最多 450 件、准确率超 98%；Agility 宣布将于 2027 年 1 月 6 日 CES 首次公开展示 Digit 5 原型机，重申超 3 亿美元订单（客户含 GXO、舍弗勒等）。<div class="comment">编辑点评：机器狗送快递与轮臂进前置仓同时推进，说明具身智能的商业化正按「任务结构化程度」分层兑现，而非苦等通用人形一步到位。</div></div>
+  <div class="tags"><span class="tag">末端配送</span><span class="tag">轮臂机器人</span><span class="tag">商业化落地</span></div>
+</div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与 Awesome 生态</div>
+<div class="card">
+  <div class="source">GitHub Trending / Repo · 2026-12-17（10,069★）</div>
+  <div class="title"><a href="https://github.com/openai/plugins">OpenAI 开源 Codex 插件官方示例库 openai/plugins，统一 .codex-plugin 清单与 Skills / MCP / Hooks 分发</a></div>
+  <div class="summary">OpenAI 官方插件仓库今日 GitHub Trending 日增 620★（总 10,069★），收录 Codex 插件示例与默认 marketplace 配置。每个插件以 `.codex-plugin/plugin.json` 为清单，可组合 skills/、`.mcp.json`、agents/、commands/、hooks.json 与资源文件；亮点示例覆盖 Figma 设计稿转代码、Notion 知识管理、iOS/macOS/Web 应用构建调试、Expo 与 Netlify 部署等。同日 Trending 上 Agent 工具链持续高热：自主红队 Agent BitterSecurity/Decepticon 日增 2,614★（总 17,897★，Apache-2.0），heygen-com/hyperframes +2,118★（HTML 渲染 MP4 的开源 AI 视频编辑器），mattpocock/skills +1,313★。<div class="comment">编辑点评：OpenAI 把插件结构收敛到一份清单加可选能力目录，编码 Agent 的分发形态正从散装提示词走向标准化的「技能+工具+钩子」安装包。</div></div>
+  <div class="tags"><span class="tag hot">Codex Plugins</span><span class="tag">GitHub Trending</span><span class="tag">Agent 分发标准</span></div>
+</div>
+
+<div class="card">
+  <div class="source">HuggingFace Daily Papers / GitHub · 2026-12-15 / 12-17（795★）</div>
+  <div class="title"><a href="https://github.com/weightspacelabs/theta">Theta：在 5 万个开源模型、1700 亿「权重 token」上预训练的神经网络基础模型，直接编码与解码模型权重</a></div>
+  <div class="summary">weightspacelabs/theta（MIT，795★）提出直接学习「神经网络本身」的基础模型：200M / 1B / 3B 三档 Transformer 自编码器，从 Hugging Face 超 320 万个模型中筛选 5 万个开源模型，在 1700 亿权重 token 上无标签预训练。Theta 可将任意网络权重压缩 2 倍到平滑可微的潜空间，再解码回可执行权重；仅凭重构目标即涌现出网络嵌入、重构精炼与潜空间优化能力，且同等算力下扩大模型比增加训练 token 收益更高。论文 2612.25075 同步登上 HuggingFace Daily Papers。<div class="comment">编辑点评：把模型权重当作可压缩、可插值的「语言」来建模，为跨架构检索、权重编辑与自动化模型合并打开了一个全新表征空间。</div></div>
+  <div class="tags"><span class="tag">权重空间模型</span><span class="tag">Transformer 自编码器</span><span class="tag">MIT 开源</span></div>
+</div>
+
+<div class="card">
+  <div class="source">GitHub Awesome 生态（sindresorhus/awesome 及细分仓） · 2026-12-17</div>
+  <div class="title"><a href="https://github.com/glincker/awesome-selfhosted-ai">Awesome 动态：主仓 AI Agent Tools / Governance 等待审，自托管 AI 列表引入每周自动健康检查剔除弃坑项目</a></div>
+  <div class="summary">sindresorhus/awesome 主仓最新 commit 仍为 2026-09-02 的 Meta tweaks，12 月以来无新增 AI list 合并，队列中 #4396（AI Agent Tools，收录 30+ 编码 Agent 的 skills/MCP/hooks 并附机器可读 catalog）与 #4335（AI Agent Governance）持续待审。细分列表方面，glincker/awesome-selfhosted-ai（318★，CC0）于 12 月 16 日更新：按本地 LLM、聊天 UI、Agent、MCP、RAG、语音与图像分类，收录 320 个近 90 天活跃项目（合计 11.1M★），每周自动健康检查并移除死项目（已标记 7 个停维护），附带逐仓 stars/最后 push/license 的 LIVE.md 健康表。<div class="comment">编辑点评：Awesome 列表从人工维护的书签进化为带自动化健康巡检的活目录——在开源项目速生速死的当下，「还在维护」成了比 star 数更稀缺的信号。</div></div>
+  <div class="tags"><span class="tag">Awesome List</span><span class="tag">自托管 AI</span><span class="tag">健康检查</span></div>
+</div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今日研究共同指向一个判断：无论是代码智能体还是实体机器人，系统瓶颈正从「模型能力上限」转向「闭环中的可信观测与记忆」。Sage Evolve 用黑盒动态题库防止自进化过拟合，More Agents, More Echo 用去重反向信道消除共享信息回声，CertMem 借数据库修复理论拒绝在证据偏序时武断作答，Glancer 则以 29 毫秒视觉裁判补齐慢思考与快执行之间的空档。同时，π1、HWM-0 与 SLAP 显示，具身预训练正从像素生成转向动作原生与语义潜变量，以求减少真机数据依赖并保留物理泛化能力。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-17 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>

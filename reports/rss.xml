@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:06:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:05:58 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-17</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261217.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261217.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <description>本期 arXiv 进入 12 月 15 日公告批次，主线是「给自进化与具身系统装上可靠的监控、评估与记忆」。上海 AI Lab 开源 Sage Evolve，以黑盒动态观测双循环让 35B MoE 持续自进化；浙大等提出 More Agents, More Echo，揭示多智能体越加越笨的回声陷阱，用 8 字节指纹反向信道把准确率从 30% 拉回 93.8%；CertMem 与 LoopDelta N-gram 分别用「确定答案」和自回归复述解决 Agent 长期记忆冲突与前向写入检索。机器人侧 Physical Intelligence 发布动作原生 π1（近 7 分钟长程任务），学术侧 G</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-17</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261217.html</link>

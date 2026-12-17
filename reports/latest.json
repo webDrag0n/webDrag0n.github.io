@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T17:06:35.337271+00:00",
+  "generated_at": "2026-12-17T00:05:58.371588+00:00",
   "papers": {
-    "date": "2026-12-16",
-    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261216.html",
-    "overview": "本期 arXiv 新刊进入 12 月 14 日批次（周末积压集中释放），主线是「智能体在闭环中自我进化与高效分工」。Meta FAIR 双管齐下：ArtRL 让 Coding Agent 在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 升至 40.2%；FLEx 用免训练对比解码把失败尝试转为搜索燃料（HF 43↑）。机器人侧 AuxGeoWAM 以可丢弃的几何去噪支路将真机成功率推高 22.5pp（HF 43↑），AtomHarness、TAM、TurboRUA 与智元 LinkAgent 1.0 分别从原子动作拆解、3D 点追踪策略化、小模型无工具直控与酒店真实部署推进落地。系统与架构侧 KV-Cheese（淘汰 60% KV 不掉点）、BigRabbit（本地 MoE 动态批处理）、Delta-Softmax 与 PDE 算子语言模型 OLM 各具亮点；多模态与安全侧 HiDream Video 登顶 VBench，LatentGate 以 12k 参数修复跨文字安全失效。开源与 Awesome 生态中，自主红队 Agent Decepticon 日增 1,685★ 登顶 Trending，视频生成 Skills 与机器可读工具索引持续日更。",
-    "digest": "今天的 arXiv 12 月 14 日批次，主线是「智能体在闭环里自己长本事」：Meta 的 ArtRL 让 Coding Agent 守在 RL 旁实时改写任务，9B 模型 Terminal-Bench 2.1 从 22.2% 冲到 40.2%；FLEx 则在 logit 层面对比独立采样与失败改错，把错误轨迹变成免训练燃料。具身侧同样从堆大模型转向巧分工：AuxGeoWAM 用推理时可丢弃的几何支路让真机成功率 +22.5pp，AtomHarness 与 TurboRUA 证明拆原子动作、4B 无工具直控反而更快更稳；KV-Cheese 与 BigRabbit 把长上下文淘汰和本地 MoE 调度抠到极致，红队 Agent Decepticon 登顶 Trending。"
+    "date": "2026-12-17",
+    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261217.html",
+    "overview": "本期 arXiv 进入 12 月 15 日公告批次，主线是「给自进化与具身系统装上可靠的监控、评估与记忆」。上海 AI Lab 开源 Sage Evolve，以黑盒动态观测双循环让 35B MoE 持续自进化；浙大等提出 More Agents, More Echo，揭示多智能体越加越笨的回声陷阱，用 8 字节指纹反向信道把准确率从 30% 拉回 93.8%；CertMem 与 LoopDelta N-gram 分别用「确定答案」和自回归复述解决 Agent 长期记忆冲突与前向写入检索。机器人侧 Physical Intelligence 发布动作原生 π1（近 7 分钟长程任务），学术侧 Glancer（34.5 FPS 在线裁判）、HWM-0（10 万小时统一世界模型）、AMiND（KV 记忆直控）与 ExTra（免力传感器接触操作）密集落地；开源侧 OpenAI Codex 插件仓库、Theta 权重基础模型与自托管 AI 健康检查列表成为今日焦点。",
+    "digest": "今日研究共同指向一个判断：无论是代码智能体还是实体机器人，系统瓶颈正从「模型能力上限」转向「闭环中的可信观测与记忆」。Sage Evolve 用黑盒动态题库防止自进化过拟合，More Agents, More Echo 用去重反向信道消除共享信息回声，CertMem 借数据库修复理论拒绝在证据偏序时武断作答，Glancer 则以 29 毫秒视觉裁判补齐慢思考与快执行之间的空档。同时，π1、HWM-0 与 SLAP 显示，具身预训练正从像素生成转向动作原生与语义潜变量，以求减少真机数据依赖并保留物理泛化能力。"
   },
   "media": {
     "date": "2026-12-17",
