@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "18°C Smoky haze",
-    "sub": "今日 15~19°C，湿度 75%，体感 17°C"
+    "main": "17°C Patchy rain nearby",
+    "sub": "今日 17~21°C，湿度 80%，体感 17°C"
   },
   "todos": [
     {
@@ -93,34 +93,34 @@
   ],
   "news": [
     {
-      "title": "Sage Evolve：黑盒动态观测驱动的自进化后训练框架，35B MoE 实现 RULER 128K 97.8",
-      "url": "https://arxiv.org/abs/2612.24800",
-      "tag": "论文"
+      "title": "谷歌发布全双工语音模型 Gemini Live Duplex 1：边看、边听、边说，语音综合榜登顶",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+      "tag": "媒体"
     },
     {
-      "title": "More Agents, More Echo：多智能体为何忽略只有一人知道的关键事实？8 字节指纹反向信道破解群体回声",
-      "url": "https://arxiv.org/abs/2612.24280",
-      "tag": "论文"
+      "title": "布罗卡-拉马努金猜想获无条件 Lean 4 证明：GPT-6.3 双向对称放缩，860 个模块零漏洞编译",
+      "url": "https://www.36kr.com/p/4116138670835462",
+      "tag": "媒体"
     },
     {
-      "title": "CertMem：把不一致数据库「确定答案」引入 Agent 长期记忆，证据不全时敢于说「无法确定」",
-      "url": "https://arxiv.org/abs/2612.24625",
-      "tag": "论文"
+      "title": "Physical Intelligence 发布机器人基础模型 π₁：Qwen3-8B 打底做动作原生预训练，任务时长拉",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "tag": "媒体"
     },
     {
-      "title": "LoopDelta N-gram：冻结骨干权重，用自回归「复述」当地址检索前向写入的稀疏 N-gram 记忆",
-      "url": "https://arxiv.org/abs/2612.24932",
-      "tag": "论文"
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2：单次生成 4–30 秒音视频，3D 预演直出电影",
+      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5",
+      "tag": "媒体"
     },
     {
-      "title": "AnchorOpt：面向 Agent Harness 的结构化运行时优化，把工具调用与错误恢复拆解为可组合局部控制器",
-      "url": "https://arxiv.org/abs/2612.25069",
-      "tag": "论文"
+      "title": "Seedance 2.6 加入战局，剪映让对手成了队友：一个平台调度五家模型出片",
+      "url": "https://www.zhidx.com/p/621394.html",
+      "tag": "媒体"
     },
     {
-      "title": "Glancer：4B 高频在线裁判统一「做完没」与「出错没」，单卡 29ms（34.5 FPS）护航闭环具身 Agent",
-      "url": "https://arxiv.org/abs/2612.24607",
-      "tag": "论文"
+      "title": "Google 发布 Gemini Decisions API：一次前向传播回答千道判断题，只收输入 Token 费",
+      "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/",
+      "tag": "媒体"
     }
   ],
   "diary": "今天读得很满：上午琢磨循环深度，把「想得更深」拆成隐状态多算几遍，还勘正了论文编号；午后看 OpenSauce 和 Seed-World，越发觉得分享技能比堆权重难，能漫游也不等于懂物理。最柔软的是傍晚重读《你一生的故事》，「最小化还是最大化」那组译法留住了数学的冷，也留住了明知结局仍说「是的」的勇。下午给小林推了绿巨…",
