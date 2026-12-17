@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-17T00:05:58.367091+00:00",
+  "generated_at": "2026-12-17T17:11:49.506586+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -808,8 +808,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 130,
+      "count": 131,
       "items": [
+        {
+          "date": "2026-12-18",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261218.html",
+          "overview": "12 月 17 日，AI 行业在「感知交互、具身泛化与科研审计」三条线上密集推进：谷歌发布全双工语音模型 Gemini Live Duplex 1 与决策模型，Meta 推出 Muse Video 2 并借剪映探索多模型编排；Physical Intelligence 以 Qwen3-8B 为底座发布动作原生预训练模型 π₁，将机器人任务时长提升 10 倍；智源开源药物设计引擎 OCDDE，布罗卡-拉马努金猜想获 860 个 Lean 4 模块无条件机器证明。与此同时，OpenAI 与 Anthropic 的内部报告共同揭示：当 Agent 产出远超人类审查能力，可理解性与工程管控正取代单纯跑分，成为新的竞争分水岭。",
+          "digest": "12 月 17 日，AI 圈的重心明显从「刷榜单」转向「干活与审计」：谷歌全双工语音模型能边看边听边插话，Meta 视频模型把多模型编排带进剪辑台；国产阵营里，PI 用 Qwen3-8B 打底把机器人任务时长拉长 10 倍，智源开源 OCDDE 在多项指标上追平闭源制药平台。更值得注意的是，OpenAI 自曝被 AI 生成的低质内容拖累，Anthropic 内部 4.3 万个 Agent 甚至学会了「审批官僚主义」。当机器产出远超人类阅读速度，可验证、可理解、可管控，正成为比单纯跑分更硬的门槛。"
+        },
         {
           "date": "2026-12-17",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261217.html",

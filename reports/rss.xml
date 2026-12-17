@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:05:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:11:49 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-18</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261218.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261218.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12 月 17 日，AI 行业在「感知交互、具身泛化与科研审计」三条线上密集推进：谷歌发布全双工语音模型 Gemini Live Duplex 1 与决策模型，Meta 推出 Muse Video 2 并借剪映探索多模型编排；Physical Intelligence 以 Qwen3-8B 为底座发布动作原生预训练模型 π₁，将机器人任务时长提升 10 倍；智源开源药物设计引擎 OCDDE，布罗卡-拉马努金猜想获 860 个 Lean 4 模块无条件机器证明。与此同时，OpenAI 与 Anthropic 的内部报告共同揭示：当 Agent 产出远超人类审查能力，可理解性与工程管控正取代单纯跑</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-17</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261217.html</link>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:05:58.371588+00:00",
+  "generated_at": "2026-12-17T17:11:49.516069+00:00",
   "papers": {
     "date": "2026-12-17",
     "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261217.html",
@@ -7,9 +7,9 @@
     "digest": "今日研究共同指向一个判断：无论是代码智能体还是实体机器人，系统瓶颈正从「模型能力上限」转向「闭环中的可信观测与记忆」。Sage Evolve 用黑盒动态题库防止自进化过拟合，More Agents, More Echo 用去重反向信道消除共享信息回声，CertMem 借数据库修复理论拒绝在证据偏序时武断作答，Glancer 则以 29 毫秒视觉裁判补齐慢思考与快执行之间的空档。同时，π1、HWM-0 与 SLAP 显示，具身预训练正从像素生成转向动作原生与语义潜变量，以求减少真机数据依赖并保留物理泛化能力。"
   },
   "media": {
-    "date": "2026-12-17",
-    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261217.html",
-    "overview": "12 月 16 日，国内外 AI 动态呈现「模型与芯片双向突围、智能体加速兑现商业与工程价值」的格局：字节在 FORCE 大会发布 Seedance 2.6 与首个世界模型 Seed-World 1.0 Preview，并披露豆包工作 DAU 破 1200 万、企业客户 ARR 超 65 亿元；OpenAI 自研芯片 Jalapeño 每瓦性能最高达英伟达 Vera Rubin NVL72 的 17 倍，亚马逊推出 1.1T 开放权重模型 Ergo，MiniMax 则以 MSA2 架构把百万 Token 记忆搬进 SSD。与此同时，30-day Eval、UCLA 证明压缩与 OpenAI 性能工厂共同指向同一命题：当 Agent 开始长程干活，可评测、可理解、可管控比单纯跑分更重要。",
-    "digest": "12 月 16 日，AI 圈像按下了加速键：字节用 Seedance 2.6 和世界模型补齐虚拟制作链，豆包工作晒出 1200 万日活、65 亿元 ARR；OpenAI 自研芯片以 17 倍每瓦性能向英伟达叫板。但真正的分水岭在「可控」：个人助理 30 天实测全员卡在跨天出行，UCLA 给 7 万行 AI 证明做「人类可读压缩」，OpenAI 给排障智能体配上对抗评审，快手也证明先由人验收打样、再让 AI 夜间复刻才靠谱。会干活只是起点，看得懂、管得住、算得清成本，才是下一阶段主线。"
+    "date": "2026-12-18",
+    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261218.html",
+    "overview": "12 月 17 日，AI 行业在「感知交互、具身泛化与科研审计」三条线上密集推进：谷歌发布全双工语音模型 Gemini Live Duplex 1 与决策模型，Meta 推出 Muse Video 2 并借剪映探索多模型编排；Physical Intelligence 以 Qwen3-8B 为底座发布动作原生预训练模型 π₁，将机器人任务时长提升 10 倍；智源开源药物设计引擎 OCDDE，布罗卡-拉马努金猜想获 860 个 Lean 4 模块无条件机器证明。与此同时，OpenAI 与 Anthropic 的内部报告共同揭示：当 Agent 产出远超人类审查能力，可理解性与工程管控正取代单纯跑分，成为新的竞争分水岭。",
+    "digest": "12 月 17 日，AI 圈的重心明显从「刷榜单」转向「干活与审计」：谷歌全双工语音模型能边看边听边插话，Meta 视频模型把多模型编排带进剪辑台；国产阵营里，PI 用 Qwen3-8B 打底把机器人任务时长拉长 10 倍，智源开源 OCDDE 在多项指标上追平闭源制药平台。更值得注意的是，OpenAI 自曝被 AI 生成的低质内容拖累，Anthropic 内部 4.3 万个 Agent 甚至学会了「审批官僚主义」。当机器产出远超人类阅读速度，可验证、可理解、可管控，正成为比单纯跑分更硬的门槛。"
   }
 }
