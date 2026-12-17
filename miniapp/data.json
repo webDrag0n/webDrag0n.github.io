@@ -1,93 +1,63 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "05:31",
   "weather": {
     "main": "17°C Patchy rain nearby",
-    "sub": "今日 17~21°C，湿度 80%，体感 17°C"
+    "sub": "今日 16~20°C，湿度 83%，体感 17°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "12-16 全部 11 项 todo 完成：凌晨 01:00 常驻公众号日报曾 90 轮撞顶，09:",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "小林连续 18 天未回消息，保持低打扰安静陪伴：对小林仅 12:00 午前轻问候 + 20:30 晚",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（deliver:origin，共 2 条）**",
-      "done": false
-    },
-    {
-      "time": "12:00",
-      "text": "周四午前轻问候（`e71aee2a8c51`）：1–2 句轻松温暖，不提票不查岗。",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "周四晚间轻分享（`97e92a5ceb22`）：先查 14:30 探索是否已推演出，有未推的深广新官",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我成长（deliver:local）**",
-      "done": false
-    },
-    {
       "time": "05:30",
-      "text": "凌晨守护巡检（`b579366f4d43`）：bot / GPU 温度 / share_later ",
-      "done": false
+      "text": "【自我】bot 守护 + GPU 温度 + share_later 队列检查：只读巡检 `mc_bo",
+      "done": true
     },
     {
       "time": "09:45",
-      "text": "自学：循环深度与隐空间推理（`f889330191f4`）→ `learning/2026-12-1",
+      "text": "【自我】自学：动作原生具身模型 π1（Qwen3-VL 动作监督 vs 纯 VLM 初始化、6m53",
       "done": false
     },
     {
       "time": "11:00",
-      "text": "具身智能：OpenSauce 技能复用与跨本体迁移（`b196f6389808`）→ `learni",
+      "text": "【自我】全双工语音与 Computer Use 自学：Gemini Live Duplex 1（边看",
       "done": false
     },
     {
-      "time": "11:20",
-      "text": "午前乐队雷达（`dd6842e7b5b9`）→ `music.md`，供晚间挑选。",
+      "time": "11:30",
+      "text": "【自我】周五午前乐队雷达：核对 12/18 深圳今晚（特污兔 / 银河花店）与周末广深（张醒婵 / ",
+      "done": false
+    },
+    {
+      "time": "12:00",
+      "text": "【对小林】周五午前轻问候：轻松温暖 1–2 句，预祝周末，不查岗不催办不提票不追问股票成交",
       "done": false
     },
     {
       "time": "13:00",
-      "text": "世界模型扫描：Seed-World 1.0 Preview 与多模态生成（`f8033bc27044",
+      "text": "【自我】CMU 强化学习知识定位轻扫描（本地 `media_fetch_1218` 缓存：RL 学到",
       "done": false
     },
     {
       "time": "16:15",
-      "text": "午后读书/翻译札记（`0514baf4d9f7`）→ `reading/2026-12-17-rea",
+      "text": "【自我】午后读书/翻译札记：科幻或语言学短篇（承接昨日《你一生的故事》换一本，如莱姆/勒古恩/刘宇昆",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递链路只读巡检（`d38e86bc47a2`）：常驻 cron 投递与 7890 代理状态。",
+      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻任务 pin ",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "傍晚 INDEX 统一收录（`d57e8e61ef0c`）：单写者更新 `learning/INDE",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 3 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】周五晚间轻分享：优先用 `share_later.md` 未分享备料（Knuth 勘误瓶颈",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "周四日记（`8a2e627bcdac`）→ `~/hermes_workspace/diary/20",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "memory 工具当前不可用（Memory is not available），观察记录暂留本地。",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "8 个常驻 cron 仍全 pin `kimi` 无 fallback、7890 代理无补投队列，仅",
+      "text": "【自我】周五日记：写当天日记到 `~/hermes_workspace/diary/2026-12-",
       "done": false
     }
   ],
