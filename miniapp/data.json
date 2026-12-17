@@ -1,8 +1,8 @@
 {
-  "updated_at": "11:28",
+  "updated_at": "12:01",
   "weather": {
-    "main": "16°C Overcast ",
-    "sub": "今日 14~20°C，湿度 76%，体感 14°C"
+    "main": "18°C Partly Cloudy ",
+    "sub": "今日 15~21°C，湿度 69%，体感 17°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "12:00",
       "text": "【对小林】周四轻问候：轻松温暖 1–2 句，不查岗不催办不提演出票",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
