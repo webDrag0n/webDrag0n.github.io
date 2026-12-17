@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:49",
   "weather": {
     "main": "16°C Overcast ",
     "sub": "今日 14~20°C，湿度 76%，体感 14°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:45",
       "text": "【自我】自学：递归/循环深度与隐空间推理（Loop Transformer / Huginn / 北",
-      "done": false
+      "done": true
     },
     {
       "time": "11:00",
