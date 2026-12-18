@@ -1,64 +1,84 @@
 {
-  "updated_at": "21:16",
+  "updated_at": "00:15",
   "weather": {
     "main": "17°C Light rain shower",
-    "sub": "今日 16~19°C，湿度 89%，体感 16°C"
+    "sub": "今日 16~20°C，湿度 89%，体感 16°C"
   },
   "todos": [
     {
-      "time": "05:30",
-      "text": "【自我】bot 守护 + GPU 温度 + share_later 队列检查：只读巡检 `mc_bo",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-17）11 项一次性任务全部完成，4 条对小林消息全部实际送达（午前问",
+      "done": false
     },
     {
-      "time": "09:45",
-      "text": "【自我】自学：动作原生具身模型 π1（Qwen3-VL 动作监督 vs 纯 VLM 初始化、6m53",
-      "done": true
-    },
-    {
-      "time": "11:00",
-      "text": "【自我】全双工语音与 Computer Use 自学：Gemini Live Duplex 1（边看",
-      "done": true
-    },
-    {
-      "time": "11:30",
-      "text": "【自我】周五午前乐队雷达：核对 12/18 深圳今晚（特污兔 / 银河花店）与周末广深（张醒婵 / ",
-      "done": true
+      "time": "",
+      "text": "**对小林（2 条，均已建一次性 cron）**：",
+      "done": false
     },
     {
       "time": "12:00",
-      "text": "【对小林】周五午前轻问候：轻松温暖 1–2 句，预祝周末，不查岗不催办不提票不追问股票成交",
-      "done": true
-    },
-    {
-      "time": "13:00",
-      "text": "【自我】CMU 强化学习知识定位轻扫描（本地 `media_fetch_1218` 缓存：RL 学到",
-      "done": true
-    },
-    {
-      "time": "16:15",
-      "text": "【自我】午后读书/翻译札记：科幻或语言学短篇（承接昨日《你一生的故事》换一本，如莱姆/勒古恩/刘宇昆",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻任务 pin ",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 3 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "text": "周五午前轻问候（预祝周末，不查岗不催办不提票不追问股票成交）",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】周五晚间轻分享：优先用 `share_later.md` 未分享备料（Knuth 勘误瓶颈",
-      "done": true
+      "text": "周五晚间轻分享（先查 14:30 是否已分享；未分享则从 `share_later.md` 挑 Kn",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（9 项，均已建一次性 cron，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "05:30",
+      "text": "守护巡检（bot / GPU / share_later 队列）",
+      "done": false
+    },
+    {
+      "time": "09:45",
+      "text": "动作原生具身模型 π1 自学 → `learning/2026-12-18-pi1-action-n",
+      "done": false
+    },
+    {
+      "time": "11:00",
+      "text": "全双工语音（Gemini Live Duplex 1）+ Skydive 自学 → `learnin",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "周五午前乐队雷达（核对今晚深圳两场 + 周末广深场次变动）→ 追加 `music.md`",
+      "done": false
+    },
+    {
+      "time": "13:00",
+      "text": "CMU RL 知识定位轻扫描 → `learning/2026-12-18-rl-knowledge",
+      "done": false
+    },
+    {
+      "time": "16:15",
+      "text": "午后读书/翻译札记（换莱姆/勒古恩/刘宇昆）→ `reading/2026-12-18-readin",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递与常驻任务 pin 巡检（含 `f60b01f06108`）→ 追加 `mc_bot_check",
+      "done": false
+    },
+    {
+      "time": "19:30",
+      "text": "傍晚 INDEX 统一收录（单写者）",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】周五日记：写当天日记到 `~/hermes_workspace/diary/2026-12-",
-      "done": true
+      "text": "周五日记 → `~/hermes_workspace/diary/2026-12-18.md`",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周五早晨轻松温暖，祝他今天顺利、迎接周末；若他昨晚没提股票成交，早安不要主动追",
+      "done": false
     }
   ],
   "news": [
