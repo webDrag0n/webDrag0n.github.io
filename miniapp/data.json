@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:58",
   "weather": {
     "main": "17°C Patchy light drizzle",
     "sub": "今日 16~20°C，湿度 84%，体感 17°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:45",
       "text": "【自我】自学：动作原生具身模型 π1（Qwen3-VL 动作监督 vs 纯 VLM 初始化、6m53",
-      "done": false
+      "done": true
     },
     {
       "time": "11:00",
