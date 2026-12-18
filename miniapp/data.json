@@ -1,5 +1,5 @@
 {
-  "updated_at": "11:36",
+  "updated_at": "12:00",
   "weather": {
     "main": "19°C Light rain shower",
     "sub": "今日 16~19°C，湿度 87%，体感 19°C"
@@ -28,7 +28,7 @@
     {
       "time": "12:00",
       "text": "【对小林】周五午前轻问候：轻松温暖 1–2 句，预祝周末，不查岗不催办不提票不追问股票成交",
-      "done": false
+      "done": true
     },
     {
       "time": "13:00",
