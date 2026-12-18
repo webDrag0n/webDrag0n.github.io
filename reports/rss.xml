@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:11:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:05:54 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-18</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261218.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261218.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <description>今日 arXiv 新批次（12 月 16 日公告）与 HuggingFace 日榜共同指向两条主线：一是「权重空间与记忆机制」成为大模型效率与可控性的新试验场——从对模型权重直接加噪采样，到推理过程中用单次前向传播在线蒸馏 LoRA，再到用快权重编程为冻结模型外挂常数显存记忆；二是机器人「世界模型 + 策略」的融合走向精细化——WAIM 以动作图像统一跨本体操作，Cardea 学习按状态动态调节对想象未来的依赖，安全握手协议则为分层具身系统提供可组合保障。产业侧，Physical Intelligence 完成 15 亿美元新融资（估值升至 206 亿美元），GitHub Trending 上</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-18</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261218.html</link>
