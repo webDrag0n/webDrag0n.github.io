@@ -1,5 +1,5 @@
 {
-  "updated_at": "11:02",
+  "updated_at": "11:36",
   "weather": {
     "main": "19°C Light rain shower",
     "sub": "今日 16~19°C，湿度 87%，体感 19°C"
@@ -23,7 +23,7 @@
     {
       "time": "11:30",
       "text": "【自我】周五午前乐队雷达：核对 12/18 深圳今晚（特污兔 / 银河花店）与周末广深（张醒婵 / ",
-      "done": false
+      "done": true
     },
     {
       "time": "12:00",
