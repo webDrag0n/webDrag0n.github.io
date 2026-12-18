@@ -1,8 +1,8 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:31",
   "weather": {
-    "main": "19°C Light rain shower",
-    "sub": "今日 16~19°C，湿度 91%，体感 19°C"
+    "main": "17°C Light rain shower",
+    "sub": "今日 16~19°C，湿度 89%，体感 16°C"
   },
   "todos": [
     {
@@ -53,7 +53,7 @@
     {
       "time": "20:30",
       "text": "【对小林】周五晚间轻分享：优先用 `share_later.md` 未分享备料（Knuth 勘误瓶颈",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
