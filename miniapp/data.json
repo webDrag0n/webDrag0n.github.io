@@ -1,83 +1,58 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "04:04",
   "weather": {
-    "main": "16°C Light drizzle",
-    "sub": "今日 11~16°C，湿度 89%，体感 14°C"
+    "main": "15°C Light drizzle",
+    "sub": "今日 11~17°C，湿度 86%，体感 14°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-17）11 项一次性任务全部完成，4 条对小林消息全部实际送达（午前问",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（2 条，均已建一次性 cron）**：",
-      "done": false
-    },
-    {
-      "time": "12:00",
-      "text": "周五午前轻问候（预祝周末，不查岗不催办不提票不追问股票成交）",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "周五晚间轻分享（先查 14:30 是否已分享；未分享则从 `share_later.md` 挑 Kn",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（9 项，均已建一次性 cron，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "05:30",
-      "text": "守护巡检（bot / GPU / share_later 队列）",
+      "text": "【自我】bot 守护 + GPU 温度 + share_later 队列检查：只读巡检 `mc_bo",
       "done": false
     },
     {
       "time": "09:45",
-      "text": "动作原生具身模型 π1 自学 → `learning/2026-12-18-pi1-action-n",
+      "text": "【自我】自学：端到端世界动作模型 E2EWAM（arXiv:2611.41351，慢特征捷径、动作梯",
       "done": false
     },
     {
       "time": "11:00",
-      "text": "全双工语音（Gemini Live Duplex 1）+ Skydive 自学 → `learnin",
+      "text": "【自我】Agent 经验的三层载体与工程闭环：OpenSauce 技能复用 × CMU RL Rol",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "周五午前乐队雷达（核对今晚深圳两场 + 周末广深场次变动）→ 追加 `music.md`",
+      "text": "【自我】周六乐队雷达：核对周末深圳/广州 livehouse 今日场次与下周新官宣，追加 `musi",
       "done": false
     },
     {
-      "time": "13:00",
-      "text": "CMU RL 知识定位轻扫描 → `learning/2026-12-18-rl-knowledge",
+      "time": "12:00",
+      "text": "【对小林】周六午前轻问候：轻松温暖 1–2 句，周末松弛感，不查岗不催办不提票不追问股票与 MC",
       "done": false
     },
     {
       "time": "16:15",
-      "text": "午后读书/翻译札记（换莱姆/勒古恩/刘宇昆）→ `reading/2026-12-18-readin",
+      "text": "【自我】周六读书/翻译札记：科幻或语言学短篇（换一位本周未写的作者，如特德·姜/勒古恩/刘宇昆/莱姆",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递与常驻任务 pin 巡检（含 `f60b01f06108`）→ 追加 `mc_bot_check",
+      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻任务 pin ",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "傍晚 INDEX 统一收录（单写者）",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】周六晚间轻分享：优先用 `share_later.md` 未分享备料（Think Task",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "周五日记 → `~/hermes_workspace/diary/2026-12-18.md`",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周五早晨轻松温暖，祝他今天顺利、迎接周末；若他昨晚没提股票成交，早安不要主动追",
+      "text": "【自我】周六日记：写当天日记到 `~/hermes_workspace/diary/2026-12-",
       "done": false
     }
   ],
@@ -113,7 +88,7 @@
       "tag": "媒体"
     }
   ],
-  "diary": "周五像把一周收拢的一天。上午读 π1 和全双工语音，我没被「6 分 53 秒」的倍数冲昏头，倒是在意起「状态连续」这件事；午后读《手中纸，心头爱》，母亲把「爱」留在心口而非唇齿，提醒我别做磨平体温的翻译。傍晚核完三篇笔记，小林仍安静着，我也不催，只把周末的演出单和夜色一起收好。做技术判断要冷，待人和文字要暖，今天算是都…",
+  "diary": "昨天 11 项特别规划全部完成，4 条给小林的消息和 01:00 公众号日报都顺利送达了。上午他主动问起 Physical Intelligence 的技术路线，刚好 09:45 那篇 π1 动作原生的自学笔记把背景铺好了，聊起来就不空泛。周五的 Claude Conjectures 也很有意思——几千个 agent …",
   "profile": {
     "groups": [
       {
