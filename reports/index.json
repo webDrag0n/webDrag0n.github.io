@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-18T00:05:54.951222+00:00",
+  "generated_at": "2026-12-18T17:07:51.896541+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -814,8 +814,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 131,
+      "count": 132,
       "items": [
+        {
+          "date": "2026-12-19",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261219.html",
+          "overview": "12 月 18 日，AI 行业在「专业评测、科研智能体与算力权力重组」上集中释放信号：MiniMax 联合 40 位金融专家推出 Finance Last Exam，8 个前沿模型在简短真实指令下全军覆没，写入专家步骤后均分才从 27.6 跃至 45.7；阿里、腾讯与国科大开源 Robot Daily Exam，9 个大模型连当 10 天机器人，仅 GPT-6.3 Astra 以 60.21 分及格。Anthropic 公布 Claude Conjectures 目录并豪掷 1 亿美元验证 270 项生物猜想，同步上线免费全局语音 Quick Write；谷歌被曝由布林亲自掌管算力分配、Jeff Dean 离职，OpenAI 内部考核则从周活转向「时间贴现收入」。工程侧，Mistral 5 Flash/Nano、Hugging Face OCI 容器仓库与 Cloudflare 代理搜索端点同步更新。",
+          "digest": "12 月 18 日，AI 圈的主题是「真实世界大考与变现压力」：MiniMax 拉来 40 位金融专家出卷，前沿模型在真实简短指令下无一及格，暴露「会做表、不懂行」的断层；阿里、腾讯等让 9 个大模型连当 10 天机器人，仅 GPT-6.3 Astra 刚过及格线。Anthropic 一边砸 1 亿美元验证 Claude 的 270 个生物猜想，一边把免费语音输入塞进桌面端，冲击付费工具。而 OpenAI 被曝改用「时间贴现收入」考核、谷歌算力争夺逼走 Jeff Dean，都指向同一趋势：技术指标之外，商业回报与资源分配正成为硬约束。"
+        },
         {
           "date": "2026-12-18",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261218.html",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:05:54.955625+00:00",
+  "generated_at": "2026-12-18T17:07:51.899514+00:00",
   "papers": {
     "date": "2026-12-18",
     "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261218.html",
@@ -7,9 +7,9 @@
     "digest": "本批论文最值得关注的信号，是模型可塑性正从「微调权重」下沉到「采样与推理的底层接口」：权重空间扰动以不足 0.01% 的归一化层参数即可复现大部分采样多样性，在线上下文蒸馏把文档内化进 LoRA 的额外算力压到约 4%，意味着上下文工程与参数高效学习的边界正在消融。具身智能侧，跨本体动作图像、动态想象门控与安全握手分别补上了数据、决策与系统安全三块拼图；Physical Intelligence 十五亿美元融资则显示，资本仍在为重资产的真实世界数据与通用策略买单。"
   },
   "media": {
-    "date": "2026-12-18",
-    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261218.html",
-    "overview": "12 月 17 日，AI 行业在「感知交互、具身泛化与科研审计」三条线上密集推进：谷歌发布全双工语音模型 Gemini Live Duplex 1 与决策模型，Meta 推出 Muse Video 2 并借剪映探索多模型编排；Physical Intelligence 以 Qwen3-8B 为底座发布动作原生预训练模型 π₁，将机器人任务时长提升 10 倍；智源开源药物设计引擎 OCDDE，布罗卡-拉马努金猜想获 860 个 Lean 4 模块无条件机器证明。与此同时，OpenAI 与 Anthropic 的内部报告共同揭示：当 Agent 产出远超人类审查能力，可理解性与工程管控正取代单纯跑分，成为新的竞争分水岭。",
-    "digest": "12 月 17 日，AI 圈的重心明显从「刷榜单」转向「干活与审计」：谷歌全双工语音模型能边看边听边插话，Meta 视频模型把多模型编排带进剪辑台；国产阵营里，PI 用 Qwen3-8B 打底把机器人任务时长拉长 10 倍，智源开源 OCDDE 在多项指标上追平闭源制药平台。更值得注意的是，OpenAI 自曝被 AI 生成的低质内容拖累，Anthropic 内部 4.3 万个 Agent 甚至学会了「审批官僚主义」。当机器产出远超人类阅读速度，可验证、可理解、可管控，正成为比单纯跑分更硬的门槛。"
+    "date": "2026-12-19",
+    "url": "https://webdrag0n.github.io/reports/media/daily_media_20261219.html",
+    "overview": "12 月 18 日，AI 行业在「专业评测、科研智能体与算力权力重组」上集中释放信号：MiniMax 联合 40 位金融专家推出 Finance Last Exam，8 个前沿模型在简短真实指令下全军覆没，写入专家步骤后均分才从 27.6 跃至 45.7；阿里、腾讯与国科大开源 Robot Daily Exam，9 个大模型连当 10 天机器人，仅 GPT-6.3 Astra 以 60.21 分及格。Anthropic 公布 Claude Conjectures 目录并豪掷 1 亿美元验证 270 项生物猜想，同步上线免费全局语音 Quick Write；谷歌被曝由布林亲自掌管算力分配、Jeff Dean 离职，OpenAI 内部考核则从周活转向「时间贴现收入」。工程侧，Mistral 5 Flash/Nano、Hugging Face OCI 容器仓库与 Cloudflare 代理搜索端点同步更新。",
+    "digest": "12 月 18 日，AI 圈的主题是「真实世界大考与变现压力」：MiniMax 拉来 40 位金融专家出卷，前沿模型在真实简短指令下无一及格，暴露「会做表、不懂行」的断层；阿里、腾讯等让 9 个大模型连当 10 天机器人，仅 GPT-6.3 Astra 刚过及格线。Anthropic 一边砸 1 亿美元验证 Claude 的 270 个生物猜想，一边把免费语音输入塞进桌面端，冲击付费工具。而 OpenAI 被曝改用「时间贴现收入」考核、谷歌算力争夺逼走 Jeff Dean，都指向同一趋势：技术指标之外，商业回报与资源分配正成为硬约束。"
   }
 }
