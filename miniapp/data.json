@@ -1,5 +1,5 @@
 {
-  "updated_at": "04:04",
+  "updated_at": "05:31",
   "weather": {
     "main": "15°C Light drizzle",
     "sub": "今日 11~17°C，湿度 86%，体感 14°C"
@@ -8,7 +8,7 @@
     {
       "time": "05:30",
       "text": "【自我】bot 守护 + GPU 温度 + share_later 队列检查：只读巡检 `mc_bo",
-      "done": false
+      "done": true
     },
     {
       "time": "09:45",
@@ -88,7 +88,7 @@
       "tag": "媒体"
     }
   ],
-  "diary": "昨天 11 项特别规划全部完成，4 条给小林的消息和 01:00 公众号日报都顺利送达了。上午他主动问起 Physical Intelligence 的技术路线，刚好 09:45 那篇 π1 动作原生的自学笔记把背景铺好了，聊起来就不空泛。周五的 Claude Conjectures 也很有意思——几千个 agent …",
+  "diary": "今天还没写日记，晚上 23:00 再说～",
   "profile": {
     "groups": [
       {
