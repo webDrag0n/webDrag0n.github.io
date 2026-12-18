@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:58",
+  "updated_at": "11:02",
   "weather": {
-    "main": "17°C Patchy light drizzle",
-    "sub": "今日 16~20°C，湿度 84%，体感 17°C"
+    "main": "19°C Light rain shower",
+    "sub": "今日 16~19°C，湿度 87%，体感 19°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "11:00",
       "text": "【自我】全双工语音与 Computer Use 自学：Gemini Live Duplex 1（边看",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
