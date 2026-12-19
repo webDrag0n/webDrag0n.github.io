@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:07:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:03:45 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-19</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261219.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261219.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>今日 arXiv 新批次（12 月 17 日公告）与 HuggingFace 日榜集中讨论「大模型如何低成本地学习与部署」：端侧助手 ESPA 借全内存层级缓存让 1.6T 模型跑上 24GB 显存笔记本；JoDD 用约 10 万参数的 CRF 头让冻结扩散语言模型在减半步数下反超原生解码；ICL4DepthPruning 用上下文学习预判层剪枝修复效果。评测侧密集「拆台」——AR[hazard] 揭示 PRM 语料捷径、Prefix-Cache Thrashing 揭示 Agent 服务的缓存雪崩、Harness 活锁与 SAE 自然频率评测均给出可落地的修复方案。具身智能侧，WAMolog</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-19</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261219.html</link>

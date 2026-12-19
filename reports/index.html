@@ -206,6 +206,22 @@
       
       <article class="hero-card">
         <div class="hero-card-head">
+          <span class="hero-icon">🤖</span>
+          <div>
+            <h2 class="hero-title"><a href="papers/daily_papers_20261219.html">AI 论文速递</a></h2>
+            <span class="hero-date">2026-12-19</span>
+          </div>
+          <a class="hero-open" href="papers/daily_papers_20261219.html">阅读全文 &rarr;</a>
+        </div>
+        <p class="hero-overview">今日 arXiv 新批次（12 月 17 日公告）与 HuggingFace 日榜集中讨论「大模型如何低成本地学习与部署」：端侧助手 ESPA 借全内存层级缓存让 1.6T 模型跑上 24GB 显存笔记本；JoDD 用约 10 万参数的 CRF 头让冻结扩散语言模型在减半步数下反超原生解码；ICL4DepthPruning 用上下文学习预判层剪枝修复效果。评测侧密集「拆台」——AR[hazard] 揭示 PRM 语料捷径、Prefix-Cache Thrashing 揭示 Agent 服务的缓存雪崩、Harness 活锁与 SAE 自然频率评测均给出可落地的修复方案。具身智能侧，WAMology 以 200+ 策略、300 万次闭环试验拆解世界动作模型，DirectAct 与 PEAR-Go 分别压缩动作生成与策略后训练成本；GitHub 日榜被 Agent 技能工程占据，Awesome 生态延续「主仓静默、垂类自维护」格局。</p>
+        
+        <div class="hero-digest">
+          <div class="hero-digest-label">📝 编辑点评</div>
+          <p>今天的核心信号是「祛魅与降本」并行。一方面，热门方向被密集挤水分：PRM 的高 AUROC 可能只在识别语料与位置，Agent 的 KV 前缀缓存越过临界速率后会集体雪崩，上下文压缩还可能把编码 Agent 锁进烧掉上亿 token 的活锁。另一方面，降本路线异常务实：ESPA 用分层专家缓存把万亿参数塞进笔记本，JoDD 和 DirectAct 分别证明扩散语言模型与机器人动作专家未必需要多步迭代。具身智能里，WAMology 的 300 万次闭环消融提醒我们：预测未来最有价值的地方，是让动作学会以此为条件。</p>
+        </div>
+      </article>
+      <article class="hero-card">
+        <div class="hero-card-head">
           <span class="hero-icon">📡</span>
           <div>
             <h2 class="hero-title"><a href="media/daily_media_20261219.html">AI 科技日报</a></h2>
@@ -231,10 +247,29 @@
       <details class="arc-day" open>
         <summary class="arc-day-summary">
           <span class="arc-day-date">📅 2026-12-19</span>
-          <span class="arc-day-count">1 篇</span>
+          <span class="arc-day-count">2 篇</span>
           <span class="arc-chev">▸</span>
         </summary>
         
+          <details class="arc-report">
+            <summary>
+              <span class="arc-icon">🤖</span>
+              <span class="arc-series">AI 论文速递</span>
+              <span class="arc-chev">▸</span>
+            </summary>
+            <div class="arc-body">
+              
+          <div class="arc-digest">
+            <span class="arc-digest-label">编辑点评</span>
+            <p>今天的核心信号是「祛魅与降本」并行。一方面，热门方向被密集挤水分：PRM 的高 AUROC 可能只在识别语料与位置，Agent 的 KV 前缀缓存越过临界速率后会集体雪崩，上下文压缩还可能把编码 Agent 锁进烧掉上亿 token 的活锁。另一方面，降本路线异常务实：ESPA 用分层专家缓存把万亿参数塞进笔记本，JoDD 和 DirectAct 分别证明扩散语言模型与机器人动作专家未必需要多步迭代。具身智能里，WAMology 的 300 万次闭环消融提醒我们：预测未来最有价值的地方，是让动作学会以此为条件。</p>
+          </div>
+          <div class="arc-overview">
+            <span class="arc-digest-label">速览</span>
+            <p>今日 arXiv 新批次（12 月 17 日公告）与 HuggingFace 日榜集中讨论「大模型如何低成本地学习与部署」：端侧助手 ESPA 借全内存层级缓存让 1.6T 模型跑上 24GB 显存笔记本；JoDD 用约 10 万参数的 CRF 头让冻结扩散语言模型在减半步数下反超原生解码；ICL4DepthPruning 用上下文学习预判层剪枝修复效果。评测侧密集「拆台」——AR[hazard] 揭示 PRM 语料捷径、Prefix-Cache Thrashing 揭示 Agent 服务的缓存雪崩、Harness 活锁与 SAE 自然频率评测均给出可落地的修复方案。具身智能侧，WAMology 以 200+ 策略、300 万次闭环试验拆解世界动作模型，DirectAct 与 PEAR-Go 分别压缩动作生成与策略后训练成本；GitHub 日榜被 Agent 技能工程占据，Awesome 生态延续「主仓静默、垂类自维护」格局。</p>
+          </div>
+              <a class="arc-full" href="papers/daily_papers_20261219.html">阅读全文 &rarr;</a>
+            </div>
+          </details>
           <details class="arc-report">
             <summary>
               <span class="arc-icon">📡</span>

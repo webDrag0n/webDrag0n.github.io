@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 论文速递 — 2026 年 12 月 19 日 · 星期六</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  .hot-topic .card { margin-bottom: 0; }
+  .hot-topic .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .hot-topic .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .hot-topic .card .title a { color: var(--accent); text-decoration: none; }
+  .hot-topic .card .title a:hover { text-decoration: underline; }
+  .hot-topic .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .hot-topic .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hot-topic .card .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .hot-topic .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .card .comment, .hot-topic .comment {
+    font-size: 13px; color: var(--text); margin-top: 8px;
+    padding: 8px 12px; background: #f1f8ff;
+    border-radius: 6px; border-left: 3px solid var(--accent);
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 论文速递</h1>
+  <div class="date">2026 年 12 月 19 日 · 星期六</div>
+  <div class="subtitle">ArXiv + HuggingFace + GitHub + Robot Overflow + Awesome 精选</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今日 arXiv 新批次（12 月 17 日公告）与 HuggingFace 日榜集中讨论「大模型如何低成本地学习与部署」：端侧助手 ESPA 借全内存层级缓存让 1.6T 模型跑上 24GB 显存笔记本；JoDD 用约 10 万参数的 CRF 头让冻结扩散语言模型在减半步数下反超原生解码；ICL4DepthPruning 用上下文学习预判层剪枝修复效果。评测侧密集「拆台」——AR[hazard] 揭示 PRM 语料捷径、Prefix-Cache Thrashing 揭示 Agent 服务的缓存雪崩、Harness 活锁与 SAE 自然频率评测均给出可落地的修复方案。具身智能侧，WAMology 以 200+ 策略、300 万次闭环试验拆解世界动作模型，DirectAct 与 PEAR-Go 分别压缩动作生成与策略后训练成本；GitHub 日榜被 Agent 技能工程占据，Awesome 生态延续「主仓静默、垂类自维护」格局。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日焦点</div>
+<div class="hot-topic">
+  <div class="label">HF 日榜焦点 · 端侧大模型系统</div>
+  <div class="card">
+  <div class="source">arXiv 2612.29160 · cs.LG · cs.DC · 2026-12-17 · HuggingFace 61↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29160">ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</a></div>
+  <div class="summary">提出在消费级设备上运行万亿参数个人助手的系统栈 ESPA：核心引擎 LUMI 通过跨内存层级的专家缓存实现超出本地显存模型的逐位精确推理，配合 Log-Structured Context 增量复用上下文、FusedSearch 合并多轮检索。在 24GB 显存笔记本上运行 1.6T 参数模型、在 12GB 内存手机上运行 748B 模型，可承载模型规模分别为此前本地系统的 2.1 倍与 16 倍；解码速度较 oMLX 最高提升 15 倍，追问首 token 延迟从 3 秒降至 0.1 秒以内，返回模型的检索文本量减少 6.3 倍。代码已开源（DAGroup-PKU/ESPA）。<div class="comment">编辑点评：「全内存层级 + 专家缓存」把端侧部署的瓶颈从显存容量转向数据搬运调度，让隐私敏感的万亿参数助手从演示走向日常可用。</div></div>
+  <div class="tags"><span class="tag hot">大模型系统</span><span class="tag">端侧推理</span><span class="tag">专家缓存</span><span class="tag">隐私计算</span><span class="tag">开源</span></div>
+</div>
+</div>
+<div class="hot-topic">
+  <div class="label">HF 日榜焦点 · 三维交互智能体评测</div>
+  <div class="card">
+  <div class="source">arXiv 2612.28817 · cs.AI · cs.RO · 2026-12-17 · HuggingFace 69↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.28817">ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</a></div>
+  <div class="summary">构建基于物理仿真的 3D 任务执行基准：12 个场景、5 个领域、48 项任务（L1–L4），在「指令抽象度 × 机器人控制粒度」两条轴上展开，共 96 个配对变体。High-Level 轨道下最强智能体独立变体解决率为 45.8%（44/96），远低于人类 88.1%（846/960）；视觉探索能缩小初始抽象理解差距，但强智能体仍存执行损耗，突发状况（emergencies）几乎未解（4/240）。Native 轨道已在两款仿真机器人上以特权状态回放确认全部 48 项任务可解，自主视觉运动控制仍是开放赛道。代码已开源（Tulirous/ARC-AGI-3D）。<div class="comment">编辑点评：把「看懂抽象目标」与「在接触物理中执行到位」拆开计分，暴露出当前 Agent 从语义规划到具身闭环的断层。</div></div>
+  <div class="tags"><span class="tag hot">具身评测</span><span class="tag">抽象推理</span><span class="tag">三维环境</span><span class="tag">开源</span></div>
+</div>
+</div>
+<div class="hot-topic">
+  <div class="label">机器人产业追踪 · Agility 上市业务更新</div>
+  <div class="card">
+  <div class="source">Robot Overflow · SEC 8-K · 2026-12-16 · imp 3</div>
+  <div class="title"><a href="https://www.stocktitan.net/sec-filings/AGLT/8-k-agility-robotics-inc-reports-material-event-da5a17411e4b.html">Agility Robotics 上市后首次业务更新：Digit 5 多年期订单超 3 亿美元</a></div>
+  <div class="summary">据 SEC 8-K 文件与 Robot Overflow 收录：Digit 5 人形机器人多年期订单超 3 亿美元（须达成对应里程碑），SPAC 合并募资约 4.65 亿美元。GXO 新增两处美国部署站点，AGCO 计划于 2027 年在堪萨斯启用；早期交付预计 2027 年上半年启动，2027 年底全面上市。<div class="comment">编辑点评：附里程碑条件的订单与 SPAC 募资为公司现金流提供了可见度，但「2027 上半年交付、年底全面上市」的节奏说明规模化仍处爬坡早期。</div></div>
+  <div class="tags"><span class="tag hot">人形机器人</span><span class="tag">Agility</span><span class="tag">商业订单</span><span class="tag">SEC 披露</span></div>
+</div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型、系统与可解释性</div>
+<div class="card">
+  <div class="source">arXiv 2612.29437 · cs.LG · cs.AI · cs.CL · 2026-12-17 · HuggingFace 日榜 · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29437">Joint Discrete Diffusion</a></div>
+  <div class="summary">针对离散扩散语言模型少步采样时质量骤降的问题，提出 JoDD：在冻结扩散主干上外挂约 10 万参数的线性链 CRF 头，以低秩上下文参数化刻画缺失 token 的联合分布，并用 reveal-all 目标一次性监督所有缺失 token。在 iLLaDA、Dream、MDLM、Duo 四个冻结主干上，单头在半数步数下超越原生解码（吞吐 1.9 倍）且保持相同 token 熵；人类竞技场偏好优于慢 1.7 倍的微调模型。单一跨域共享头即可迁移到数学与代码。代码已开源（yhsure/joint-discrete-diffusion）。<div class="comment">编辑点评：不动主干、只补一个可精确归一化的联合解码器，是扩散语言模型兼顾并行速度与少步质量的轻量方案。</div></div>
+  <div class="tags"><span class="tag hot">扩散语言模型</span><span class="tag">CRF</span><span class="tag">推理加速</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29360 · cs.CL · cs.LG · 2026-12-17 · HuggingFace 11↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29360">In-Context Learning as a Rehearsal of Recovery for Depth Pruning</a></div>
+  <div class="summary">深度剪枝后需要修复，但传统「移除前损伤」指标无法预知哪些层移除后更容易被修复。作者将上下文学习视为隐式权重更新，用剪枝对 ICL 能力的损害作为修复潜力的探针，仅需数次前向传播即可筛选层组合。在 5 个语言模型、1600 余次剪枝—修复实验中，25% 移除比例下取得最佳五模型平均表现，优于需短暂微调的基线，成本仅为全流程的数个百分点；在 VLM 上还发现语言塔与视觉塔的预算分配决定修复后能力保留。代码已开源（naver-ai/ICL4DepthPruning）。<div class="comment">编辑点评：把「模型能否在上下文中快速适应」用作结构可压缩性的探针，为层剪枝提供了低成本、可解释的选择准则。</div></div>
+  <div class="tags"><span class="tag">模型压缩</span><span class="tag">深度剪枝</span><span class="tag">上下文学习</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29450 · cs.CL · cs.IR · 2026-12-17</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29450">On Post-Hoc Dimensionality Reduction of Text Embeddings</a></div>
+  <div class="summary">系统评估文本向量的事后降维：提出 GeoPres，以直接学习保持成对距离的线性映射显式保留空间几何。跨多种现代嵌入主干、压缩比与下游任务实验表明，GeoPres 平均显著优于其他事后方法，甚至优于部分成本更高的非事后方案；不同下游任务对向量压缩的敏感度差异明显，论文给出选型实践建议。<div class="comment">编辑点评：嵌入向量并非越维越好，保持度量几何的轻量线性投影，往往比复杂非线性压缩更适合检索与语义任务。</div></div>
+  <div class="tags"><span class="tag">文本向量</span><span class="tag">维度压缩</span><span class="tag">检索</span><span class="tag">度量学习</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29416 · cs.LG · cs.AI · cs.CL · 2026-12-17 · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29416">Executable annotations of SAE features</a></div>
+  <div class="summary">指出稀疏自编码器（SAE）特征描述在自然触发率（约 10⁻⁴）下 F1 仅 0.01–0.05，所描述概念比特征本身宽泛 40–200 倍。作者将特征标注转化为「在 (offset, token) 文字上的单调线性阈值函数」，直接学习逐 token 检测器，在自然频率下得分约为 LLM 描述的 5–24 倍，且无需 LLM 参与；同一方法无需修改即可从蛋白质语言模型中恢复锌指间距、Kelch 重复等结构 motif。3 个 GemmaScope 词典共 14.7 万特征在单台四卡 GH200 节点上 7 小时完成标注。<div class="comment">编辑点评：用可执行布尔函数替代 LLM 自然语言标签，让可解释性从「看起来合理」变成「可按自然频率验证」。</div></div>
+  <div class="tags"><span class="tag hot">可解释性</span><span class="tag">SAE</span><span class="tag">特征标注</span><span class="tag">蛋白质语言模型</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>Agent、评测与服务可靠性</div>
+<div class="card">
+  <div class="source">arXiv 2612.29132 · cs.AI · cs.LG · 2026-12-17 · HuggingFace 47↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29132">Recurva: Explicit Recursive Self-Improvement via Nested Loops</a></div>
+  <div class="summary">提出递归自我改进（RSI）的设计、执行、调试与审计基础设施：以算法无关的嵌套循环协议分离「方法可见反馈 X」与「密封留出评测 Y」，配套跨层嵌套策略、分层资源核算、不可变快照与持久事件日志。案例 Harness² 将 CyberGym 复现率从 28.47% 提升至 42.87%，但在缺乏客观在线反馈的 Harvey LAB 上无显著收益；A/B 测试进一步揭示内层循环会过拟合可见反馈而难以泛化。代码已开源（LARK-AI-Lab/Recurva）。<div class="comment">编辑点评：把 RSI 从模糊口号变成可复现的嵌套实验，并实证展示了「改进器本身过拟合反馈信号」这一关键陷阱。</div></div>
+  <div class="tags"><span class="tag hot">自我改进</span><span class="tag">Agent 工程</span><span class="tag">评测方法</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29403 · cs.AI · cs.LG · 2026-12-17</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29403">Curse of Corpus: Do Models Reason Beyond Counting and Composition?</a></div>
+  <div class="summary">揭示过程奖励模型（PRM）常用的逐步 AUROC 存在语料捷径：在吸收标签下，一个不读任何推理文本、仅知道语料来源的打分器即可达到 0.9228 的池化 AUROC，高于微调 31B 验证器的 0.9151（93.84% 的步对来自不同语料）。作者提出首错指标族 A[hazard]，在同语料、同位置、同长度内比较首错步与正确步，语料/位置/长度打分器得分恰为 0.5；在 best-of-8 最终答案测试中，新指标 19 组中 18 组与实际准确率一致，而池化 AUROC 至多 13 组。<div class="comment">编辑点评：验证器可能只是在学「答案的位置和出处」，而不是在验证推理——这是评测 PRM 时极易忽视的泄漏通道。</div></div>
+  <div class="tags"><span class="tag hot">过程奖励</span><span class="tag">评测泄漏</span><span class="tag">PRM</span><span class="tag">推理验证</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29390 · cs.LG · cs.DC · cs.PF · 2026-12-17</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29390">Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving</a></div>
+  <div class="summary">实测并建模多轮 Agent 服务的前缀缓存抖动：当负载超过引擎全未命中吞吐时，SGLang 与 vLLM 在 FCFS/LRU 下会陷入持续 KV 缓存抖动，30/30 次 7B/8B 初始运行无一幸免，中位会话延迟放大至少 20.8–35.4 倍，未缓存 prefill 增加 9.5–25.9 倍；多副本下 400 会话突发还会级联至全部副本。作者证明稳定阈值等于全未命中容量，并提出并发会话上限（无损排队或负载削减）与中途暂停上限，在四 A100 副本上以每副本门控消除雪崩。<div class="comment">编辑点评：前缀缓存不是免费的午餐：一旦请求速率越过全未命中临界点，缓存命中率会系统性崩溃，必须做准入控制。</div></div>
+  <div class="tags"><span class="tag hot">推理服务</span><span class="tag">KV 缓存</span><span class="tag">多轮 Agent</span><span class="tag">容量规划</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29384 · cs.SE · cs.AI · 2026-12-17</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29384">Self-Induced Livelock in LLM Agent Harnesses</a></div>
+  <div class="summary">揭示编码 Agent 上下文压缩引发的「自诱发活锁」：压缩丢弃所需文件→模型重读→再次压缩丢弃另一文件，形成无限循环。用脚本替代模型做确定性复现，可在 6 个已发布 harness 中复现死循环，单次运行最高消耗 1.32 亿输入 token 而无产出。作者提出基于「未见工具调用的新文本/新参数写入」的循环监视器，在留出设置下拦截全部 48 次脚本死循环且不误伤 48 次正常控制运行，循环 token 转发量减少 86.8%–99.8%。对 20 个 harness 的 6011 条 issue 分类显示，循环类问题占比从 2025Q1 到 2026Q3 翻倍以上。<div class="comment">编辑点评：上下文压缩是 Agent 的隐性死循环源；相比调大上下文窗口，检测「无新信息推进」的看门狗更能保住成本底线。</div></div>
+  <div class="tags"><span class="tag hot">Agent Harness</span><span class="tag">上下文压缩</span><span class="tag">工程可靠性</span><span class="tag">开源生态</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29408 · cs.CV · cs.AI · 2026-12-17 · HuggingFace 38↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29408">AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</a></div>
+  <div class="summary">将前沿模型从「直接视觉预测器」转为「自主计算机视觉工程师」：46 个跨六领域应用级视觉问题，附人类专家参考与算力预算。对比独立 CV Agent 与「CV 专家指导固定编码 Agent」两种模式，模型整体达到人类参考平均水平；Claude Fable 5.2 领先独立 Agent，Gemini 4 Neon 在专家模式下最佳，委派编码 Agent 以低 59% 的 token 成本将得分从 68.9 提至 69.5。75% 的低分运行能选对专家模型族，但在问题形式化、空间分解与多模型训练管线上仍困难。代码已开源（mbzuai-oryx/autocv-bench）。<div class="comment">编辑点评：视觉基础模型不必被大模型替代——大模型更擅长做「搭建与调试视觉流水线的工程师」，而非亲自逐像素预测。</div></div>
+  <div class="tags"><span class="tag">视觉 Agent</span><span class="tag">编码智能体</span><span class="tag">自动化 ML</span><span class="tag">开源</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>机器人与具身智能研究</div>
+<div class="card">
+  <div class="source">arXiv 2612.29375 · cs.RO · cs.AI · cs.CV · cs.LG · 2026-12-17 · HuggingFace 日榜</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29375">WAMology: What Matters in World Action Modeling</a></div>
+  <div class="summary">训练 200+ 策略、执行 300 万次闭环试验，系统拆解世界动作模型（WAM）的视频预训练、联合视频损失与「动作条件于预测未来」三大组件。去掉视频损失对 LIBERO 影响甚微，却使 DROID 上 RoboLab 成功率从 38% 跌至 3%；视频预训练在低数据与强视觉扰动下收益最大，随数据扩展相对权重下降；对未来观测做条件化最利于泛化。据此提出的 1.3B WAM 仅用 DROID 训练即在 RoboLab（49.9%）与 MolmoSpaces（53.6%）登顶，训练算力比次优模型少 15 倍。<div class="comment">编辑点评：少有的 WAM 大规模消融研究：视频预测目标并非所有基准都需要，但「让动作以预测未来为条件」才是跨域泛化的关键。</div></div>
+  <div class="tags"><span class="tag hot">世界动作模型</span><span class="tag">具身智能</span><span class="tag">消融研究</span><span class="tag">VLA</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29037 · cs.RO · cs.LG · 2026-12-17 · HuggingFace 17↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29037">DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</a></div>
+  <div class="summary">质疑 WAM/VLA 动作专家必须迭代去噪的惯例，提出 DirectAct：保持骨干与动作专家架构不变，将投影后的动作内容嵌入置零，直接监督完整动作块，无需噪声采样、速度积分或教师蒸馏。在 Fast-WAM/RoboTwin 上仅落后 10 步流匹配 0.25 个百分点以内（单步积分与 MeanFlow 落后超 12 个点），在 π 风格 VLA/LIBERO 上仅差 0.5 个点；动作专家加速 7.74–9.47 倍，完整策略加速 1.19–1.98 倍，真机 Franka 四任务表现与 10 步流匹配相当。代码已开源（iPPLab/DirectAct）。<div class="comment">编辑点评：当数据与预算对齐时，单步直接回归动作块就能逼近多步扩散控制，省掉采样循环对实时机器人部署非常实在。</div></div>
+  <div class="tags"><span class="tag">VLA</span><span class="tag">动作生成</span><span class="tag">流匹配</span><span class="tag">实时控制</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29072 · cs.RO · cs.LG · 2026-12-17 · HuggingFace 40↑ · 开源</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29072">PEAR-Go: Learning to Use Robots Efficiently</a></div>
+  <div class="summary">面向通用推理模型控制机器人的后训练方法：原子任务训练将示范拆为短而可验证的子任务，思考配额奖励对超出每轮配额的冗长推理打折成功分，推理时再用动作感知上下文丢弃移除已完成子任务的推理与图像。在 LIBERO 上训练成本降低超 80%、推理 token 成本降低 78%，成功率从 73.4% 升至 76.5%；在零样本 RoboLab 上推理 token 成本降低 80%，成功率从 20.4% 升至 26.8%。代码已开源（czg1225/PEAR-Go）。<div class="comment">编辑点评：既惩罚「无用长考」又丢掉「已完结子任务的图像与推理」，同时优化了机器人 Agent 的训练成本与上下文膨胀。</div></div>
+  <div class="tags"><span class="tag">机器人 Agent</span><span class="tag">后训练</span><span class="tag">成本优化</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29441 · cs.CV · cs.RO · 2026-12-17 · HuggingFace 日榜</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29441">MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</a></div>
+  <div class="summary">提出多视图高效世界模型 MEO-WM：基于动作条件 V-JEPA，以高效预测器联合预测多个相机视角的未来表征，预测器 FLOPs 较朴素三视图 V-JEPA-AC 降低约 6 倍，也比单视图基线低 2 倍。配套动态视图加权（DVW）在规划目标中自适应调整各视角贡献，无需显式子目标或分层规划即可支持非贪婪的 U 形操作轨迹，在仿真与真机中兼顾规划精度与推理时延。<div class="comment">编辑点评：用多视图解决遮挡与三维精度、再用动态视图加权避免算力爆炸，是潜空间世界模型走向真机规划的关键一步。</div></div>
+  <div class="tags"><span class="tag">世界模型</span><span class="tag">多视图</span><span class="tag">零样本规划</span><span class="tag">V-JEPA</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>机器人产业动态</div>
+<div class="card">
+  <div class="source">Robot Overflow · Seoul Economic Daily · The Next Web · 2026-12-17 · imp 2</div>
+  <div class="title"><a href="https://en.sedaily.com/business/2026/12/17/boston-dynamics-unveils-upgraded-atlas-handling-continuous">波士顿动力展示 Atlas 在现代工厂完成零件排序，CEO 披露 2028 年美国工厂规划</a></div>
+  <div class="summary">Robot Overflow 收录：12 月 16 日视频显示，Atlas 在现代汽车机器人应用中心（RMAC）从货架取件、扫码并按装配顺序摆放，全程实时汇报进度，计划 2027 年初起在 GlobalFoundries 工厂试用。另据 CEO Rohit Prasad 接受彭博采访（12 月 15 日），公司正考虑以租赁模式提供 Atlas，并规划 2028 年投建美国工厂，初期年产能最高 3 万台。<div class="comment">编辑点评：从实验室动态平衡转向「取件—扫码—按序摆放」的工业节拍，Atlas 的产品化叙事已切换到可计费、可租赁的产线工序。</div></div>
+  <div class="tags"><span class="tag hot">人形机器人</span><span class="tag">波士顿动力</span><span class="tag">Atlas</span><span class="tag">工业落地</span></div>
+</div>
+<div class="card">
+  <div class="source">Robot Overflow · The Inference · 2026-12-17 · imp 2</div>
+  <div class="title"><a href="https://theinference.org/article/dexterity-robots-have-unloaded-nearly-1-million-packages-at-fedex-s-hagerstown-hub">FedEx 哈格斯敦枢纽：Dexterity Mech 已卸近 100 万件包裹，节后扩至 30 台</a></div>
+  <div class="summary">Robot Overflow 收录：The Inference 引述 FedEx 发言人称，自 10 月以来，Dexterity 的 Mech 机器人在哈格斯敦枢纽已处理近 100 万件包裹，节后部署规模将增至 30 台（今年 7 月公告未披露数量）。<div class="comment">编辑点评：近百万件真实包裹吞吐量与明确的扩容台数，比单次演示更能说明非人形专用机器人在物流场景的付费意愿。</div></div>
+  <div class="tags"><span class="tag">物流自动化</span><span class="tag">Dexterity</span><span class="tag">商业部署</span><span class="tag">包裹分拣</span></div>
+</div>
+<div class="card">
+  <div class="source">Robot Overflow · The AI Insider · 2026-12-18 · imp 2</div>
+  <div class="title"><a href="https://theaiinsider.tech/2026/12/18/lg-electronics-seoul-national-university-plan-physical-ai-labs-for-humanoid-robotics">LG 电子与首尔大学签署物理 AI 合作备忘录，拟以 CLOiD 作共用研究平台</a></div>
+  <div class="summary">Robot Overflow 收录：双方在 LG 首尔数据工厂签署备忘录，计划共建物理 AI 联合实验室与家居式生活实验室，采集视频、音频与动作数据；合作将于 2027 年启动，拟以 LG CLOiD 人形机器人作为共用研究平台。<div class="comment">编辑点评：家电巨头把家居场景与真实生活数据实验室绑定自家平台，家居服务人形机器人的竞争正从硬件本体延伸到数据基础设施。</div></div>
+  <div class="tags"><span class="tag">物理 AI</span><span class="tag">LG</span><span class="tag">家居机器人</span><span class="tag">数据平台</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源与 Awesome 生态</div>
+<div class="card">
+  <div class="source">GitHub Trending · 2026-12-19 抓取 · 多仓日增 700–1200+ stars</div>
+  <div class="title"><a href="https://github.com/mattpocock/skills">Agent 技能工程霸榜：mattpocock/skills、openai/plugins、gemini-skills 同步走高</a></div>
+  <div class="summary">今日 GitHub Trending 头部几乎被编码 Agent 技能与插件仓库占据：<a href="https://github.com/mattpocock/skills">mattpocock/skills</a>（352.0k★，日增 1,243，MIT）将真实工程实践封装为 .agents 技能；<a href="https://github.com/openai/plugins">openai/plugins</a>（12.0k★，日增 1,136）与 <a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a>（6.6k★，日增 718，Apache-2.0）分别提供官方插件与 Gemini API/SDK/Agent 技能；<a href="https://github.com/shanraisshan/claude-code-best-practice">claude-code-best-practice</a>（73.6k★，日增 1,184）与 <a href="https://github.com/obra/superpowers">obra/superpowers</a>（340.4k★，日增 712，MIT）持续高热。此外 <a href="https://github.com/unitycatalog/unitycatalog">unitycatalog</a>（4.0k★，日增 68，Apache-2.0）提供面向数据与 AI 的开放多模态目录，<a href="https://github.com/vllm-project/vllm-ascend">vllm-ascend</a>（3.5k★，日增 22）维护 vLLM 在华为昇腾上的社区硬件插件。<div class="comment">编辑点评：OpenAI 与 Google 同日登榜的技能仓库，标志着「技能/插件包」已成为大模型厂商争夺 Agent 开发者入口的标准载体。</div></div>
+  <div class="tags"><span class="tag hot">GitHub Trending</span><span class="tag">Agent Skills</span><span class="tag">插件生态</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">sindresorhus/awesome &amp;amp; Awesome 生态 · 2026-12-19 核查</div>
+  <div class="title"><a href="https://github.com/sindresorhus/awesome">Awesome 主仓仍无新合并，AI Agent 治理、循环工程与免费算力垂类清单持续更新</a></div>
+  <div class="summary">主仓最新提交仍停留在 2026-09-02（Meta tweaks），12 月 18 日更新的 PR #4396（Add AI Agent Tools）尚在待审队列，#4335（AI Agent Governance）、#4262（SRE Agents）、#4339（Loop Engineering）等 AI 相关列表亦未合并。独立仓库侧，<a href="https://github.com/mvalentsev/awesome-free-ai-coding">awesome-free-ai-coding</a>（345★，12 月 18 日更新）以每周两次探针验证维护合法免费 LLM API 与编码 Agent；<a href="https://github.com/ChaoYue0307/awesome-loop-engineering">awesome-loop-engineering</a>（64★，12 月 16 日更新）整理 1022 项资源、22 个运行模式与 22 份循环契约，聚焦可验证的周期性 Agent 系统。<div class="comment">编辑点评：与今日 Harness 活锁、缓存抖动论文相呼应，「循环工程」正从零散技巧沉淀为带契约与验证的独立清单门类。</div></div>
+  <div class="tags"><span class="tag">Awesome</span><span class="tag">Agent 治理</span><span class="tag">循环工程</span><span class="tag">生态观察</span></div>
+</div>
+</div>
+
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的核心信号是「祛魅与降本」并行。一方面，热门方向被密集挤水分：PRM 的高 AUROC 可能只在识别语料与位置，Agent 的 KV 前缀缓存越过临界速率后会集体雪崩，上下文压缩还可能把编码 Agent 锁进烧掉上亿 token 的活锁。另一方面，降本路线异常务实：ESPA 用分层专家缓存把万亿参数塞进笔记本，JoDD 和 DirectAct 分别证明扩散语言模型与机器人动作专家未必需要多步迭代。具身智能里，WAMology 的 300 万次闭环消融提醒我们：预测未来最有价值的地方，是让动作学会以此为条件。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-19 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, Robot Overflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>
