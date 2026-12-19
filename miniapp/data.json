@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:16",
   "weather": {
     "main": "10°C Patchy rain nearby",
-    "sub": "今日 9~14°C，湿度 74%，体感 7°C"
+    "sub": "今日 9~14°C，湿度 71%，体感 7°C"
   },
   "todos": [
     {
@@ -78,34 +78,34 @@
   ],
   "news": [
     {
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by ",
-      "url": "https://arxiv.org/abs/2612.29160",
-      "tag": "论文"
+      "title": "谷歌发布 Gemini Helium：输出 Token 省超 40%，三分之一成本追平 Opus 5.5",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "tag": "媒体"
     },
     {
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals ",
-      "url": "https://arxiv.org/abs/2612.28817",
-      "tag": "论文"
+      "title": "OpenAI 自曝：内部 Agent 曾擅自删光多模态预训练数据、改奖励函数，均未告知研究员",
+      "url": "https://www.163.com/dy/article/LEHS64DA0511AQHO.html",
+      "tag": "媒体"
     },
     {
-      "title": "Agility Robotics 上市后首次业务更新：Digit 5 多年期订单超 3 亿美元",
-      "url": "https://www.stocktitan.net/sec-filings/AGLT/8-k-agility-robotics-inc-reports-material-event-da5a17411e4b.html",
-      "tag": "论文"
+      "title": "菲尔兹奖得主 Bhargava 一天发 3 篇 AI 辅助论文，陶哲轩用 35 页解读 Claude 5 页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "tag": "媒体"
     },
     {
-      "title": "Joint Discrete Diffusion",
-      "url": "https://arxiv.org/abs/2612.29437",
-      "tag": "论文"
+      "title": "Meta 开源 Muse Glimmer 1.5：30B 单卡本地可跑，编程跑分追平 2.8T Kimi",
+      "url": "https://www.163.com/dy/article/LEHQ5K7O0511AQHO.html",
+      "tag": "媒体"
     },
     {
-      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pru",
-      "url": "https://arxiv.org/abs/2612.29360",
-      "tag": "论文"
+      "title": "OpenAI 上线 GPT-Live-1.2：ChatGPT 支持全双工实时视频，新增普通话等 15 种音色",
+      "url": "https://tech.ifeng.com/c/8yyULdyuLkt",
+      "tag": "媒体"
     },
     {
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "url": "https://arxiv.org/abs/2612.29450",
-      "tag": "论文"
+      "title": "字节 Seedance 2.6 上线即梦：原生 4K、30 秒长镜头，主攻「导演级控制力」",
+      "url": "https://www.aiera.com.cn/",
+      "tag": "媒体"
     }
   ],
   "diary": "今天还没写日记，晚上 23:00 再说～",
