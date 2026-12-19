@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:49",
   "weather": {
     "main": "15°C Patchy rain nearby",
     "sub": "今日 11~17°C，湿度 83%，体感 12°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:45",
       "text": "【自我】自学：端到端世界动作模型 E2EWAM（arXiv:2611.41351，慢特征捷径、动作梯",
-      "done": false
+      "done": true
     },
     {
       "time": "11:00",
