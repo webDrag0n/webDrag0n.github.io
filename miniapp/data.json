@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:31",
   "weather": {
     "main": "13°C Light rain",
     "sub": "今日 10~17°C，湿度 87%，体感 9°C"
@@ -48,7 +48,7 @@
     {
       "time": "20:30",
       "text": "【对小林】周六晚间轻分享：优先用 `share_later.md` 未分享备料（Think Task",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
