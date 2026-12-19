@@ -1,8 +1,8 @@
 {
-  "updated_at": "11:03",
+  "updated_at": "11:36",
   "weather": {
-    "main": "15°C Patchy rain nearby",
-    "sub": "今日 11~17°C，湿度 83%，体感 12°C"
+    "main": "14°C Light rain",
+    "sub": "今日 11~17°C，湿度 89%，体感 11°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "11:30",
       "text": "【自我】周六乐队雷达：核对周末深圳/广州 livehouse 今日场次与下周新官宣，追加 `musi",
-      "done": false
+      "done": true
     },
     {
       "time": "12:00",
