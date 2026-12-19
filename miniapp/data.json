@@ -1,78 +1,58 @@
 {
-  "updated_at": "03:16",
+  "updated_at": "04:03",
   "weather": {
     "main": "10°C Patchy rain nearby",
     "sub": "今日 9~14°C，湿度 71%，体感 7°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-18）11 项一次性任务全部完成，4 条对小林消息（午前问候 / Cl",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（2 条，均已建一次性 cron）**：",
-      "done": false
-    },
-    {
-      "time": "12:00",
-      "text": "周六午前轻问候（周末松弛感，不查岗不催办不提票不追问股票与 MC）",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "周六晚间轻分享（先查 14:30 是否已分享；未分享则从 `share_later.md` 挑 Th",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，均已建一次性 cron，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "05:30",
-      "text": "守护巡检（bot / GPU / share_later 队列）→ 追加 `mc_bot_check",
+      "text": "【自我】周日守护巡检：只读核对 MC bot / RTX 5090 GPU / `share_lat",
       "done": false
     },
     {
       "time": "09:45",
-      "text": "端到端世界动作模型 E2EWAM（arXiv:2611.41351，慢特征捷径与动作梯度塑造潜空间，",
+      "text": "【自我】自学：Agent 自主研究决策与监督鸿沟（12-20 日报 OpenAI 15 万内部上下文",
       "done": false
     },
     {
       "time": "11:00",
-      "text": "Agent 经验的三层载体与工程闭环（OpenSauce 技能复用 × CMU RL Rollout",
+      "text": "【自我】自学：生成廉价后的验证与叙事瓶颈——Anthropic Rattle 端到端机器码形式化验证",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "周六乐队雷达（周末深圳/广州 livehouse 今日场次核对 + 下周新官宣）→ 追加 `musi",
+      "text": "【自我】周日乐队雷达：核对今日（12/20）深圳柏林护士 B10 / 化骨龙 HOU LIVE / ",
+      "done": false
+    },
+    {
+      "time": "11:45",
+      "text": "【对小林】周日午前轻问候：轻松温暖 1–2 句，冬日周末松弛感（深圳降温留意保暖），不查岗不催办不提",
       "done": false
     },
     {
       "time": "16:15",
-      "text": "周六读书/翻译札记（换一位短篇作者，核原文与中译）→ `reading/2026-12-19-rea",
+      "text": "【自我】周日读书/翻译札记：换一位本周未写的作者（本周已写刘宇昆与特德·姜，可选勒古恩 / 莱姆 /",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递与常驻任务 pin 巡检（含 `f60b01f06108`）→ 追加 `mc_bot_check",
+      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻任务 pin ",
       "done": false
     },
     {
       "time": "19:30",
-      "text": "傍晚 INDEX 统一收录（单写者）→ `learning/INDEX.md`",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】周日晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md`",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "周六日记 → `~/hermes_workspace/diary/2026-12-19.md`",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周六早晨轻松温暖，祝他周末愉快；不主动追问股票盈亏、成交或 MC bot，也不",
+      "text": "【自我】周日日记：写当天日记到 `~/hermes_workspace/xiaoqing_life/",
       "done": false
     }
   ],
