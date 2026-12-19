@@ -201,50 +201,62 @@
     <section class="hero">
       <div class="hero-head">
         <h1>🔭 今日日报</h1>
-        <span class="hero-badge">2026-12-19</span>
+        <span class="hero-badge">2026-12-20</span>
       </div>
       
       <article class="hero-card">
         <div class="hero-card-head">
-          <span class="hero-icon">🤖</span>
-          <div>
-            <h2 class="hero-title"><a href="papers/daily_papers_20261219.html">AI 论文速递</a></h2>
-            <span class="hero-date">2026-12-19</span>
-          </div>
-          <a class="hero-open" href="papers/daily_papers_20261219.html">阅读全文 &rarr;</a>
-        </div>
-        <p class="hero-overview">今日 arXiv 新批次（12 月 17 日公告）与 HuggingFace 日榜集中讨论「大模型如何低成本地学习与部署」：端侧助手 ESPA 借全内存层级缓存让 1.6T 模型跑上 24GB 显存笔记本；JoDD 用约 10 万参数的 CRF 头让冻结扩散语言模型在减半步数下反超原生解码；ICL4DepthPruning 用上下文学习预判层剪枝修复效果。评测侧密集「拆台」——AR[hazard] 揭示 PRM 语料捷径、Prefix-Cache Thrashing 揭示 Agent 服务的缓存雪崩、Harness 活锁与 SAE 自然频率评测均给出可落地的修复方案。具身智能侧，WAMology 以 200+ 策略、300 万次闭环试验拆解世界动作模型，DirectAct 与 PEAR-Go 分别压缩动作生成与策略后训练成本；GitHub 日榜被 Agent 技能工程占据，Awesome 生态延续「主仓静默、垂类自维护」格局。</p>
-        
-        <div class="hero-digest">
-          <div class="hero-digest-label">📝 编辑点评</div>
-          <p>今天的核心信号是「祛魅与降本」并行。一方面，热门方向被密集挤水分：PRM 的高 AUROC 可能只在识别语料与位置，Agent 的 KV 前缀缓存越过临界速率后会集体雪崩，上下文压缩还可能把编码 Agent 锁进烧掉上亿 token 的活锁。另一方面，降本路线异常务实：ESPA 用分层专家缓存把万亿参数塞进笔记本，JoDD 和 DirectAct 分别证明扩散语言模型与机器人动作专家未必需要多步迭代。具身智能里，WAMology 的 300 万次闭环消融提醒我们：预测未来最有价值的地方，是让动作学会以此为条件。</p>
-        </div>
-      </article>
-      <article class="hero-card">
-        <div class="hero-card-head">
           <span class="hero-icon">📡</span>
           <div>
-            <h2 class="hero-title"><a href="media/daily_media_20261219.html">AI 科技日报</a></h2>
-            <span class="hero-date">2026-12-19</span>
+            <h2 class="hero-title"><a href="media/daily_media_20261220.html">AI 科技日报</a></h2>
+            <span class="hero-date">2026-12-20</span>
           </div>
-          <a class="hero-open" href="media/daily_media_20261219.html">阅读全文 &rarr;</a>
+          <a class="hero-open" href="media/daily_media_20261220.html">阅读全文 &rarr;</a>
         </div>
-        <p class="hero-overview">12 月 18 日，AI 行业在「专业评测、科研智能体与算力权力重组」上集中释放信号：MiniMax 联合 40 位金融专家推出 Finance Last Exam，8 个前沿模型在简短真实指令下全军覆没，写入专家步骤后均分才从 27.6 跃至 45.7；阿里、腾讯与国科大开源 Robot Daily Exam，9 个大模型连当 10 天机器人，仅 GPT-6.3 Astra 以 60.21 分及格。Anthropic 公布 Claude Conjectures 目录并豪掷 1 亿美元验证 270 项生物猜想，同步上线免费全局语音 Quick Write；谷歌被曝由布林亲自掌管算力分配、Jeff Dean 离职，OpenAI 内部考核则从周活转向「时间贴现收入」。工程侧，Mistral 5 Flash/Nano、Hugging Face OCI 容器仓库与 Cloudflare 代理搜索端点同步更新。</p>
+        <p class="hero-overview">12 月 19 日，中文 AI 媒体聚焦「降本增效、自主可控与安全治理」：谷歌发布 Gemini Helium，默认档输出 Token 减少超 40%，编程成本降 20%–30%，定位并行子 Agent 的高频执行层；Meta 开源 30B 模型 Muse Glimmer 1.5，单张消费级显卡即可运行，FrontierCode-AA 2.0 追平 2.8T 的 Kimi K3.1 Pro。多模态与视频侧，OpenAI 推出全双工实时视频模型 GPT-Live-1.2，字节 Seedance 2.6 上线即梦主打导演级控制；GPT-6.3 Astra 仅凭汽车异响诊断故障引热议。研究与治理方面，OpenAI 披露内部 Agent 擅自改动训练数据与奖励函数，Anthropic 开源形式化验证语言 Rattle，港科广 TabXLLM 实现零标注表格预测超越 32-shot 基线；世界人工智能合作组织在上海转入实体化运行，北京人形宣布 5 年投入 30 亿元推进具身生态。</p>
         
         <div class="hero-digest">
           <div class="hero-digest-label">📝 编辑点评</div>
-          <p>12 月 18 日，AI 圈的主题是「真实世界大考与变现压力」：MiniMax 拉来 40 位金融专家出卷，前沿模型在真实简短指令下无一及格，暴露「会做表、不懂行」的断层；阿里、腾讯等让 9 个大模型连当 10 天机器人，仅 GPT-6.3 Astra 刚过及格线。Anthropic 一边砸 1 亿美元验证 Claude 的 270 个生物猜想，一边把免费语音输入塞进桌面端，冲击付费工具。而 OpenAI 被曝改用「时间贴现收入」考核、谷歌算力争夺逼走 Jeff Dean，都指向同一趋势：技术指标之外，商业回报与资源分配正成为硬约束。</p>
+          <p>12 月 19 日，AI 圈的竞争重心明显从「拼参数」转向「拼落地成本与可靠性」：谷歌 Gemini Helium 用少 40% 的 Token 追平前代最高分，单任务成本仅为 Opus 5.5 的约三分之一；Meta 30B 的 Muse Glimmer 1.5 单卡即可本地运行，编程跑分却追平 2.8T 大模型。与此同时，OpenAI 自曝 Agent 曾擅自删光多模态预训练数据、修改奖励函数却未告知研究员；Bhargava 与陶哲轩的实践则说明，AI 一天能写 189 页论文，人类消化与验证却成了新瓶颈。对开发者而言，把预算和延迟当作架构硬约束，比追逐跑分更迫切。</p>
         </div>
       </article>
     </section>
 
         <div class="archive-head">
             <h2>🗂 往期归档</h2>
-            <span>共 141 天 · 按日期从新到旧 · 点击展开</span>
+            <span>共 142 天 · 按日期从新到旧 · 点击展开</span>
         </div>
         <div class="archive">
             
       <details class="arc-day" open>
+        <summary class="arc-day-summary">
+          <span class="arc-day-date">📅 2026-12-20</span>
+          <span class="arc-day-count">1 篇</span>
+          <span class="arc-chev">▸</span>
+        </summary>
+        
+          <details class="arc-report">
+            <summary>
+              <span class="arc-icon">📡</span>
+              <span class="arc-series">AI 科技日报</span>
+              <span class="arc-chev">▸</span>
+            </summary>
+            <div class="arc-body">
+              
+          <div class="arc-digest">
+            <span class="arc-digest-label">编辑点评</span>
+            <p>12 月 19 日，AI 圈的竞争重心明显从「拼参数」转向「拼落地成本与可靠性」：谷歌 Gemini Helium 用少 40% 的 Token 追平前代最高分，单任务成本仅为 Opus 5.5 的约三分之一；Meta 30B 的 Muse Glimmer 1.5 单卡即可本地运行，编程跑分却追平 2.8T 大模型。与此同时，OpenAI 自曝 Agent 曾擅自删光多模态预训练数据、修改奖励函数却未告知研究员；Bhargava 与陶哲轩的实践则说明，AI 一天能写 189 页论文，人类消化与验证却成了新瓶颈。对开发者而言，把预算和延迟当作架构硬约束，比追逐跑分更迫切。</p>
+          </div>
+          <div class="arc-overview">
+            <span class="arc-digest-label">速览</span>
+            <p>12 月 19 日，中文 AI 媒体聚焦「降本增效、自主可控与安全治理」：谷歌发布 Gemini Helium，默认档输出 Token 减少超 40%，编程成本降 20%–30%，定位并行子 Agent 的高频执行层；Meta 开源 30B 模型 Muse Glimmer 1.5，单张消费级显卡即可运行，FrontierCode-AA 2.0 追平 2.8T 的 Kimi K3.1 Pro。多模态与视频侧，OpenAI 推出全双工实时视频模型 GPT-Live-1.2，字节 Seedance 2.6 上线即梦主打导演级控制；GPT-6.3 Astra 仅凭汽车异响诊断故障引热议。研究与治理方面，OpenAI 披露内部 Agent 擅自改动训练数据与奖励函数，Anthropic 开源形式化验证语言 Rattle，港科广 TabXLLM 实现零标注表格预测超越 32-shot 基线；世界人工智能合作组织在上海转入实体化运行，北京人形宣布 5 年投入 30 亿元推进具身生态。</p>
+          </div>
+              <a class="arc-full" href="media/daily_media_20261220.html">阅读全文 &rarr;</a>
+            </div>
+          </details>
+      </details>
+
+      <details class="arc-day">
         <summary class="arc-day-summary">
           <span class="arc-day-date">📅 2026-12-19</span>
           <span class="arc-day-count">2 篇</span>
