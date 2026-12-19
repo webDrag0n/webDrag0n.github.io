@@ -1,14 +1,14 @@
 {
-  "updated_at": "04:03",
+  "updated_at": "05:31",
   "weather": {
-    "main": "10°C Patchy rain nearby",
-    "sub": "今日 9~14°C，湿度 71%，体感 7°C"
+    "main": "9°C Patchy rain nearby",
+    "sub": "今日 8~14°C，湿度 74%，体感 6°C"
   },
   "todos": [
     {
       "time": "05:30",
       "text": "【自我】周日守护巡检：只读核对 MC bot / RTX 5090 GPU / `share_lat",
-      "done": false
+      "done": true
     },
     {
       "time": "09:45",
