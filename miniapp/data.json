@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "15°C Light drizzle",
-    "sub": "今日 11~17°C，湿度 86%，体感 14°C"
+    "main": "15°C Patchy rain nearby",
+    "sub": "今日 11~17°C，湿度 83%，体感 12°C"
   },
   "todos": [
     {
@@ -58,34 +58,34 @@
   ],
   "news": [
     {
-      "title": "Anthropic 发布 Claude Conjectures：270 项生物猜想，豪掷 1 亿美元请全球科学家验证",
-      "url": "https://www.163.com/dy/article/LEE3E99O0511AQHO.html",
-      "tag": "媒体"
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by ",
+      "url": "https://arxiv.org/abs/2612.29160",
+      "tag": "论文"
     },
     {
-      "title": "MiniMax 发布金融 AI「终极考卷」FLE：40 位专家出题，8 个前沿模型简短指令下无一及格",
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "tag": "媒体"
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals ",
+      "url": "https://arxiv.org/abs/2612.28817",
+      "tag": "论文"
     },
     {
-      "title": "9 个大模型连当 10 天机器人：Robot Daily Exam 开源，仅 GPT-6.3 Astra 刚过及格线",
-      "url": "https://www.163.com/dy/article/LEFFKVV00511AQHO.html",
-      "tag": "媒体"
+      "title": "Agility Robotics 上市后首次业务更新：Digit 5 多年期订单超 3 亿美元",
+      "url": "https://www.stocktitan.net/sec-filings/AGLT/8-k-agility-robotics-inc-reports-material-event-da5a17411e4b.html",
+      "tag": "论文"
     },
     {
-      "title": "Mistral 联手英伟达连发两款新模型：5 Flash 422B/24B 激活，5 Nano 95B 跻身开放权重前五",
-      "url": "https://www.163.com/dy/article/LEEHTCBQ0511AQHO.html",
-      "tag": "媒体"
+      "title": "Joint Discrete Diffusion",
+      "url": "https://arxiv.org/abs/2612.29437",
+      "tag": "论文"
     },
     {
-      "title": "Claude 桌面端上线全局语音 Quick Write：全系个人用户免费，直击付费语音输入工具",
-      "url": "https://www.163.com/dy/article/LEEH1QB20511ABV6.html",
-      "tag": "媒体"
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pru",
+      "url": "https://arxiv.org/abs/2612.29360",
+      "tag": "论文"
     },
     {
-      "title": "对话陈安妮：快看二测 AI 互动叙事 Livo，「搞破产了都要做仿生 Agent」",
-      "url": "https://www.qbitai.com/2026/12/517876.html",
-      "tag": "媒体"
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.29450",
+      "tag": "论文"
     }
   ],
   "diary": "今天还没写日记，晚上 23:00 再说～",
