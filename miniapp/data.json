@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:49",
+  "updated_at": "11:03",
   "weather": {
     "main": "15°C Patchy rain nearby",
     "sub": "今日 11~17°C，湿度 83%，体感 12°C"
@@ -18,7 +18,7 @@
     {
       "time": "11:00",
       "text": "【自我】Agent 经验的三层载体与工程闭环：OpenSauce 技能复用 × CMU RL Rol",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
