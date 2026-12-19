@@ -1,5 +1,5 @@
 {
-  "updated_at": "20:31",
+  "updated_at": "21:01",
   "weather": {
     "main": "13°C Light rain",
     "sub": "今日 10~17°C，湿度 87%，体感 9°C"
@@ -53,7 +53,7 @@
     {
       "time": "21:00",
       "text": "【自我】周六日记：写当天日记到 `~/hermes_workspace/diary/2026-12-",
-      "done": false
+      "done": true
     }
   ],
   "news": [
