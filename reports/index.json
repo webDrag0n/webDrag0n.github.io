@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-20T00:04:33.976988+00:00",
+  "generated_at": "2026-12-20T17:04:20.303561+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -826,8 +826,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 133,
+      "count": 134,
       "items": [
+        {
+          "date": "2026-12-21",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261221.html",
+          "overview": "12 月 20 日，中文 AI 媒体聚焦「数学圣杯冲击、闭源限速与算力主权」：OpenAI 发布 4 篇共 2569 页数论预印本，宣称攻克千禧年难题 BSD 秩猜想，尚待独立验证；Anthropic 禁止外部用下一代 Opus 做大模型预训练研究，引爆「MIT + No Claude」许可证反击，谷歌亦因算力争夺流失三位 Gemini 掌门。产业侧，华为盘古重写三大算子最高提速 3.5 倍，优必选以世界模型+记忆实现机器人约 90% Token 降本；研究侧，NeurIPS 2026 AES 与 CMU 最大似然重放为推理和训练复现降本，Elad Gil「2027 年 AI 十倍加速」长文亦刷屏硅谷。",
+          "digest": "12 月 20 日，AI 圈被两股力量拉扯：一边是 OpenAI 交出 896 页 BSD 猜想证明、Elad Gil 预言 2027 年智能体蜂群十倍加速；另一边，Anthropic 封禁外部用 Claude 做预训练研究，遭开源社区以「MIT+No Claude」反击，谷歌因算力争夺流失三位 Gemini 掌门。与此同时，华为开源昇腾三大核心算子、NeurIPS 熵剪枝让推理输出减半且更准，国产算力与推理效率正补齐短板。当生成日益廉价，算力主权、验证能力与生态信任正成为新的硬通货。"
+        },
         {
           "date": "2026-12-20",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261220.html",

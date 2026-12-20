@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:04:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:04:20 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-21</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261221.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261221.html</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12 月 20 日，中文 AI 媒体聚焦「数学圣杯冲击、闭源限速与算力主权」：OpenAI 发布 4 篇共 2569 页数论预印本，宣称攻克千禧年难题 BSD 秩猜想，尚待独立验证；Anthropic 禁止外部用下一代 Opus 做大模型预训练研究，引爆「MIT + No Claude」许可证反击，谷歌亦因算力争夺流失三位 Gemini 掌门。产业侧，华为盘古重写三大算子最高提速 3.5 倍，优必选以世界模型+记忆实现机器人约 90% Token 降本；研究侧，NeurIPS 2026 AES 与 CMU 最大似然重放为推理和训练复现降本，Elad Gil「2027 年 AI 十倍加速」长文亦</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-20</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261220.html</link>
