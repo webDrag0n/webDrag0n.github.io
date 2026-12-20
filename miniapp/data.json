@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:48",
   "weather": {
     "main": "9°C Cloudy ",
     "sub": "今日 8~14°C，湿度 72%，体感 6°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:45",
       "text": "【自我】自学：Agent 自主研究决策与监督鸿沟（12-20 日报 OpenAI 15 万内部上下文",
-      "done": false
+      "done": true
     },
     {
       "time": "11:00",
