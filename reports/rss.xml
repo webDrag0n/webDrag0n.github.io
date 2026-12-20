@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:08:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:04:33 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-20</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261220.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261220.html</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <description>周日 arXiv 无新公告，今日从最新批次（12 月 17 日提交）与 HuggingFace 日榜中筛选尚未覆盖的 17 项研究、开源与产业动态。最突出的信号是「世界模型进入压力测试期」：WorldAtlas 以 5,000 项规范横评 44 个模型，揭示画面越精美、相机控制与物理因果越容易失真；Pelican-Sim 2.0 与 LotusTea-Bench 分别补齐开放世界仿真与交互状态记忆。自我进化与对齐同样迎来「反作弊」审计：Grounded Curriculum 用冻结视觉证据替代多数投票，CRISP 与 RL 法官偏置研究则说明 CoT 监控远非万无一失。工程侧，CodeVeri</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-20</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261220.html</link>

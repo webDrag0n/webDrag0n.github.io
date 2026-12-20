@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T17:08:16.217582+00:00",
+  "generated_at": "2026-12-20T00:04:33.981896+00:00",
   "papers": {
-    "date": "2026-12-19",
-    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261219.html",
-    "overview": "今日 arXiv 新批次（12 月 17 日公告）与 HuggingFace 日榜集中讨论「大模型如何低成本地学习与部署」：端侧助手 ESPA 借全内存层级缓存让 1.6T 模型跑上 24GB 显存笔记本；JoDD 用约 10 万参数的 CRF 头让冻结扩散语言模型在减半步数下反超原生解码；ICL4DepthPruning 用上下文学习预判层剪枝修复效果。评测侧密集「拆台」——AR[hazard] 揭示 PRM 语料捷径、Prefix-Cache Thrashing 揭示 Agent 服务的缓存雪崩、Harness 活锁与 SAE 自然频率评测均给出可落地的修复方案。具身智能侧，WAMology 以 200+ 策略、300 万次闭环试验拆解世界动作模型，DirectAct 与 PEAR-Go 分别压缩动作生成与策略后训练成本；GitHub 日榜被 Agent 技能工程占据，Awesome 生态延续「主仓静默、垂类自维护」格局。",
-    "digest": "今天的核心信号是「祛魅与降本」并行。一方面，热门方向被密集挤水分：PRM 的高 AUROC 可能只在识别语料与位置，Agent 的 KV 前缀缓存越过临界速率后会集体雪崩，上下文压缩还可能把编码 Agent 锁进烧掉上亿 token 的活锁。另一方面，降本路线异常务实：ESPA 用分层专家缓存把万亿参数塞进笔记本，JoDD 和 DirectAct 分别证明扩散语言模型与机器人动作专家未必需要多步迭代。具身智能里，WAMology 的 300 万次闭环消融提醒我们：预测未来最有价值的地方，是让动作学会以此为条件。"
+    "date": "2026-12-20",
+    "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261220.html",
+    "overview": "周日 arXiv 无新公告，今日从最新批次（12 月 17 日提交）与 HuggingFace 日榜中筛选尚未覆盖的 17 项研究、开源与产业动态。最突出的信号是「世界模型进入压力测试期」：WorldAtlas 以 5,000 项规范横评 44 个模型，揭示画面越精美、相机控制与物理因果越容易失真；Pelican-Sim 2.0 与 LotusTea-Bench 分别补齐开放世界仿真与交互状态记忆。自我进化与对齐同样迎来「反作弊」审计：Grounded Curriculum 用冻结视觉证据替代多数投票，CRISP 与 RL 法官偏置研究则说明 CoT 监控远非万无一失。工程侧，CodeVerifier 用 9B 生成式验证器提前拦截坏代码，DARC 把边缘世界模型加速至 2.4–3 倍；机器人方向 SwiftWAM 在单张 4090 上跑到 15–30Hz，WISP 让 VLM 直接「写权重」。产业端 Arm 与 Anthropic 将硬件安全标准延伸至机器人，Robot Overflow 融资库新增 Physical Intelligence 15 亿美元轮次。",
+    "digest": "今天最值得读的不是单一模型的跑分，而是几篇给热潮「立规矩」的工作。WorldAtlas 和 LotusTea-Bench 掀开世界模型的一角：画面再逼真，时间一长也会动作失真、状态失忆；CRISP 与 RL 法官偏置研究则提醒，CoT 监控和白盒探针远非万无一失。好消息是工程解法很扎实——9B 代码验证器提前给 RL 喂反馈，SwiftWAM 在单卡 4090 上跑 30Hz 闭环，FOCUS 只用六成数据就把真机成功率拉高 20 个点。具身智能正从堆参数转向把因果、可观测性与实时性做对。"
   },
   "media": {
     "date": "2026-12-20",
