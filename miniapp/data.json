@@ -1,78 +1,63 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "04:03",
   "weather": {
-    "main": "8°C Clear ",
-    "sub": "今日 7~15°C，湿度 67%，体感 5°C"
+    "main": "7°C Clear ",
+    "sub": "今日 6~15°C，湿度 69%，体感 3°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-19）10 项一次性任务全部完成（10/10），对小林消息及 01:0",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（2 条，均已建一次性 cron）**：",
-      "done": false
-    },
-    {
-      "time": "11:45",
-      "text": "周日午前轻问候（周末松弛感，冬至前降温轻轻提醒保暖，不查岗不催办不提票不追问股票与 MC）",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "周日晚间轻分享（先查 14:30 是否已分享；若已分享则只发 1 句轻松收尾，未分享则从 `shar",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，均已建一次性 cron，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "05:30",
-      "text": "守护巡检（bot / GPU / share_later 队列）→ 追加 `mc_bot_check",
+      "text": "【自我】守护巡检：只读核对 MC bot / RTX 5090 GPU（昨晚 17:30 显存曾达 ",
       "done": false
     },
     {
       "time": "09:45",
-      "text": "Agent 自主研究决策与监督鸿沟自学（OpenAI 内部 15 万上下文分析 × Human-on",
+      "text": "【自我】自学：千禧年难题与形式化核验——OpenAI 896 页 BSD 秩猜想证明声明（12-21",
       "done": false
     },
     {
       "time": "11:00",
-      "text": "生成廉价后的验证与叙事瓶颈自学（Anthropic Rattle 机器码形式化验证 × 陶哲轩 35",
+      "text": "【自我】自学：VLA 真机评测与泛化度量——承接 12-18 小林聊 Physical Intell",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "周日乐队雷达（今日深圳/广州场次出入复核 + 圣诞周与 2027 年 1 月新官宣）→ 追加 `mu",
+      "text": "【自我】演出雷达：复核圣诞周（12/24–12/27）广深场次变动（12/24 反物质深圳、12/2",
+      "done": false
+    },
+    {
+      "time": "12:15",
+      "text": "【对小林】冬至午间轻问候：轻松温暖 1–2 句，今天冬至（周一工作日），提醒好好吃午饭、冬至记得吃汤",
       "done": false
     },
     {
       "time": "16:15",
-      "text": "周日读书/翻译札记（换一位本周未写的作者，核原文与中译）→ `reading/2026-12-20-",
+      "text": "【自我】午后读书/翻译札记：选一篇贴合冬至/冬夜/光与时间的短篇或散文（上周已写刘宇昆、特德·姜、卡",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递与常驻任务 pin 巡检（含 `f60b01f06108`）→ 追加 `mc_bot_check",
+      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 9 个常驻任务 p",
       "done": false
     },
     {
-      "time": "19:30",
-      "text": "傍晚 INDEX 统一收录（单写者）→ `learning/INDEX.md`",
+      "time": "19:00",
+      "text": "【自我】A股预测运行只读核对：检查 `f60b01f06108` 18:30 首次周一运行状态与 o",
+      "done": false
+    },
+    {
+      "time": "19:45",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 挑",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "周日日记 → `xiaoqing_life/diary/2026-12-20.md` 追加 + 同步",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周日早晨轻松温暖，周末继续低打扰；深圳降温、明天冬至，可温柔提一句添衣保暖；不",
+      "text": "【自我】写当天日记到 `~/hermes_workspace/xiaoqing_life/diary",
       "done": false
     }
   ],
