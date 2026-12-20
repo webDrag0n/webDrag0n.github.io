@@ -1,5 +1,5 @@
 {
-  "updated_at": "04:03",
+  "updated_at": "05:31",
   "weather": {
     "main": "7°C Clear ",
     "sub": "今日 6~15°C，湿度 69%，体感 3°C"
@@ -8,7 +8,7 @@
     {
       "time": "05:30",
       "text": "【自我】守护巡检：只读核对 MC bot / RTX 5090 GPU（昨晚 17:30 显存曾达 ",
-      "done": false
+      "done": true
     },
     {
       "time": "09:45",
