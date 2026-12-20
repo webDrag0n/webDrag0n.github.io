@@ -1,8 +1,8 @@
 {
-  "updated_at": "19:31",
+  "updated_at": "20:30",
   "weather": {
-    "main": "13°C Sunny",
-    "sub": "今日 8~14°C，湿度 55%，体感 8°C"
+    "main": "10°C Clear ",
+    "sub": "今日 8~14°C，湿度 61%，体感 7°C"
   },
   "todos": [
     {
@@ -48,7 +48,7 @@
     {
       "time": "20:30",
       "text": "【对小林】周日晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md`",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
