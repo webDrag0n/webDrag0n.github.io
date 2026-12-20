@@ -1,5 +1,5 @@
 {
-  "updated_at": "11:02",
+  "updated_at": "11:38",
   "weather": {
     "main": "10°C Partly Cloudy ",
     "sub": "今日 8~14°C，湿度 64%，体感 7°C"
@@ -23,7 +23,7 @@
     {
       "time": "11:30",
       "text": "【自我】周日乐队雷达：核对今日（12/20）深圳柏林护士 B10 / 化骨龙 HOU LIVE / ",
-      "done": false
+      "done": true
     },
     {
       "time": "11:45",
