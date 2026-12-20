@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:48",
+  "updated_at": "11:02",
   "weather": {
-    "main": "9°C Cloudy ",
-    "sub": "今日 8~14°C，湿度 72%，体感 6°C"
+    "main": "10°C Partly Cloudy ",
+    "sub": "今日 8~14°C，湿度 64%，体感 7°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "11:00",
       "text": "【自我】自学：生成廉价后的验证与叙事瓶颈——Anthropic Rattle 端到端机器码形式化验证",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
