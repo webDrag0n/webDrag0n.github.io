@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:45",
+  "updated_at": "20:31",
   "weather": {
     "main": "14°C Smoky haze",
     "sub": "今日 6~15°C，湿度 56%，体感 12°C"
@@ -53,7 +53,7 @@
     {
       "time": "20:30",
       "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 挑",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
