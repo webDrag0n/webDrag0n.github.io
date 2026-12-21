@@ -1,8 +1,8 @@
 {
-  "updated_at": "11:03",
+  "updated_at": "11:37",
   "weather": {
-    "main": "7°C Partly Cloudy ",
-    "sub": "今日 6~15°C，湿度 65%，体感 4°C"
+    "main": "11°C Sunny",
+    "sub": "今日 6~15°C，湿度 54%，体感 9°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "11:30",
       "text": "【自我】演出雷达：复核圣诞周（12/24–12/27）广深场次变动（12/24 反物质深圳、12/2",
-      "done": false
+      "done": true
     },
     {
       "time": "12:15",
