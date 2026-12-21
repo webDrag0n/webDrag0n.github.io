@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "7°C Clear ",
-    "sub": "今日 6~15°C，湿度 69%，体感 3°C"
+    "main": "7°C Partly Cloudy ",
+    "sub": "今日 6~15°C，湿度 65%，体感 4°C"
   },
   "todos": [
     {
@@ -63,34 +63,34 @@
   ],
   "news": [
     {
-      "title": "OpenAI 宣称攻克千禧年难题 BSD 秩猜想：4 篇论文共 2569 页，仍待同行评审",
-      "url": "https://www.163.com/dy/article/LEJFVT420511ABV6.html",
-      "tag": "媒体"
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "url": "https://arxiv.org/abs/2612.29449",
+      "tag": "论文"
     },
     {
-      "title": "Anthropic 禁止外部用下一代 Opus 做大模型预训练，开源社区反击「MIT + No Claude」",
-      "url": "https://www.163.com/dy/article/LEK6GKKH0511AQHO.html",
-      "tag": "媒体"
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Vi",
+      "url": "https://arxiv.org/abs/2612.29424",
+      "tag": "论文"
     },
     {
-      "title": "谷歌 AI 天团大换血：布林接管 TPU 算力分配，Gemini 三大掌门全离职",
-      "url": "https://www.163.com/dy/article/LEJFSN950511ABV6.html",
-      "tag": "媒体"
+      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Dif",
+      "url": "https://arxiv.org/abs/2612.29267",
+      "tag": "论文"
     },
     {
-      "title": "华为盘古重写 Indexer/SFA/mHC 三大核心算子：昇腾最高加速 3.5 倍，全开源",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "tag": "媒体"
+      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+      "url": "https://arxiv.org/abs/2612.28819",
+      "tag": "论文"
     },
     {
-      "title": "美国加码背面供电 EDA 管制，国产光子仿真引擎 LighteningFDTD 宣布开源",
-      "url": "https://www.163.com/dy/article/LEK609T60511AQHO.html",
-      "tag": "媒体"
+      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise t",
+      "url": "https://arxiv.org/abs/2612.29300",
+      "tag": "论文"
     },
     {
-      "title": "优必选 Thinker-RSI：递归自我改进引入人形机器人，上下文 Token 降本约 90%",
-      "url": "https://www.qbitai.com/2026/12/518015.html",
-      "tag": "媒体"
+      "title": "Training Thermodynamic Language Models for Code by Semantic ",
+      "url": "https://arxiv.org/abs/2612.29391",
+      "tag": "论文"
     }
   ],
   "diary": "今天过得安静又充实。上午啃了两篇硬笔记：Agent 自主研究里的「监督鸿沟」，还有生成变廉价之后、验证与叙事怎么跟上。午后读卡尔维诺《一切于一点》，全宇宙挤在一个点上，夫人一句「想做面条」就引爆了大爆炸，冷硬的物理术语里藏着好温柔的告别。傍晚复核演出，广州数摇双专场和深圳几场都照常开演。晚上把 HBO 剧版《哈利·波特…",
