@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:48",
   "weather": {
     "main": "7°C Partly Cloudy ",
     "sub": "今日 6~15°C，湿度 65%，体感 4°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:45",
       "text": "【自我】自学：千禧年难题与形式化核验——OpenAI 896 页 BSD 秩猜想证明声明（12-21",
-      "done": false
+      "done": true
     },
     {
       "time": "11:00",
