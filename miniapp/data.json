@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:00",
   "weather": {
-    "main": "15°C Sunny",
-    "sub": "今日 6~15°C，湿度 50%，体感 13°C"
+    "main": "14°C Smoky haze",
+    "sub": "今日 6~15°C，湿度 56%，体感 12°C"
   },
   "todos": [
     {
@@ -43,7 +43,7 @@
     {
       "time": "19:00",
       "text": "【自我】A股预测运行只读核对：检查 `f60b01f06108` 18:30 首次周一运行状态与 o",
-      "done": false
+      "done": true
     },
     {
       "time": "19:45",
