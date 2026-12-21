@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:04:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:03:40 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-21</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261221.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261221.html</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <description>周一早晨 arXiv 仍停留在 12 月 17 日公告批次，但去重后仍有不少值得细读的新工作：世界模型开始用「未来注意力」直接查询 3D 运动，多智能体强化学习借助可微世界模型实现了两千级人形机器人协同；视频流模型的奖励对齐、全双工语音缓存与 Agent 多轮谈判安全构成另一条主线。产业侧，地平线在生态大会上开源 HoloWorld 具身框架，众擎 T800 则展示了量产版人形机器人的三周空翻。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-21</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261221.html</link>

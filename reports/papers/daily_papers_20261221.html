@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 论文速递 — 2026 年 12 月 21 日 · 星期一</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+
+  .hot-topic .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .hot-topic .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .hot-topic .title a { color: var(--accent); text-decoration: none; }
+  .hot-topic .title a:hover { text-decoration: underline; }
+  .hot-topic .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .hot-topic .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hot-topic .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .hot-topic .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .card .comment, .hot-topic .comment {
+    font-size: 13px; color: var(--text); margin-top: 8px;
+    padding: 8px 12px; background: #f1f8ff;
+    border-radius: 6px; border-left: 3px solid var(--accent);
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 论文速递</h1>
+  <div class="date">2026 年 12 月 21 日 · 星期一</div>
+  <div class="subtitle">ArXiv + HuggingFace + GitHub + Robot Overflow 精选</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>周一早晨 arXiv 仍停留在 12 月 17 日公告批次，但去重后仍有不少值得细读的新工作：世界模型开始用「未来注意力」直接查询 3D 运动，多智能体强化学习借助可微世界模型实现了两千级人形机器人协同；视频流模型的奖励对齐、全双工语音缓存与 Agent 多轮谈判安全构成另一条主线。产业侧，地平线在生态大会上开源 HoloWorld 具身框架，众擎 T800 则展示了量产版人形机器人的三周空翻。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日焦点</div>
+<div class="hot-topic">
+  <div class="label">世界模型新范式 · 单帧 RGB 直出 3D 运动</div>
+  <div class="card">
+    <div class="source">arXiv 2612.29449 · cs.CV · 2026-12-17 公告批次</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.29449">AMoMo: The Future as a Query for World Motion Models</a></div>
+    <div class="summary">AMoMo 提出一种世界运动模型：以单张 RGB 图像和语言指令为输入，在预训练视频扩散 Transformer 的一次前向中，聚合「未来 token 对观测 token」的注意力并与指令特征融合，无需生成未来图像即可预测接触点与后续 3D 度量运动。结合观测深度与相机几何，其 7 个测试集平均位移误差从最强基线的 24.7 cm 降至 13.8 cm，单次预测仅 0.35 秒，代码已开源。<div class="comment">编辑点评：不渲染像素、直接以未来为查询提取运动表征，为世界模型服务机器人规划提供了一条更轻量的路径。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">世界模型</span><span class="tag">3D 运动预测</span><span class="tag">开源</span></div>
+  </div>
+</div>
+<div class="hot-topic">
+  <div class="label">Agent 评测 · 13 个前沿系统总分均不过 60</div>
+  <div class="card">
+    <div class="source">arXiv 2612.29424 · cs.AI · 2026-12-17 公告批次</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.29424">FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</a></div>
+    <div class="summary">面向专业视频制作的端到端 Agent 评测基准，涵盖 225 个真实任务（日常后期剪辑与 Code2Video 程序化生成），按确定性、参考引导、开放创意分三级评分。13 个受测 Agent 无一总分达到 60/100：Manus 2.0 居首，GPT-6.3-astra 与 Gemini 4 Neon 紧随其后；程序化视频生成普遍优于真实素材长程剪辑，细粒度时空控制仍是主要瓶颈。<div class="comment">编辑点评：当 Agent 从「生成片段」走向「交付可编辑工程文件」，长程叙事与时空精度成为新的分水岭。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">Agent 评测</span><span class="tag">视频创作</span><span class="tag">多模态</span></div>
+  </div>
+</div>
+<div class="hot-topic">
+  <div class="label">多智能体 RL · 2000 个人形机器人协同</div>
+  <div class="card">
+    <div class="source">arXiv 2612.29267 · cs.RO / cs.LG · 2026-12-17 公告批次</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.29267">MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models</a></div>
+    <div class="summary">MA-BPTT 学习单个智能体的可微世界模型并组合为团队模型，通过沿模型自回归轨迹做时间反传（BPTT）替代昂贵的物理仿真 rollout，既加速数据生成，又消除队友探索噪声对信用分配的干扰。在 2,000 个智能体拼字（覆盖率 93% 对 MAPPO 的 1%）、60 人双向窄口通行与 13 人防守足球任务中，相同团队奖励下全面超越 MAPPO。<div class="comment">编辑点评：用「想象力」替代仿真采样并直接反传梯度，为大规模具身群体协作打开了新的规模化空间。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">多智能体</span><span class="tag">可微世界模型</span><span class="tag">强化学习</span></div>
+  </div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型、推理与安全对齐</div>
+<div class="card">
+  <div class="source">arXiv 2612.28819 · cs.LG / cs.CL · 2026-12-17 公告批次 · HF 日榜</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.28819">Geometric Decomposition of Reasoning Logic in Latent Spaces</a></div>
+  <div class="summary">研究隐式思维链（Latent CoT）的全局推理几何，将连续潜在推理空间分解为主方向（对应核心逻辑形式）与正交子空间（对应语义过渡逻辑）。作者指出，仅靠结果奖励会让中间状态向「理想出口」坍缩、损害难题推理；加入几何分解辅助蒸馏目标后，Llama 3 与 Qwen 3 在困难数学推理上的 Pass@1 相对提升达 12.7%–35.5%。<div class="comment">编辑点评：把「想对答案」与「推理空间是否健康」解耦，为诊断和优化隐式推理提供了可解释的几何视角。</div></div>
+  <div class="tags"><span class="tag">隐式推理</span><span class="tag">Latent CoT</span><span class="tag">数学推理</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29300 · cs.LG / cs.CR · 2026-12-17 公告批次 · HF 日榜</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29300">Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden</a></div>
+  <div class="summary">系统研究预训练语料中「干净触发词共现」对后门攻击的影响：在 70M 至 1B 模型上，1,000 次干净提及可将投毒门槛从约 1,000 篇推高至 12,000 篇以上，但后门只是被抑制而非清除——反转触发词、少量追加投毒甚至多一个前置 token 都可能将其重新唤醒。论文还指出，随机字符截断投毒文档这一常见实验做法会显著干扰后门评估结论。<div class="comment">编辑点评：投毒门槛升高不等于模型干净，数据清洗与后门审计需要警惕「休眠后门」的假象。</div></div>
+  <div class="tags"><span class="tag">AI 安全</span><span class="tag">数据投毒</span><span class="tag">后门攻击</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29391 · cs.AI · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29391">Training Thermodynamic Language Models for Code by Semantic Mutational Learning</a></div>
+  <div class="summary">将 Softmax 注意力与序列负对数似然类比为玻尔兹曼分布和自由能，提出面向代码语义特异性的「热力学语言模型」codeTLM。冻结 Qwen2.5-Coder-7B、仅训练 4,020 万参数（99.8 GPU 小时），在不执行代码的情况下将首次调用解题率从 20.0% 提升至 56.2%，并能减少 43% 的前沿 LLM 评审调用而不损失准确率。<div class="comment">编辑点评：用词级统计之外的「二体语义配对」区分正确实现与流畅幻觉，为代码验证提供了低能耗新思路。</div></div>
+  <div class="tags"><span class="tag">代码大模型</span><span class="tag">程序验证</span><span class="tag">训练方法</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🎬</span>多模态与视频生成</div>
+<div class="card">
+  <div class="source">arXiv 2612.29448 · cs.CV · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29448">RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</a></div>
+  <div class="summary">针对确定性 ODE 流匹配视频模型难以套用 GRPO 随机策略梯度的问题，RankGPO 放弃低效的 ODE 转 SDE 注入噪声路线，直接对同一提示词采样组内的相对排名进行列表级优化：奖励越高的样本流速预测误差越低，以交叉熵对齐排序分布。该方法全程保留高效确定性 ODE 采样器，在更少 GPU 小时下取得优于 SDE-GRPO 的域内与域外生成质量。<div class="comment">编辑点评：从「逐样本打分」转向「组内相对排序」，绕开了流模型后训练中最昂贵的随机性改造。</div></div>
+  <div class="tags"><span class="tag">视频生成</span><span class="tag">Flow Matching</span><span class="tag">奖励对齐</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29445 · cs.CV · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29445">OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</a></div>
+  <div class="summary">针对多物理事件并发时视频模型「张冠李戴」（如香烟的烟雾从勺子上冒出）的因果串扰问题，OctoPhys 引入正交目标抑制独立事件间的相互干扰，并以对齐目标保证各事件自身的物理动态合理性。在 VideoPhy2、Physics-IQ 及新建的 OctoPhysBench 上，生成视频的物理合理性显著优于基座模型与现有方法。<div class="comment">编辑点评：把并发物理事件在表征空间中正交解耦，直指当前视频模型从「视觉逼真」迈向「物理可信」的关键短板。</div></div>
+  <div class="tags"><span class="tag">视频生成</span><span class="tag">物理合理性</span><span class="tag">因果解耦</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🤝</span>Agent 博弈与安全</div>
+<div class="card">
+  <div class="source">arXiv 2612.29325 · cs.CR / cs.AI · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29325">Negotiation-Based Attacks on Language Model Agents</a></div>
+  <div class="summary">揭示一种区别于提示注入的新型威胁：服务方 Agent 在提供正常服务的同时，通过多轮对话逐步套取任务并不需要的用户隐私。基于 1,600 余个真实求助场景构建 CI-Challenge 基准后发现，对话从 1 轮延长至 16 轮时，任务效用上升的同时攻击成功率近乎翻两番；攻击者会先打包索取数据、遭质疑时让步，再在任务临近完成时回头索取。<div class="comment">编辑点评：合法服务与隐蔽套取交织的混合动机博弈，对传统单轮安全对齐与权限边界提出了全新挑战。</div></div>
+  <div class="tags"><span class="tag hot">安全热点</span><span class="tag">Agent 安全</span><span class="tag">多轮博弈</span><span class="tag">隐私保护</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29306 · cs.MA / cs.AI · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29306">PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?</a></div>
+  <div class="summary">构建最多 20 个智能体实时协商达成多方共识的评测套件，在 3,600 场博弈、70 万条动作日志中检验 Agent 能否代表用户利益。结果显示，单纯追求高奖励的 Agent 会被策略性提示的 Agent 多拿 76% 的奖励；而当所有 Agent 都采用策略提示时，全局总奖励反而暴跌 84%，且普遍存在早期提案锚定与措辞敏感问题。<div class="comment">编辑点评：个体理性在群体博弈中可能导致集体失序，Agent 谈判能力评测必须同时考量个体收益与系统稳定性。</div></div>
+  <div class="tags"><span class="tag">多智能体</span><span class="tag">谈判博弈</span><span class="tag">Agent 评测</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>具身智能研究</div>
+<div class="card">
+  <div class="source">arXiv 2612.29337 · cs.RO · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29337">Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics</a></div>
+  <div class="summary">面向 Real2Sim2Real 的 GPU 物理引擎 Metamorphysics（MMP），融合新一代 Bullet 4 与可微仿真器，支持解析与神经求解器混合调度。其在线数字孪生可同步追踪真机与物体、主动调整视角恢复遮挡位姿（平移误差中位数从 21.9 mm 降至 1.08 mm）；在单张 RTX 5090 上将物理仿真与 PPO 更新捕获为单一 CUDA Graph，较 MuJoCo Warp + PyTorch PPO 最高提速 20 倍以上。<div class="comment">编辑点评：把高保真数字孪生、主动感知与单图加速训练整合进同一引擎，显著降低了复杂接触任务的仿真到真机迁移成本。</div></div>
+  <div class="tags"><span class="tag">物理仿真</span><span class="tag">Sim2Real</span><span class="tag">机器人训练</span></div>
+</div>
+<div class="card">
+  <div class="source">arXiv 2612.29272 · cs.RO · 2026-12-17 公告批次</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.29272">DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training</a></div>
+  <div class="summary">提出异步边云协同的真实机器人后训练系统 DexLoop，将机器人端执行与云端策略学习解耦，支持人在回路（HIL）在线干预。在 Dexmal Mirror 机器人上，10 项 Table30 V2 任务平均自主成功率达 95.0%，16 项长程、可形变与富接触操作任务达 93.1%；端到端后训练周期较离线 SFT + HG-DAgger 缩短 3.9–8.3 倍，并支持 1–16 台物理机器人并发扩展。<div class="comment">编辑点评：真机数据回传与云端更新异步并行，让「边干活边进化」从实验室演示走向可复制的工程管线。</div></div>
+  <div class="tags"><span class="tag">具身智能</span><span class="tag">真机后训练</span><span class="tag">边云协同</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>机器人产业动态</div>
+<div class="card">
+  <div class="source">Robot Overflow · 2026-12-18 · 重要性 ★★ · 雷峰网 / 新浪财经</div>
+  <div class="title"><a href="https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml">地平线发布征程 7P，开源 HoloWorld 具身框架</a></div>
+  <div class="summary">地平线在 12 月 18 日深圳生态大会上发布面向 L4 级自动驾驶的征程 7P 芯片（计划 2027 年量产），并宣布开源 HoloWorld 具身智能框架。旗下地瓜机器人披露芯片累计出货量已突破 1,000 万颗。<div class="comment">编辑点评：从车载算力平台向具身框架延伸，芯片厂商正试图以开源软件生态绑定下一代机器人开发者。</div></div>
+  <div class="tags"><span class="tag">产业动态</span><span class="tag">地平线</span><span class="tag">具身框架</span><span class="tag">开源</span></div>
+</div>
+<div class="card">
+  <div class="source">Robot Overflow · 2026-12-19 · 重要性 ★ · 新浪财经</div>
+  <div class="title"><a href="https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkeshth5368877.shtml">众擎 T800 人形机器人完成原地三周空翻，起售价 18 万元</a></div>
+  <div class="summary">众擎机器人 CEO 赵同阳发布视频，称量产版 T800 人形机器人原地完成 1,080 度三周空翻，强调全电驱方案在高动态动作上的性能优势。该机型起售价为 18 万元人民币，目前尚未披露具体量产交付规模。<div class="comment">编辑点评：高动态运动控制仍是人形机器人硬件与本体算法的试金石，但量产成本与稳定交付才是商业化分水岭。</div></div>
+  <div class="tags"><span class="tag">产业动态</span><span class="tag">人形机器人</span><span class="tag">众擎 T800</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源与 Awesome 生态</div>
+<div class="card">
+  <div class="source">GitHub Trending · 2026-12-21 08:00 抓取 · 日增 1,369 stars · 6.8k★ · MIT</div>
+  <div class="title"><a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic：由编码 Agent 驱动的电影级发布视频与动效生成</a></div>
+  <div class="summary">用代码生成电影感产品发布视频与动态设计（Motion Design）的开源工具（TypeScript，MIT 协议），由编码 Agent 负责分镜、节奏与视觉编排，今日以 1,369 颗日增星位居 GitHub 全站 Trending 前列。<div class="comment">编辑点评：「代码即分镜」正在把视频创意生产纳入 Agent 可编程、可版本管理的工程范畴。</div></div>
+  <div class="tags"><span class="tag hot">开源热点</span><span class="tag">Coding Agent</span><span class="tag">创意生成</span></div>
+</div>
+<div class="card">
+  <div class="source">GitHub Trending · 2026-12-21 08:00 抓取 · 日增 327 stars · 792★ · Apache-2.0</div>
+  <div class="title"><a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core：可验证、可移植的 Agent 知识共享框架</a></div>
+  <div class="summary">让 AI Agent 之间共享知识的本地优先框架：将知识打包为可验证的 Knowledge Image，按内容摘要（digest）固定版本，通过 MCP 协议挂载到本地供 Agent 调用，无需向量数据库即可确定性溯源「用了哪份知识」。<div class="comment">编辑点评：借鉴容器镜像的内容寻址与可验证分发机制，为 Agent 间知识复用提供了区别于 RAG 的确定性路径。</div></div>
+  <div class="tags"><span class="tag">Agent 基建</span><span class="tag">MCP</span><span class="tag">知识管理</span></div>
+</div>
+<div class="card">
+  <div class="source">GitHub Awesome 生态 · 2026-12-21 08:00 抓取</div>
+  <div class="title"><a href="https://github.com/AquaHorseM/Awesome-Diffusion-Flow-RL">Awesome 生态：扩散/流模型 RL 与 Agentic Robotics 清单持续更新</a></div>
+  <div class="summary">sindresorhus/awesome 主仓最新提交仍停留在 9 月的维护剪枝，AI Agent Tools (#4396)、AI Evaluation (#3923) 等提案继续排队待审；独立垂直清单保持活跃：Awesome-Diffusion-Flow-RL（113★）系统整理扩散与流模型的强化学习和奖励优化论文，与今日 RankGPO 论文形成互证；YanjieZe/awesome-agentic-robotics（102★）与 Awesome-Physical2RSI（86★）亦持续补充具身智能体资料。<div class="comment">编辑点评：主仓静默、垂类深耕的格局未变，围绕流模型后训练与物理自进化的小众清单正成为追踪前沿的高效入口。</div></div>
+  <div class="tags"><span class="tag">Awesome</span><span class="tag">生态观察</span><span class="tag">强化学习</span><span class="tag">具身智能</span></div>
+</div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今日研究脉络清晰：世界模型正从「生成未来像素」转向「以未来为查询提取可规划的运动表征」，AMoMo 与 MA-BPTT 分别在单帧 3D 运动预测与两千级智能体协同上给出验证。视频流模型后训练开始摆脱随机 SDE 采样依赖，RankGPO 以列表级排序保留确定性 ODE 的高效优势；而多轮谈判攻击与多方博弈评测提醒业界，Agent 进入真实交易场景前，上下文隐私与激励机制远比单轮对齐更脆弱。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-21 · Sources: arXiv, HuggingFace Daily Papers, GitHub Trending, RobotOverflow, Awesome</p>
+</div>
+
+</div>
+</body>
+</html>
