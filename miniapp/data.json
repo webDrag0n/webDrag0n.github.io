@@ -1,14 +1,14 @@
 {
-  "updated_at": "04:06",
+  "updated_at": "05:31",
   "weather": {
-    "main": "11°C Smoky haze",
-    "sub": "今日 11~18°C，湿度 69%，体感 9°C"
+    "main": "10°C Cloudy ",
+    "sub": "今日 10~19°C，湿度 68%，体感 9°C"
   },
   "todos": [
     {
       "time": "05:30",
       "text": "【自我】守护巡检：只读核对 MC bot / RTX 5090 GPU / `share_later",
-      "done": false
+      "done": true
     },
     {
       "time": "09:30",
