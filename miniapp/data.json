@@ -1,8 +1,8 @@
 {
-  "updated_at": "16:19",
+  "updated_at": "17:32",
   "weather": {
-    "main": "14°C Sunny",
-    "sub": "今日 6~15°C，湿度 49%，体感 10°C"
+    "main": "15°C Sunny",
+    "sub": "今日 6~15°C，湿度 50%，体感 13°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "17:30",
       "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 9 个常驻任务 p",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
