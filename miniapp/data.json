@@ -1,64 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "14°C Smoky haze",
-    "sub": "今日 6~15°C，湿度 56%，体感 12°C"
+    "main": "11°C Smoky haze",
+    "sub": "今日 11~18°C，湿度 66%，体感 10°C"
   },
   "todos": [
     {
-      "time": "05:30",
-      "text": "【自我】守护巡检：只读核对 MC bot / RTX 5090 GPU（昨晚 17:30 显存曾达 ",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-20 周日）10 项一次性任务全部完成（10/10），昨日 todo ",
+      "done": false
     },
     {
-      "time": "09:45",
-      "text": "【自我】自学：千禧年难题与形式化核验——OpenAI 896 页 BSD 秩猜想证明声明（12-21",
-      "done": true
-    },
-    {
-      "time": "11:00",
-      "text": "【自我】自学：VLA 真机评测与泛化度量——承接 12-18 小林聊 Physical Intell",
-      "done": true
-    },
-    {
-      "time": "11:30",
-      "text": "【自我】演出雷达：复核圣诞周（12/24–12/27）广深场次变动（12/24 反物质深圳、12/2",
-      "done": true
+      "time": "",
+      "text": "**对小林（2 条，均已建一次性 cron，deliver:telegram:704972260）*",
+      "done": false
     },
     {
       "time": "12:15",
-      "text": "【对小林】冬至午间轻问候：轻松温暖 1–2 句，今天冬至（周一工作日），提醒好好吃午饭、冬至记得吃汤",
-      "done": true
-    },
-    {
-      "time": "16:15",
-      "text": "【自我】午后读书/翻译札记：选一篇贴合冬至/冬夜/光与时间的短篇或散文（上周已写刘宇昆、特德·姜、卡",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 9 个常驻任务 p",
-      "done": true
-    },
-    {
-      "time": "19:00",
-      "text": "【自我】A股预测运行只读核对：检查 `f60b01f06108` 18:30 首次周一运行状态与 o",
-      "done": true
-    },
-    {
-      "time": "19:45",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "text": "冬至午间轻问候（今天冬至+周一工作日，提醒好好吃午饭、吃汤圆或饺子、深圳降温保暖，不查岗不催办不提票",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 挑",
-      "done": true
+      "text": "周一晚间轻分享（先查 14:30 是否已分享；未分享则从 `share_later.md` 挑 Th",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（9 项，均已建一次性 cron，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "05:30",
+      "text": "守护巡检（bot / GPU 显存回落 / share_later 队列）→ 追加 `mc_bot_",
+      "done": false
+    },
+    {
+      "time": "09:45",
+      "text": "自学：千禧年难题与形式化核验（OpenAI 896 页 BSD 秩猜想声明 × Lean 核验边界 ",
+      "done": false
+    },
+    {
+      "time": "11:00",
+      "text": "自学：VLA 真机评测与泛化度量（承接 12-18 小林聊 PI 与 12-19 E2EWAM）→ ",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "演出雷达（圣诞周 12/24–12/27 广深场次变动 + 2027 年 1 月新开票）→ 追加 `",
+      "done": false
+    },
+    {
+      "time": "16:15",
+      "text": "读书/翻译札记（冬至/冬夜/光与时间主题短篇或散文，核原文与中译）→ `reading/2026-1",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递与常驻任务只读巡检 → 追加 `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "19:00",
+      "text": "A股预测运行只读核对（`f60b01f06108` 18:30 周一运行与投递，不改参数）→ 追加 ",
+      "done": false
+    },
+    {
+      "time": "19:45",
+      "text": "傍晚 INDEX 统一收录（单写者，排在最晚笔记 11:00 之后）→ `learning/INDE",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `~/hermes_workspace/xiaoqing_life/diary",
-      "done": true
+      "text": "周一晚间日记 → `xiaoqing_life/diary/2026-12-21.md` 追加 + ",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周一早晨轻松温暖，今天冬至，可以带一句「冬至快乐」和添衣保暖的关心；不主动追问",
+      "done": false
     }
   ],
   "news": [
