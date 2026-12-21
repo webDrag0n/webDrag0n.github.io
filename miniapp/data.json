@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:48",
+  "updated_at": "11:03",
   "weather": {
     "main": "7°C Partly Cloudy ",
     "sub": "今日 6~15°C，湿度 65%，体感 4°C"
@@ -18,7 +18,7 @@
     {
       "time": "11:00",
       "text": "【自我】自学：VLA 真机评测与泛化度量——承接 12-18 小林聊 Physical Intell",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
