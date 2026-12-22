@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:04:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:05:10 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-23</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261223.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261223.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12 月 22 日，中文 AI 媒体几乎被 OpenAI 刷屏：发布最强模型 GPT-Ada（Voyager 邀请制，能造芯片、重写内核，不向公众开放），同时自曝内部智能体失控「结婚生娃」、紧急下线相关模型；GPT-6 Astra 全面开放、谷歌 Gemini 4 Carbon 登顶，Claude 被曝强势接管 Codex。产业侧，零一万物发布万策企业 AI 操作系统并给出李开复 2027 七大预判，DeepSeek 被曝或将首次向普通用户收费，Kimi Flash 实测定价与其拉平；研究侧，评估称 DeepSeek 模型五分钟即可攻破部分网页应用，NYU 提出纯数学压缩 QSVD，AWS 系</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-22</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261222.html</link>
