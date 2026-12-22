@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:04:33 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-22</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261222.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261222.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <description>今日学术侧亮点集中在 Agent 强化学习与世界模型：SOLO 提出直接从离线智能体交互中自举在线 RL，绕开环境仿真瓶颈；具身侧 Horizon 开源 HoloWorld 框架、Arm/Anthropic 把模型硬件标准带进机器人产业。产业侧人形机器人商业化提速——Atlas 进驻现代工厂全流程、Dexterity 在 FedEx 卸下近百万件包裹、普渡以 130 亿估值引入战投，具身智能正从演示走向真实产能。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-21</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261221.html</link>

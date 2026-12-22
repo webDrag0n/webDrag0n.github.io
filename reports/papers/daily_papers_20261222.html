@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026-12-22</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+
+  /* Hot topic highlight */
+  .hot-topic {
+    background: linear-gradient(135deg, #fff9e6 0%, #ffffff 100%);
+    border-left: 4px solid var(--highlight);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  }
+  .hot-topic .label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #d63031;
+    background: #ffeaa7;
+    padding: 2px 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+  .hot-topic .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .hot-topic .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .hot-topic .title a { color: var(--accent); text-decoration: none; }
+  .hot-topic .title a:hover { text-decoration: underline; }
+  .hot-topic .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .hot-topic .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hot-topic .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .hot-topic .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+
+  /* Editorial insight */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin-top: 30px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .insights h3 { font-size: 16px; margin-bottom: 10px; color: var(--text); }
+  .insights p { font-size: 14px; color: var(--text-secondary); }
+
+  /* Comment inside summary */
+  .comment { font-size: 13px; color: #6c5ce7; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
+
+  /* Footer */
+  .footer { text-align: center; font-size: 12px; color: var(--text-secondary); margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
+
+  @media (max-width: 600px) {
+    body { padding: 20px 12px; }
+    .header h1 { font-size: 22px; }
+    .card, .hot-topic { padding: 14px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 日报 · 论文 / 开源 / 具身智能</h1>
+  <div class="date">2026 年 12 月 22 日 · 星期二</div>
+  <div class="subtitle">arXiv · HuggingFace Daily Papers · GitHub Trending · Robot Overflow</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今日学术侧亮点集中在 Agent 强化学习与世界模型：SOLO 提出直接从离线智能体交互中自举在线 RL，绕开环境仿真瓶颈；具身侧 Horizon 开源 HoloWorld 框架、Arm/Anthropic 把模型硬件标准带进机器人产业。产业侧人形机器人商业化提速——Atlas 进驻现代工厂全流程、Dexterity 在 FedEx 卸下近百万件包裹、普渡以 130 亿估值引入战投，具身智能正从演示走向真实产能。</p>
+</div>
+
+<!-- ===================== 热点 ===================== -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>今日热点</div>
+
+  <div class="hot-topic">
+    <div class="label">具身框架开源 · 地平线 L4 芯片 + HoloWorld</div>
+    <div class="source">Robot Overflow · 新浪财经（ via 雷峰网） · 2026-12-18</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml">地平线发布征程 7P L4 芯片，开源 HoloWorld 具身框架</a></div>
+    <div class="summary">地平线在深圳生态大会发布面向 L4 的征程 7P（计划 2027 年量产），同时开源 HoloWorld 具身智能框架；旗下地瓜机器人宣布芯片累计出货已超 1000 万颗。<div class="comment">编辑点评：智驾玩家把算力与具身框架一起开放，等于把"车端预研"的积累直接倒进机器人赛道，芯片出货体量给了它别人没有的规模化底气。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">具身智能</span><span class="tag">开源</span><span class="tag">芯片</span></div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">产业标准 · 模型硬件标准进入机器人</div>
+    <div class="source">Robot Overflow · Interesting Engineering / Dataconomy · 2026-12-17</div>
+    <div class="title"><a href="https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics">Arm、Anthropic 与 HHMI Janelia 将模型硬件标准扩展至机器人，UR 机械臂完成演示</a></div>
+    <div class="summary">Arm、Anthropic 与 HHMI Janelia 三方把原本面向 AI 加速的模型硬件标准（MHS）扩展到机器人领域，优傲（UR）已在其协作机械臂上完成首批演示，让不同厂商的机器人本体能够跑同一套模型接口。<div class="comment">编辑点评："一次训练，处处部署"在机器人本体上长期是空话，MHS 若真能成为事实标准，机器人模型的生态位会被彻底改写。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">产业标准</span><span class="tag">Anthropic</span><span class="tag">协作机器人</span></div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">Agent RL · 离线交互直出在线策略</div>
+    <div class="source">arXiv 2612.31328 · cs.LG / cs.AI / cs.CL · 2026-12-18 公告批次</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.31328">SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</a></div>
+    <div class="summary">在线 RL 是 LLM Agent 进步的关键，但搭建忠实模拟真实工作流的环境已成瓶颈。SOLO 提出自监督的"离线交互 → 在线策略"方法：直接从离线智能体交互数据中学习，无需运行环境即可获得 on-policy 训练信号，在多个 Agent 基准上逼近甚至超过需要环境交互的方法。<div class="comment">编辑点评：环境仿真是 Agent RL 最贵的部分，把 rollout 从仿真器搬到历史数据里，等于给 Agent 后训练砍掉了最大的成本项。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">Agent</span><span class="tag">强化学习</span><span class="tag">后训练</span></div>
+  </div>
+</div>
+
+<!-- ===================== 学术研究 ===================== -->
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>学术研究</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.30824 · cs.AI / cs.CL · 2026-12-18 公告批次</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.30824">Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning</a></div>
+    <div class="summary">测试时计算只有在额外计算真正改变最终答案时才有价值。本文学习推理过程中的"可恢复性"——判断中间出错后值得重算的位置与程度，把推理预算花在刀刃上，在保持答案质量的同时显著降低推理算力开销。<div class="comment">编辑点评：o1 式长推理的下一个优化战场不是"算更多"，而是"知道哪里该重算"。</div></div>
+    <div class="tags"><span class="tag">推理</span><span class="tag">测试时计算</span><span class="tag">效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily Papers · 81 upvotes · 2026-12-18</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.31363">Delta3R: Delta Memory for Streaming 3D Reconstruction</a></div>
+    <div class="summary">流式 3D 重建需要在视频流在线输入时持续恢复相机位姿与场景几何，核心难点是同时保留长程与短程几何信息。Delta3R 引入"增量记忆"机制，在无需回放的条件下持续维护全局一致的 3D 表示，长序列上的重建精度与稳定性均优于现有流式方法。<div class="comment">编辑点评：AR/机器人即时建图的老问题有了新解法——增量记忆让"边拍边建"第一次在长序列上站住脚。</div></div>
+    <div class="tags"><span class="tag">3D 重建</span><span class="tag">流式</span><span class="tag">多模态</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.30946 · cs.CL · HF 10 upvotes</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.30946">CoTWatch: Activation Oracles as Chain-of-Thought Monitors</a></div>
+    <div class="summary">激活预言机（AO）是训练来回答"模型激活值相关问题"的模型。本文系统研究 AO 作为思维链监控器的可行性：能否不依赖输出文本、直接从激活判断推理过程是否跑偏，并讨论其作为可扩展监督工具的边界。<div class="comment">编辑点评：当 CoT 本身可能说谎，直接读激活做监控是机制可解释性走向实用的一条正经路线。</div></div>
+    <div class="tags"><span class="tag">可解释性</span><span class="tag">思维链</span><span class="tag">AI 安全</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.31262 · cs.CV/cs.AI · HF 31 upvotes</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.31262">PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?</a></div>
+    <div class="summary">自主智能体已能写代码、做推理，但合成物理硬件仍是未跨越的鸿沟。PrimePCB 将 PCB 物理设计闭环形式化为智能体任务，评测当前前沿 Agent 在布局布线、约束满足等真实硬件设计环节的能力边界，结果显示仍有显著差距。<div class="comment">编辑点评：代码 Agent 之后，硬件设计是下一个值得押注的"长程任务"赛道。</div></div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">硬件设计</span><span class="tag">评测</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.29375 · cs.RO / cs.CV / cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.29375">WAMology: What Matters in World Action Modeling</a></div>
+    <div class="summary">世界动作模型（WAM）联合预测未来视频与动作，通常基于预训练语言条件视频模型构建通用机器人策略，但训练成本高昂。本文系统拆解 WAM 各组件的贡献——视觉表征、动作 token 化、训练目标——给出一份"什么才真正重要"的实证指南。<div class="comment">编辑点评：世界动作模型是今年的明星方向，这篇类似一份及时的消融地图，能帮后来者少烧很多卡。</div></div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">世界模型</span><span class="tag">实证研究</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.30279 · cs.RO / cs.CV / cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.30279">Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation</a></div>
+    <div class="summary">VLM 越来越多被用作机器人操作的奖励模型，负责筛选与重排策略 rollout，但通常只在"成功 vs 失败"二分类上评估。本文揭示系统性缺陷：VLM 奖励模型经常把"差一点成功"的 near-miss 误判为成功，这会让后训练向错误方向收敛。<div class="comment">编辑点评：提醒得很及时——用 VLM 当裁判的人正在变多，而裁判自己的视力问题刚被摆上桌面。</div></div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">奖励模型</span><span class="tag">RLHF</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.31170 · cs.LG / cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.31170">Easy Scaling with Batched Transformers</a></div>
+    <div class="summary">大模型通常靠训练一组小模型再外推 scaling law 来降低风险，成本高且不可靠。本文提出批处理 Transformer：在单次训练中并行优化一组不同规模的模型，让 scaling 研究从"训练多次"变成"训练一次"。<div class="comment">编辑点评：把 scaling ladder 压缩进一次训练，对小团队做架构选型是实打实的省钱。</div></div>
+    <div class="tags"><span class="tag">Scaling Law</span><span class="tag">训练效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.31221 · cs.CL · HF Daily Papers</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.31221">jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities</a></div>
+    <div class="summary">Jina 发布 v5.1-omni 系列嵌入模型（0.95B nano / 1.56B small），统一支持文本、图像、文档、视频与音频五种模态，在跨模态检索与多任务基准上全面提升，延续其"小而全"的 embedding 路线。<div class="comment">编辑点评：检索增强的底座正在快速全模态化，小参数全模态模型对私有化部署很友好。</div></div>
+    <div class="tags"><span class="tag">Embedding</span><span class="tag">多模态</span><span class="tag">开源</span></div>
+  </div>
+</div>
+
+<!-- ===================== 机器人 / 具身智能 ===================== -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🦿</span>机器人 · 具身智能</div>
+
+  <div class="hot-topic">
+    <div class="label">商业化落地 · Atlas 进厂全流程作业</div>
+    <div class="source">Robot Overflow · Seoul Economic Daily / The Next Web · 2026-12-17</div>
+    <div class="title"><a href="https://en.sedaily.com/business/2026/12/17/boston-dynamics-unveils-upgraded-atla">波士顿动力展示 Atlas 在现代佐治亚工厂完成零件排序全流程</a></div>
+    <div class="summary">波士顿动力公布升级版 Atlas 在现代汽车佐治亚工厂完成整套零件排序作业的视频；CEO Prasad 同日接受彭博采访表示正在加速 Atlas 量产，计划 2028 年建设美国本土工厂。<div class="comment">编辑点评：从跑酷视频到工厂实岗，Atlas 的叙事重心彻底切换，"2028 美国工厂"是个值得记下的时间点。</div></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">人形机器人</span><span class="tag">商业化</span><span class="tag">波士顿动力</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · The Inference · 2026-12-17</div>
+    <div class="title"><a href="https://theinference.org/article/dexterity-robots-have-unloaded-nearly-1-million">FedEx 哈格斯敦枢纽：Dexterity Mech 机器人已卸下近 100 万件包裹</a></div>
+    <div class="summary">FedEx 披露其哈格斯敦分拣枢纽部署的 Dexterity Mech 机器人累计卸载包裹已接近 100 万件，是物流场景人形/双臂机器人迄今最大规模的真实运营数据之一。<div class="comment">编辑点评：百万件是道心理门槛——物流具身智能的商业化不再是 PPT 数字。</div></div>
+    <div class="tags"><span class="tag">物流机器人</span><span class="tag">商业化</span><span class="tag">FedEx</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 同花顺 · 2026-12-20</div>
+    <div class="title"><a href="http://news.10jqka.com.cn/20261221/c683070391.shtml">柯力传感拟 1500 万元入股普渡，新股对应 130 亿元估值</a></div>
+    <div class="summary">柯力传感公告出资 1500 万元获普渡 0.14% 股权，其中新股认购对应投前估值 130 亿元（较 4 月 E 轮 110 亿有所上调），老股转让对应 85 亿元。普渡 2025 年未经审计营收 10.7 亿元、亏损 1.57 亿元。<div class="comment">编辑点评：亏损收窄 + 估值上调，商用服务机器人里普渡的上市叙事越来越完整。</div></div>
+    <div class="tags"><span class="tag">融资</span><span class="tag">普渡</span><span class="tag">估值</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · TechNode · 2026-12-17</div>
+    <div class="title"><a href="https://cn.technode.com/post/2026-12-17/x-square-xrzero-g1-robot-training/">自变量机器人推出 XRZero-G1 跨本体人类数据采集系统</a></div>
+    <div class="source" style="margin-top:8px">GitHub · Dexmal · 2026-12-17</div>
+    <div class="title"><a href="https://github.com/dexmal/DexLoop">原力灵机开源 DexLoop：真机后训练学习系统</a></div>
+    <div class="summary">数据采集是具身智能的瓶颈，本周两条线同时推进：自变量的 XRZero-G1 支持一套采集流程跨不同本体复用；Dexmal 的 DexLoop 则把真实机器人上的后训练（post-training）流程开源，包含 rollout、筛选与策略更新全链路。<div class="comment">编辑点评："数据怎么采、策略怎么迭代"正在标准化，具身团队的基础设施竞争开始了。</div></div>
+    <div class="tags"><span class="tag">数据采集</span><span class="tag">后训练</span><span class="tag">开源</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 新浪财经 · 2026-12-19</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkeshth5368877.shtml">众擎 T800 量产版完成原地三周空翻，称全球首例</a></div>
+    <div class="summary">众擎 CEO 赵同阳发布视频，称量产版 T800 人形机器人原地完成 1080 度三周空翻为全球首例，强调电驱方案优于液压；T800 起售价 18 万元。<div class="comment">编辑点评：三周空翻对整机控制、电机响应与结构强度都是极限测试，国产人形的运动控制已经卷到新高度。</div></div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">运动控制</span><span class="tag">众擎</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 同花顺 / 21 世纪经济报道 · 2026-12-18</div>
+    <div class="title"><a href="http://stock.10jqka.com.cn/20261218/c683021239.shtml">禾赛拿下理想新一代辅助驾驶平台全系激光雷达定点</a></div>
+    <div class="source" style="margin-top:8px">21 世纪经济报道 · 2026-12-18</div>
+    <div class="title"><a href="https://www.21jingji.com/article/20261218/herald/dffec50fc8a1d0d1920c0899c7f8f40">速腾聚创 CES 2027 将发空间相机，首次公开触觉与动力模组</a></div>
+    <div class="summary">禾赛继续作为理想 L 系列、i 系列与 MEGA 全系激光雷达独家供应商；速腾聚创三季报显示机器人业务已占产品收入近半，将在 CES 2027 发布新一代 RGB-D 空间相机并首次展出触觉与动力模组。<div class="comment">编辑点评：激光雷达双雄都把第二增长曲线押在具身感知与触觉上，供应链卡位战进入下半场。</div></div>
+    <div class="tags"><span class="tag">传感器</span><span class="tag">具身供应链</span><span class="tag">CES 2027</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · Humanoids Daily / Skild AI · 2026-12-17</div>
+    <div class="title"><a href="https://www.humanoidsdaily.com/news/openai-skydive-robots-tuesday-labs-voxel-sha">多支机器人团队用 OpenAI Skydive 电脑操作模式驱动真实机器人</a></div>
+    <div class="source" style="margin-top:8px">Skild AI Blog</div>
+    <div class="title"><a href="https://www.skild.ai/blogs/loops-of-steel">Skild AI 发布 Steel 0.4.0 物理求解器，支持闭环机构</a></div>
+    <div class="summary">OpenAI 的 Skydive 电脑操作模式被 Tuesday Labs、Voxel 等多支团队用于直接驱动真实机器人，"GUI Agent 操作机器人"成为新玩法；Skild AI 的物理仿真器 Steel 更新至 0.4.0，新增对闭环机构（如四连杆）的支持，继续开源。<div class="comment">编辑点评：电脑操作模型跨界机器人是近期最有趣的"挪用"，仿真器对闭环机构的支持则补上了一个实在的功能空白。</div></div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">仿真</span><span class="tag">开源</span></div>
+  </div>
+</div>
+
+<!-- ===================== 开源项目 ===================== -->
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目</div>
+
+  <div class="card">
+    <div class="source">GitHub · ftooling/fcode · 204 stars</div>
+    <div class="title"><a href="https://github.com/ftooling/fcode">fcode — Rust 原生 coding agent 框架</a></div>
+    <div class="summary">用 Rust 构建的 coding-agent harness，提供 CLI、Ratatui TUI、Tauri v2 桌面端，支持 MCP 与 ACP 协议，定位为 coding agent 的运行底座而非又一个 Agent 应用。<div class="comment">编辑点评：Agent 时代"harness 层"开始涌现专业玩家，Rust 写底座在性能与分发上都有优势。</div></div>
+    <div class="tags"><span class="tag">Coding Agent</span><span class="tag">Rust</span><span class="tag">MCP</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · zhu-j-faceonlive/Chotu-TTS · 187 stars</div>
+    <div class="title"><a href="https://github.com/zhu-j-faceonlive/Chotu-TTS">Chotu-TTS — 1MB 流式语音合成，单核 CPU 实时百倍速</a></div>
+    <div class="summary">仅 1MB 大小的流式 TTS 模型，单 CPU 核心即可达到约 100 倍实时速度，面向极致边缘部署场景（嵌入式、玩具、IoT 语音交互）。<div class="comment">编辑点评：端侧语音的体积-速度竞赛进入"兆字节时代"，对玩具和 IoT 是质变。</div></div>
+    <div class="tags"><span class="tag">TTS</span><span class="tag">边缘计算</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · 51bodila/multi-model-cheat-codes · 113 stars / yanstd888/awesome-free-ai · 71 stars</div>
+    <div class="title"><a href="https://github.com/yanstd888/awesome-free-ai">awesome-free-ai & awesome-free-ai-stack — 免费 AI 资源索引</a></div>
+    <div class="summary">两个新晋 awesome 类列表合计破百星：前者汇总免费 LLM API、聊天应用、coding agent、图像/视频/音频模型；后者整理可零成本使用的完整 AI 栈。multi-model-cheat-codes（113 stars）则给出多模型分工（routing）的实战配方。<div class="comment">编辑点评："免费 AI 栈"类列表持续走热，背后是开发者对多模型分工和成本控制的真实需求。</div></div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">LLM API</span><span class="tag">多模型</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的 AI 圈有个共同的潜台词：基础设施正在定型。学术上，SOLO 把 Agent 的在线 RL 从仿真器里解放出来，"可恢复性重算"则让推理预算第一次有了精打细算的账本——能力增长开始让位于效率增长。具身赛道更明显：地平线开源 HoloWorld、Arm/Anthropic 推硬件标准、DexLoop 开源后训练流程，每家都在抢"具身时代的基础设施"这个位置。而 Atlas 进厂、Dexterity 卸了百万件包裹、普渡估值反向上调，说明商业化不再是口号，是报表。年底回看，2026 的机器人关键词大概不是某个惊艳 demo，而是"标准化"与"产能"这两个朴素词。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-22 · 小晴编辑整理</p>
+</div>
+
+</div>
+</body>
+</html>
