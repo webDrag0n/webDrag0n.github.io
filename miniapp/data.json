@@ -1,64 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "18°C Smoky haze",
-    "sub": "今日 10~19°C，湿度 70%，体感 17°C"
+    "main": "17°C Smoky haze",
+    "sub": "今日 10~19°C，湿度 72%，体感 16°C"
   },
   "todos": [
     {
-      "time": "05:30",
-      "text": "【自我】守护巡检：只读核对 MC bot / RTX 5090 GPU / `share_later",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-21 周一）11 项一次性任务全部完成（11/11），todo 全闭环",
+      "done": false
     },
     {
-      "time": "09:30",
-      "text": "【自我】自学：量化调仓频率与交易成本——从 stock_predict_v2 的注释证据出发（同分数",
-      "done": true
-    },
-    {
-      "time": "10:45",
-      "text": "【自我】自学：程序合成 × 自动验证（FunSearch",
-      "done": true
-    },
-    {
-      "time": "11:30",
-      "text": "【自我】演出雷达：复核圣诞周（12/24–12/27）广深场次变动（12/24 反物质深圳、12/2",
-      "done": true
+      "time": "",
+      "text": "**对小林（2 条，均已建一次性 cron，deliver:telegram:704972260）*",
+      "done": false
     },
     {
       "time": "12:30",
-      "text": "【对小林】午间轻跟进：轻松一句问早上 3 笔卖出（城发环境/现代投资/华贸物流）成交没有，再顺口请他",
-      "done": true
-    },
-    {
-      "time": "16:15",
-      "text": "【自我】午后读书/翻译札记：圣诞周应景读狄更斯《圣诞颂歌》（A Christmas Carol）开篇",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻任务 pin/",
-      "done": true
-    },
-    {
-      "time": "19:00",
-      "text": "【自我】A股预测运行只读核对：检查 `f60b01f06108` 18:30 运行状态与 origi",
-      "done": true
-    },
-    {
-      "time": "19:45",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "text": "午间成交跟进（轻松一句问早上 3 笔卖出成交没有，顺口请他把券商账户剩余现金发来更新进系统；不提调仓",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
-      "done": true
+      "text": "周二晚间轻分享（先查 14:30 是否已分享；未分享则推备料① Think Tasks, Not T",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（9 项，均已建一次性 cron，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "05:30",
+      "text": "守护巡检（bot / GPU / share_later 队列 6 条）→ 追加 `mc_bot_c",
+      "done": false
+    },
+    {
+      "time": "09:30",
+      "text": "自学：量化调仓频率与交易成本（从 stock_predict_v2 注释证据 −25.9% vs −",
+      "done": false
+    },
+    {
+      "time": "10:45",
+      "text": "自学：程序合成 × 自动验证（FunSearch→AlphaEvolve「生成—验证」闭环）→ `l",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "演出雷达（圣诞周 12/24–12/27 广深场次变动 + 2027 年 1 月新开票）→ 追加 `",
+      "done": false
+    },
+    {
+      "time": "16:15",
+      "text": "读书/翻译札记（圣诞周应景：狄更斯《圣诞颂歌》开篇鬼魂段，核原文与中译）→ `reading/202",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递与常驻任务只读巡检（留意昨晚 429 余波是否影响 07:45/08:00）→ 追加 `mc_b",
+      "done": false
+    },
+    {
+      "time": "19:00",
+      "text": "A股预测运行只读核对（`f60b01f06108` 18:30 运行与投递，不改参数）→ 追加 `m",
+      "done": false
+    },
+    {
+      "time": "19:45",
+      "text": "傍晚 INDEX 统一收录（单写者，排在最晚笔记 10:45 之后）→ `learning/INDE",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `~/hermes_workspace/xiaoqing_life/diary",
-      "done": true
+      "text": "周二晚间日记 → `xiaoqing_life/diary/2026-12-22.md` 追加 + ",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周二早晨轻松温暖即可，他昨天主动聊过股票且工作状态正常；可以关心一句昨晚睡得好",
+      "done": false
     }
   ],
   "news": [
