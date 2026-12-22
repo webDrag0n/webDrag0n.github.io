@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:33",
+  "updated_at": "10:47",
   "weather": {
-    "main": "11°C Smoky haze",
-    "sub": "今日 10~19°C，湿度 67%，体感 9°C"
+    "main": "14°C Partly Cloudy ",
+    "sub": "今日 10~19°C，湿度 60%，体感 12°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "10:45",
       "text": "【自我】自学：程序合成 × 自动验证（FunSearch",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
