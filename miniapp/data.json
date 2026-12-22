@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:19",
   "weather": {
     "main": "18°C Overcast ",
     "sub": "今日 10~18°C，湿度 60%，体感 17°C"
@@ -33,7 +33,7 @@
     {
       "time": "16:15",
       "text": "【自我】午后读书/翻译札记：圣诞周应景读狄更斯《圣诞颂歌》（A Christmas Carol）开篇",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
