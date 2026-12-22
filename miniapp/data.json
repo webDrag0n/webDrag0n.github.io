@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:33",
   "weather": {
     "main": "11°C Smoky haze",
     "sub": "今日 10~19°C，湿度 67%，体感 9°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:30",
       "text": "【自我】自学：量化调仓频率与交易成本——从 stock_predict_v2 的注释证据出发（同分数",
-      "done": false
+      "done": true
     },
     {
       "time": "10:45",
