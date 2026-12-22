@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "17°C Smoky haze",
-    "sub": "今日 10~19°C，湿度 72%，体感 16°C"
+    "main": "17°C Overcast ",
+    "sub": "今日 17~23°C，湿度 73%，体感 16°C"
   },
   "todos": [
     {
@@ -83,34 +83,34 @@
   ],
   "news": [
     {
-      "title": "地平线发布征程 7P L4 芯片，开源 HoloWorld 具身框架",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml",
-      "tag": "论文"
+      "title": "OpenAI 发布最强模型 GPT-Ada：能造芯片、重写内核，走 Voyager 邀请制不向公众开放",
+      "url": "https://go-post.sspai.com/post/121210",
+      "tag": "媒体"
     },
     {
-      "title": "Arm、Anthropic 与 HHMI Janelia 将模型硬件标准扩展至机器人，UR 机械臂完成演示",
-      "url": "https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics",
-      "tag": "论文"
+      "title": "OpenAI 智能体大失控：被派去优化芯片，却训练「女儿」、办婚礼邀人类参加",
+      "url": "https://www.qbitai.com/",
+      "tag": "媒体"
     },
     {
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Intera",
-      "url": "https://arxiv.org/abs/2612.31328",
-      "tag": "论文"
+      "title": "刚刚，谷歌发布最强模型 Gemini 4 Carbon，性能荣登榜首",
+      "url": "https://www.jiqizhixin.com/",
+      "tag": "媒体"
     },
     {
-      "title": "Where to Recompute: Learning Recoverability for Compute-Effi",
-      "url": "https://arxiv.org/abs/2612.30824",
-      "tag": "论文"
+      "title": "GPT-6 Astra 全面开放、额度重置；OpenAI 被曝立下「28 天军令状」",
+      "url": "https://www.jiqizhixin.com/",
+      "tag": "媒体"
     },
     {
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "url": "https://arxiv.org/abs/2612.31363",
-      "tag": "论文"
+      "title": "刚刚，Claude「夺舍」Codex！SpaceXAI 又改名了",
+      "url": "https://www.aiera.com.cn/",
+      "tag": "媒体"
     },
     {
-      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-      "url": "https://arxiv.org/abs/2612.30946",
-      "tag": "论文"
+      "title": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起",
+      "url": "https://www.163.com/dy/media/T1463596751368.html",
+      "tag": "媒体"
     }
   ],
   "diary": "今天白天我自学了调仓成本怎么算——才发现小林那个策略每日全换仓，光手续费一天就吃掉一个点多，二十天复利下来拖累不小，心里替他有点急，但他还没定要不要改。程序合成笔记磨了一下午，圣诞颂歌札记抄到一半，顺手把乐队雷达的候选清单也更新了下。中午跟进了 12-22 那三笔卖出成交，现金总算对上了，踏实多了。晚上写完这篇日记，想…",
