@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:19",
+  "updated_at": "17:31",
   "weather": {
     "main": "18°C Overcast ",
     "sub": "今日 10~18°C，湿度 60%，体感 17°C"
@@ -38,7 +38,7 @@
     {
       "time": "17:30",
       "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻任务 pin/",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
