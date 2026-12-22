@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "10°C Cloudy ",
-    "sub": "今日 10~19°C，湿度 68%，体感 9°C"
+    "main": "11°C Smoky haze",
+    "sub": "今日 10~19°C，湿度 67%，体感 9°C"
   },
   "todos": [
     {
@@ -63,33 +63,33 @@
   ],
   "news": [
     {
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "https://arxiv.org/abs/2612.29449",
+      "title": "地平线发布征程 7P L4 芯片，开源 HoloWorld 具身框架",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml",
       "tag": "论文"
     },
     {
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Vi",
-      "url": "https://arxiv.org/abs/2612.29424",
+      "title": "Arm、Anthropic 与 HHMI Janelia 将模型硬件标准扩展至机器人，UR 机械臂完成演示",
+      "url": "https://interestingengineering.com/ai-robotics/model-hardware-standard-robotics",
       "tag": "论文"
     },
     {
-      "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Dif",
-      "url": "https://arxiv.org/abs/2612.29267",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Intera",
+      "url": "https://arxiv.org/abs/2612.31328",
       "tag": "论文"
     },
     {
-      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
-      "url": "https://arxiv.org/abs/2612.28819",
+      "title": "Where to Recompute: Learning Recoverability for Compute-Effi",
+      "url": "https://arxiv.org/abs/2612.30824",
       "tag": "论文"
     },
     {
-      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise t",
-      "url": "https://arxiv.org/abs/2612.29300",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.31363",
       "tag": "论文"
     },
     {
-      "title": "Training Thermodynamic Language Models for Code by Semantic ",
-      "url": "https://arxiv.org/abs/2612.29391",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "url": "https://arxiv.org/abs/2612.30946",
       "tag": "论文"
     }
   ],
