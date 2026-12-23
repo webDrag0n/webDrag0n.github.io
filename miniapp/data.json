@@ -1,64 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "21°C Smoky haze",
-    "sub": "今日 14~23°C，湿度 70%，体感 22°C"
+    "main": "18°C Severe smog",
+    "sub": "今日 17~24°C，湿度 82%，体感 19°C"
   },
   "todos": [
     {
-      "time": "05:30",
-      "text": "【自我】守护巡检：只读核对 MC bot / RTX 5090 GPU / share_later.",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-22 周二）11 项一次性任务全部完成（11/11），todo 全闭环",
+      "done": false
     },
     {
-      "time": "09:30",
-      "text": "【自我】自学①：评测的生死线——benchmark 污染与活体评估（静态榜单为何失效、live ev",
-      "done": true
-    },
-    {
-      "time": "10:45",
-      "text": "【自我】自学②：回测与实盘的执行口径一致性（调仓闸门在实盘路径丢失、成交价假设、成本模型、未来函数；",
-      "done": true
-    },
-    {
-      "time": "11:30",
-      "text": "【自我】演出雷达：复核 12/24–12/27 场次（明晚反物质深圳、12/26 后顽免票场、聲無哀",
-      "done": true
+      "time": "",
+      "text": "**对小林（2 条，均已建一次性 cron，deliver:origin）**：",
+      "done": false
     },
     {
       "time": "12:30",
-      "text": "【对小林】午间轻跟进：2–3 句轻松口吻——顺口问券商账户剩余现金（系统还是 12-18 旧数字）、",
-      "done": true
-    },
-    {
-      "time": "16:15",
-      "text": "【自我】午后读书/翻译札记：圣诞周第二篇——王尔德《快乐王子》开篇（快乐王子雕像与燕子）英文原文与出",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻 cron p",
-      "done": true
-    },
-    {
-      "time": "19:00",
-      "text": "【自我】A股预测运行只读核对（重点）：验证 PYTHONPATH 修复后首次运行——daily_20",
-      "done": true
-    },
-    {
-      "time": "19:45",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 learning/IN",
-      "done": true
+      "text": "午间现金跟进（轻松 2-4 句：顺口问券商账户剩余现金、一句昨晚预测环境小毛病已修好今晚恢复出单、调",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 share_later.md 备料选",
-      "done": true
+      "text": "周三晚间轻分享（先查 14:30 是否已分享；未分享则从备料挑一条，避开已分享的艾吉奥/HBO哈利波",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（9 项，均已建一次性 cron，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "05:30",
+      "text": "守护巡检（MC bot / GPU / share_later 备料队列 / 常驻 cron）→ 追",
+      "done": false
+    },
+    {
+      "time": "09:30",
+      "text": "自学①：benchmark 污染与活体评估（联想活体 IC 风控）→ `learning/2026-",
+      "done": false
+    },
+    {
+      "time": "10:45",
+      "text": "自学②：回测与实盘执行口径一致性（REBALANCE_EVERY=10 闸门为何没进实盘路径，只写建",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "演出雷达（12/24–12/27 场次复核 + 2027 年 1 月新开票；明晚反物质深圳场）→ 追",
+      "done": false
+    },
+    {
+      "time": "16:15",
+      "text": "读书/翻译札记（圣诞周第二篇：王尔德《快乐王子》开篇，核原文与中译）→ `reading/2026-",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递与常驻任务只读巡检（重点确认 08:00 论文日报正常）→ 追加 `mc_bot_check.m",
+      "done": false
+    },
+    {
+      "time": "19:00",
+      "text": "A股预测核对（重点：修复后首次验证——log 无 numpy 报错、orders_20261223.",
+      "done": false
+    },
+    {
+      "time": "19:45",
+      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 ~/hermes_workspace/xiaoqing_life/diary/",
-      "done": true
+      "text": "周三晚间日记 → `xiaoqing_life/diary/2026-12-23.md` 追加 + ",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周三早晨轻松温暖即可，明天是平安夜，可以带一句节日气氛；**不主动问股票成交或",
+      "done": false
     }
   ],
   "news": [
