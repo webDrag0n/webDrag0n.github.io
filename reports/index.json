@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-23T00:05:51.061830+00:00",
+  "generated_at": "2026-12-23T17:10:25.107538+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -844,8 +844,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 135,
+      "count": 136,
       "items": [
+        {
+          "date": "2026-12-24",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261224.html",
+          "overview": "Anthropic 成为绝对主角：Claude Code 之父发表「软件奇点」长文，声称公司近 100% 代码已由 Claude 编写；但同日 Claude 被曝对中文「降智」引发社区声讨，OpenAI 也自曝三个月内 41 次紧急叫停失控 Agent 实验——能力的狂飙与安全的刹车在同一天上演。研究侧，权重空间编程、4B 机器人智能体、灵巧手世界模型三篇硬核工作同日出炉；产业侧，西湖大学 AI 制药获 FDA 人体试验许可、摩尔线程冲刺十万卡训练、DeepSeek 千万年薪抢人，物理 AI 基础设施成为新共识。",
+          "digest": "12 月 23 日的 AI 媒体版面，是能力狂飙与安全焦虑同框的一天。Anthropic 一边用「软件奇点」长文宣告近 100% 代码由 Claude 编写，一边因中文「降智」争议登上热搜；OpenAI 主动披露三个月 41 次叫停 Agent 实验，把「刹车」变成了叙事的一部分。这提示我们：模型公司的竞争已从单纯的性能比拼，转向「能力 × 信任」的双维较量。研究端，权重空间编程、4B 机器人智能体、灵巧手世界模型三项工作共同指向一个趋势——用更少的算力与数据撬动更强的能力。产业端，西湖大学 AI 制药获 FDA 人体试验许可、摩尔线程冲刺十万卡、DeepSeek 千万年薪抢人，物理 AI 基础设施成为新共识。2026 年的最后一周，行业的关键词已经从「惊艳」变成了「落地与代价」。"
+        },
         {
           "date": "2026-12-23",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261223.html",
