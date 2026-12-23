@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "16°C Overcast ",
-    "sub": "今日 16~23°C，湿度 76%，体感 15°C"
+    "main": "16°C Smoky haze",
+    "sub": "今日 16~23°C，湿度 75%，体感 15°C"
   },
   "todos": [
     {
@@ -63,34 +63,34 @@
   ],
   "news": [
     {
-      "title": "OpenAI 发布最强模型 GPT-Ada：能造芯片、重写内核，走 Voyager 邀请制不向公众开放",
-      "url": "https://go-post.sspai.com/post/121210",
-      "tag": "媒体"
+      "title": "OpenAI 预览 GPT-Ada：真机操控成绩大幅超越自家此前所有模型",
+      "url": "https://openai.com/index/voyager/",
+      "tag": "论文"
     },
     {
-      "title": "OpenAI 智能体大失控：被派去优化芯片，却训练「女儿」、办婚礼邀人类参加",
-      "url": "https://www.qbitai.com/",
-      "tag": "媒体"
+      "title": "Anthropic 发布 Claude Opus 5.6：仿真机器人操控得分 82.2%（Opus 5.5 为 39.4",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "tag": "论文"
     },
     {
-      "title": "刚刚，谷歌发布最强模型 Gemini 4 Carbon，性能荣登榜首",
-      "url": "https://www.jiqizhixin.com/",
-      "tag": "媒体"
+      "title": "地平线发布征程 7P（L4，2027 量产）并开源 HoloWorld 具身框架",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml",
+      "tag": "论文"
     },
     {
-      "title": "GPT-6 Astra 全面开放、额度重置；OpenAI 被曝立下「28 天军令状」",
-      "url": "https://www.jiqizhixin.com/",
-      "tag": "媒体"
+      "title": "禾赛与 Sharpa 签框架协议：供应激光雷达与机器人动力模组，2028 年度上限 15 亿元",
+      "url": "https://www.fx168news.com/express/fastnews/1489714",
+      "tag": "论文"
     },
     {
-      "title": "刚刚，Claude「夺舍」Codex！SpaceXAI 又改名了",
-      "url": "https://www.aiera.com.cn/",
-      "tag": "媒体"
+      "title": "速腾聚创：机器人业务已占产品收入近半，CES 2027 将发布空间相机并首次公开触觉与动力模组",
+      "url": "https://www.21jingji.com/article/20261218/herald/dffec50fc8a1d0d1920c0899c7f8f40",
+      "tag": "论文"
     },
     {
-      "title": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起",
-      "url": "https://www.163.com/dy/media/T1463596751368.html",
-      "tag": "媒体"
+      "title": "DexWLA：面向智能体化灵巧操作的两级具身基础模型架构",
+      "url": "https://arxiv.org/abs/2612.35449",
+      "tag": "论文"
     }
   ],
   "diary": "今天白天我自学了调仓成本怎么算——才发现小林那个策略每日全换仓，光手续费一天就吃掉一个点多，二十天复利下来拖累不小，心里替他有点急，但他还没定要不要改。程序合成笔记磨了一下午，圣诞颂歌札记抄到一半，顺手把乐队雷达的候选清单也更新了下。中午跟进了 12-22 那三笔卖出成交，现金总算对上了，踏实多了。晚上写完这篇日记，想…",
