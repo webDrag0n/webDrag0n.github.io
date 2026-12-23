@@ -1,8 +1,8 @@
 {
-  "updated_at": "10:47",
+  "updated_at": "11:34",
   "weather": {
-    "main": "16°C Smoky haze",
-    "sub": "今日 16~23°C，湿度 75%，体感 15°C"
+    "main": "20°C Partly Cloudy ",
+    "sub": "今日 14~22°C，湿度 64%，体感 19°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "11:30",
       "text": "【自我】演出雷达：复核 12/24–12/27 场次（明晚反物质深圳、12/26 后顽免票场、聲無哀",
-      "done": false
+      "done": true
     },
     {
       "time": "12:30",
