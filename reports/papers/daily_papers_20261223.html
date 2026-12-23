@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026-12-23</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🧠</div>
+  <h1>AI 日报</h1>
+  <div class="date">2026 年 12 月 23 日 · 星期三</div>
+  <div class="subtitle">论文 · 具身智能 · 开源 · 产业动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今天最大的事毫无疑问是具身智能：OpenAI 与 Anthropic 同日亮剑，GPT-Ada 交出真机操控 0.79 平均奖励、Claude Opus 5.6 把自家仿真操控分从 39.4% 拉到 82.2%，头部实验室开始以物理世界任务论英雄。学术侧，LLM Agent 从零写出超越商用工具的 EDA 布图算法、OmegaLoop 给循环架构的 scaling 神话敲响警钟、权重空间攻防成为 AI 安全新前线；产业侧禾赛、速腾聚创的机器人收入与订单开始真金白银兑现，GitHub 上 Agent Skills 与多智能体编码 harness 持续霸榜。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔥</span>头条热点</div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · 具身智能模型竞赛白热化</div>
+    <div class="card" style="border:none;box-shadow:none;padding:0;margin:0;background:none;">
+      <div class="source">OpenAI · 2026-12-21</div>
+      <div class="title"><a href="https://openai.com/index/voyager/">OpenAI 预览 GPT-Ada：真机操控成绩大幅超越自家此前所有模型</a></div>
+      <div class="summary">OpenAI 自测 50 项真机任务（机型未公布），GPT-Ada 平均奖励 0.79，此前自家最佳仅 0.58；仿真基准 BEHAVIOR-1K 2026 成功率 60.8%。目前仅限受邀伙伴，OpenAI 同时开放实时机器人 API 并寻找制造/使用机器人的合作方。</div>
+      <div class="tags"><span class="tag hot">头条</span><span class="tag">具身智能</span><span class="tag">VLA 模型</span></div>
+    </div>
+    <div class="summary" style="margin-top:10px;">编辑解读：真机指标而非仿真刷分，是本轮 VLA 竞赛的分水岭——模型能力开始以"物理世界任务成功率"论英雄。</div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">HOT · 同日对擂</div>
+    <div class="card" style="border:none;box-shadow:none;padding:0;margin:0;background:none;">
+      <div class="source">Anthropic · 2026-12-21</div>
+      <div class="title"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 发布 Claude Opus 5.6：仿真机器人操控得分 82.2%（Opus 5.5 为 39.4%）</a></div>
+      <div class="summary">成绩来自 Anthropic 自建的 RoboDojo Sim 仿真环境：GPT-6.3 Astra 75.5%、Claude Fable 5.2 64.9%、Sonnet 5.6 59.6%、Gemini 4 Neon 44.2%。同日发布 Sonnet 5.6，暂未推出实体机器人产品。</div>
+      <div class="tags"><span class="tag hot">头条</span><span class="tag">Claude</span><span class="tag">机器人仿真</span></div>
+    </div>
+    <div class="summary" style="margin-top:10px;">编辑解读：OpenAI 与 Anthropic 同日押注"模型+机器人"，一个晒真机、一个晒仿真，具身智能已成为头部实验室的正面战场。</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>机器人与具身智能</div>
+
+  <div class="card">
+    <div class="source">地平线 · 2026-12-18</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml">地平线发布征程 7P（L4，2027 量产）并开源 HoloWorld 具身框架</a></div>
+    <div class="summary">深圳生态大会上发布面向 L4 的征程 7P；旗下地瓜机器人宣布芯片累计出货超 1000 万颗。从智驾芯片向具身算力延伸的意图明显。</div>
+    <div class="tags"><span class="tag">芯片</span><span class="tag">开源框架</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：智驾与具身共用一套算力栈，地平线想用同一颗芯片吃下两条赛道。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">FX168 / 港交所公告 · 2026-12-21</div>
+    <div class="title"><a href="https://www.fx168news.com/express/fastnews/1489714">禾赛与 Sharpa 签框架协议：供应激光雷达与机器人动力模组，2028 年度上限 15 亿元</a></div>
+    <div class="summary">协议有效期至 2028 年底，2027 年上限 8 亿元、2028 年 15 亿元，涵盖激光雷达、动力模组、数据产品与研发支持。此前一周禾赛刚拿下理想新一代辅助驾驶平台全系定点。</div>
+    <div class="tags"><span class="tag">传感器</span><span class="tag">供应链</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：激光雷达厂商的"机器人第二曲线"开始兑现为真实订单。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">21 世纪经济报道 · 2026-12-18</div>
+    <div class="title"><a href="https://www.21jingji.com/article/20261218/herald/dffec50fc8a1d0d1920c0899c7f8f40">速腾聚创：机器人业务已占产品收入近半，CES 2027 将发布空间相机并首次公开触觉与动力模组</a></div>
+    <div class="summary">三季报电话会披露转型进展；11 月已与 BitRobot 联合发布 100 小时第一视角数据集。</div>
+    <div class="tags"><span class="tag">传感器</span><span class="tag">财报信号</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读："收入近半"是罕见的硬指标，机器人零部件的兑现速度比预期快。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35449 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35449">DexWLA：面向智能体化灵巧操作的两级具身基础模型架构</a></div>
+    <div class="summary">指出直接让 VLM 闭环控制灵巧手计算开销大且易开环失控，提出两级架构分离"任务级智能"与"控制级执行"，向可扩展的灵巧操作基础模型迈进。</div>
+    <div class="tags"><span class="tag">论文</span><span class="tag">灵巧手</span><span class="tag">VLA</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读："大小脑分层"正成为灵巧操作的主流架构共识。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35514 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35514">SIMON：用人形机器人自我改进的运动合成框架</a></div>
+    <div class="summary">让 coding agent 以"可编辑代码"生成高自由度全身运动，再通过运动学参考与物理执行的对比自动暴露动力学失配并迭代修正，实现 agentic 式人形运动学习。</div>
+    <div class="tags"><span class="tag">论文</span><span class="tag">人形机器人</span><span class="tag">Coding Agent</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：把"写代码—跑物理—对比—改代码"的循环搬进运动合成，思路与 AlphaEvolve 一脉相承。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">Business Wire · 2026-12-21</div>
+    <div class="title"><a href="https://www.financialcontent.com/article/bizwire-2026-12-21-google-dee">谷歌 DeepMind 选定 Chef Robotics 试用 Gemini Robotics</a></div>
+    <div class="tags"><span class="tag">产业合作</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：Gemini Robotics 从发布走向真实厨房场景试点，商用落地节奏加快。</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>论文精选</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35488 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35488">LLM Agent 从零写出布局布线算法，性能超越商用 EDA 工具</a></div>
+    <div class="summary">不依赖现有 EDA 引擎，让 LLM agent 自行设计并实现芯片物理设计的布图规划与布线算法，据称是首个在 PPA 上超过商业工具的结果。</div>
+    <div class="tags"><span class="tag hot">高引潜力</span><span class="tag">AI4EDA</span><span class="tag">Agent</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：Agent 设计算法本身（而非调参）是"AI 做科研"最有说服力的形态之一。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35519 / HuggingFace 热榜 · 2026-12-20</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35519">OmegaLoop：Looped Transformer 深度循环能否成为可靠的扩展维度？</a></div>
+    <div class="summary">受控实验显示循环加深带来的收益快速递减，而解码延迟近似线性增长——对"用循环换深度"路线敲响警钟，也给循环扩散语言模型提供了对照视角。</div>
+    <div class="tags"><span class="tag">架构</span><span class="tag">Scaling</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：循环作为扩展轴的神话正在破灭，架构创新需要新的 scaling 证据。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35479 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35479">R³：一个模型三重角色，递归自我改进（RSI）的实证研究</a></div>
+    <div class="summary">继 Darwin Gödel Machine（改自己代码）、HyperAgents（改自我改进方式）、权重空间编程（改网络权重）之后，本文让同一模型同时扮演求解者、改进者、改进改进者三重角色，检验"能否改出更擅长改权重的自己"。</div>
+    <div class="tags"><span class="tag">RSI</span><span class="tag">自进化</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：自我改进研究的"俄罗斯套娃"已到第三层，值得持续追踪其能力边界结论。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35476 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35476">当前沿模型成为"权重外科医生"：在权重空间破坏与锁定 LLM 对齐</a></div>
+    <div class="summary">RL 加固的对齐可抵御一次性静态权重攻击，但当前沿模型作为交互式权重空间程序员（WSP）检查激活、写代码直接改写权重时，这道防线会崩塌——同时提出相应的锁定防御。</div>
+    <div class="tags"><span class="tag">AI 安全</span><span class="tag">权重空间</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：攻击面正从"梯度越狱"转向"让强模型帮你改权重"，安全研究必须跟上。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35527 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35527">StrideKV：周期性复用检索 KV Cache，加速批量长上下文解码</a></div>
+    <div class="summary">针对 query-aware KV 检索方案中"选择+加载"占关键路径高达 77.1%（60K 上下文）的瓶颈，提出自适应复用工作集的策略，显著压缩批解码的检索开销。</div>
+    <div class="tags"><span class="tag">推理加速</span><span class="tag">长上下文</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：长上下文竞争的下半场在系统层——KV 管理的工程红利还没挖完。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35528 · 2026-12-21</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35528">Atlas：为交互式世界生成赋予持久的空间记忆</a></div>
+    <div class="summary">视频世界模型交互探索时"回到原地景物全变"是老大难。Atlas 以地图为锚点维护持久空间记忆，成本随世界规模而非生成长度增长。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">空间智能</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：一致性是交互式世界模型的产品化命门，地图记忆是务实解法。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">HuggingFace Daily Papers · 2026-12-20</div>
+    <div class="title"><a href="https://huggingface.co/papers">Intellect-4 登榜 / 具身智能体 Harness 解剖（Where Thought Meets the World）</a></div>
+    <div class="summary">Intellect-4 登上 HF 热榜；同期《Where Thought Meets the World》系统解剖了具身 agent harness（观察接口、动作空间、记忆结构）对模型能力表现的决定性影响——"模型之外，harness 即能力"。</div>
+    <div class="tags"><span class="tag">HuggingFace 热榜</span><span class="tag">Agent Harness</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：当大家卷模型分数时，harness 工程正成为被低估的能力杠杆。</div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">💻</span>开源动态</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending</div>
+    <div class="title"><a href="https://github.com/google/skills">google/skills：Google 官方发布的 Agent Skills 合集（26.7k★）</a></div>
+    <div class="summary">面向 Google 产品与技术栈的 Agent Skills，遵循 .agents 目录约定，可被各类编码 agent 直接挂载。</div>
+    <div class="tags"><span class="tag hot">趋势榜</span><span class="tag">Agent Skills</span></div>
+    <div class="summary" style="margin-top:8px;">编辑解读：大厂开始把"领域技能包"作为标准交付物，Skills 生态正在成形。</div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending</div>
+    <div class="title"><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA：NVIDIA 开源桌面/浏览器/终端的 Computer-Use Agent（8.7k★）</a></div>
+    <div class="summary">Open Computer Agent，在隔离沙箱中执行桌面、浏览器与终端工作流的 CLI agent。</div>
+    <div class="tags"><span class="tag">Computer Use</span><span class="tag">NVIDIA</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending</div>
+    <div class="title"><a href="https://github.com/1jehuang/jcode">jcode：Rust 编写的高性能多智能体编码 harness（23.7k★）</a></div>
+    <div class="summary">为重型多 agent 开发工作流设计的 coding agent harness，Rust 实现主打速度与并发。</div>
+    <div class="tags"><span class="tag">Coding Agent</span><span class="tag">Rust</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending</div>
+    <div class="title"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review：阿里开源大规模验证过的代码评审工具（60k★）</a></div>
+    <div class="summary">Go 编写的混合架构 code review 工具：确定性流水线 + 模型分析，主打安全与速度。</div>
+    <div class="tags"><span class="tag">代码评审</span><span class="tag">阿里</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的日报有一条清晰的主线：AI 的竞技场正在从屏幕搬进物理世界。OpenAI 晒真机、Anthropic 晒仿真，两家在同一天把机器人操控当成旗舰模型的发布会主角，这意味着具身智能不再是支线任务，而是下一代模型的默认考场。值得冷静的是论文侧的两种声音：一边 Agent 已经能凭空写出打败商业软件的芯片布局算法，能力的上限不断被抬高；另一边 OmegaLoop 用受控实验证明"循环换深度"的收益会快速衰减，提醒我们并非每条看似优雅的扩展路线都走得通。产业端的变化更实在——禾赛 2028 年 15 亿元的机器人供应框架、速腾"机器人业务占收入近半"，供应链的钱包已经先一步投票。对从业者来说，与其追逐每个新榜单，不如盯住两件事：harness 工程（模型之外的能力杠杆）和物理世界的一致性、可靠性，这两处才是未来一年真正的分水岭。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · Generated on 2026-12-23 by 小晴</p>
+</div>
+
+</div>
+</body>
+</html>
