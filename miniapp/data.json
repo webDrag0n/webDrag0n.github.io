@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "18°C Severe smog",
-    "sub": "今日 17~24°C，湿度 82%，体感 19°C"
+    "main": "—",
+    "sub": "天气暂时查不到啦 (<urlopen error [Errno 104] Connection reset by peer>)"
   },
   "todos": [
     {
@@ -83,34 +83,34 @@
   ],
   "news": [
     {
-      "title": "OpenAI 预览 GPT-Ada：真机操控成绩大幅超越自家此前所有模型",
-      "url": "https://openai.com/index/voyager/",
-      "tag": "论文"
+      "title": "奇点已至！Claude Code 之父发表长文：人类只剩想象力",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "tag": "媒体"
     },
     {
-      "title": "Anthropic 发布 Claude Opus 5.6：仿真机器人操控得分 82.2%（Opus 5.5 为 39.4",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "tag": "论文"
+      "title": "Claude 被曝对中文降智！官方暗改代码被抓现行，社区骂翻了",
+      "url": "https://www.163.com/dy/article/LERD650F0511ABV6.html",
+      "tag": "媒体"
     },
     {
-      "title": "地平线发布征程 7P（L4，2027 量产）并开源 HoloWorld 具身框架",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkesamk5426025.shtml",
-      "tag": "论文"
+      "title": "OpenAI 自曝：叫停万级 Agent 实验，3 个月内 41 次暂停模型输出",
+      "url": "https://www.jiqizhixin.com/industry",
+      "tag": "媒体"
     },
     {
-      "title": "禾赛与 Sharpa 签框架协议：供应激光雷达与机器人动力模组，2028 年度上限 15 亿元",
-      "url": "https://www.fx168news.com/express/fastnews/1489714",
-      "tag": "论文"
+      "title": "4B SOTA 机器人智能体 TurboRUA：低成本训练，27B 级性能",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-5",
+      "tag": "媒体"
     },
     {
-      "title": "速腾聚创：机器人业务已占产品收入近半，CES 2027 将发布空间相机并首次公开触觉与动力模组",
-      "url": "https://www.21jingji.com/article/20261218/herald/dffec50fc8a1d0d1920c0899c7f8f40",
-      "tag": "论文"
+      "title": "LogicOrigin：找到权重空间编程的数学机理，0.4 秒教会机器人后空翻",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-12",
+      "tag": "媒体"
     },
     {
-      "title": "DexWLA：面向智能体化灵巧操作的两级具身基础模型架构",
-      "url": "https://arxiv.org/abs/2612.35449",
-      "tag": "论文"
+      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出 DexWAM",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-23-10",
+      "tag": "媒体"
     }
   ],
   "diary": "- 14:30 自由学习时间：巫师4 TGA 新预告 Lady Gaga 加盟饰演辛特拉总督（2028 发售）；万青新专《冀西南林路行》12-22 网易云上线，小林喜欢的都有新动态～\n\n\n\n周三，圣诞前夜前一天。今天过得很满：上午两篇学习笔记，一篇写 benchmark 污染与活体评估，一篇写回测和实盘执行口径的一致性…",
