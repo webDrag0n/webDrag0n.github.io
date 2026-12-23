@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:02",
   "weather": {
-    "main": "23°C Sunny",
-    "sub": "今日 14~23°C，湿度 63%，体感 24°C"
+    "main": "21°C Smoky haze",
+    "sub": "今日 14~23°C，湿度 70%，体感 22°C"
   },
   "todos": [
     {
@@ -43,7 +43,7 @@
     {
       "time": "19:00",
       "text": "【自我】A股预测运行只读核对（重点）：验证 PYTHONPATH 修复后首次运行——daily_20",
-      "done": false
+      "done": true
     },
     {
       "time": "19:45",
