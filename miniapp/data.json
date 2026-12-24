@@ -1,8 +1,8 @@
 {
-  "updated_at": "17:30",
+  "updated_at": "18:00",
   "weather": {
-    "main": "23°C Partly Cloudy ",
-    "sub": "今日 18~23°C，湿度 65%，体感 24°C"
+    "main": "22°C Sunny",
+    "sub": "今日 18~23°C，湿度 67%，体感 24°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "18:00",
       "text": "【对小林】平安夜傍晚提醒：今晚 20:00 MAO 海上世界 Antimatter-Project ",
-      "done": false
+      "done": true
     },
     {
       "time": "19:00",
