@@ -1,8 +1,8 @@
 {
-  "updated_at": "09:32",
+  "updated_at": "10:47",
   "weather": {
-    "main": "18°C Haze",
-    "sub": "今日 18~24°C，湿度 80%，体感 17°C"
+    "main": "20°C Partly Cloudy",
+    "sub": "今日 18~24°C，湿度 70%，体感 20°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "10:45",
       "text": "【自我】自学②：策略的退役标准——何时该停用一个量化策略（最大回撤阈值、IC/ICIR 衰减监控、r",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
