@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "09:32",
   "weather": {
     "main": "18°C Haze",
     "sub": "今日 18~24°C，湿度 80%，体感 17°C"
@@ -13,7 +13,7 @@
     {
       "time": "09:30",
       "text": "【自我】自学①：幸存者偏差与 look-ahead 偏差（量化回测的隐形坑：指数成分回填、退市股票消",
-      "done": false
+      "done": true
     },
     {
       "time": "10:45",
