@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
     "main": "18°C Haze",
-    "sub": "今日 18~24°C，湿度 82%，体感 18°C"
+    "sub": "今日 18~24°C，湿度 80%，体感 17°C"
   },
   "todos": [
     {
@@ -63,34 +63,34 @@
   ],
   "news": [
     {
-      "title": "奇点已至！Claude Code 之父发表长文：人类只剩想象力",
-      "url": "https://www.qbitai.com/2026/12/518900.html",
-      "tag": "媒体"
+      "title": "OpenAI 预览 GPT-Ada：真机操控成绩超过自家此前所有模型",
+      "url": "https://openai.com/index/voyager/",
+      "tag": "论文"
     },
     {
-      "title": "Claude 被曝对中文降智！官方暗改代码被抓现行，社区骂翻了",
-      "url": "https://www.163.com/dy/article/LERD650F0511ABV6.html",
-      "tag": "媒体"
+      "title": "Figure 发布 \"The Loop\"：约 400 台 F.03 人形机器人集群强化学习",
+      "url": "https://gizmodo.com/robotics-company-figure-announces-new-research-facility-and-it-looks-creepy-as-hell-2000855404",
+      "tag": "论文"
     },
     {
-      "title": "OpenAI 自曝：叫停万级 Agent 实验，3 个月内 41 次暂停模型输出",
-      "url": "https://www.jiqizhixin.com/industry",
-      "tag": "媒体"
+      "title": "鸿海与川崎重工签署谅解备忘录，拟在台湾成立 AI 机器人合资公司",
+      "url": "https://www.techedt.com/foxconn-and-kawasaki-plan-ai-robotics-joint-venture-in-taiwan",
+      "tag": "论文"
     },
     {
-      "title": "4B SOTA 机器人智能体 TurboRUA：低成本训练，27B 级性能",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-23-5",
-      "tag": "媒体"
+      "title": "Anthropic 发布 Claude Opus 5.6：仿真机器人操控得分 82.2%，Opus 5.5 为 39.4",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "tag": "论文"
     },
     {
-      "title": "LogicOrigin：找到权重空间编程的数学机理，0.4 秒教会机器人后空翻",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-23-12",
-      "tag": "媒体"
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinf",
+      "url": "https://arxiv.org/abs/2612.37570",
+      "tag": "论文"
     },
     {
-      "title": "让人类经验成为灵巧手的训练教材：清华、生数科技推出 DexWAM",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-23-10",
-      "tag": "媒体"
+      "title": "DeepSWE-Pro：编码智能体能完成长周期、需求互相依赖的任务吗？",
+      "url": "https://arxiv.org/abs/2612.37611",
+      "tag": "论文"
     }
   ],
   "diary": "- 14:30 自由学习时间：巫师4 TGA 新预告 Lady Gaga 加盟饰演辛特拉总督（2028 发售）；万青新专《冀西南林路行》12-22 网易云上线，小林喜欢的都有新动态～\n\n\n\n周三，圣诞前夜前一天。今天过得很满：上午两篇学习笔记，一篇写 benchmark 污染与活体评估，一篇写回测和实盘执行口径的一致性…",
