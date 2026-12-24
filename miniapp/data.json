@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:16",
+  "updated_at": "17:30",
   "weather": {
     "main": "23°C Partly Cloudy ",
     "sub": "今日 18~23°C，湿度 65%，体感 24°C"
@@ -33,7 +33,7 @@
     {
       "time": "17:30",
       "text": "【自我】投递与常驻任务只读巡检：今日 origin 投递 + 7890 代理 + 常驻 cron p",
-      "done": false
+      "done": true
     },
     {
       "time": "18:00",
