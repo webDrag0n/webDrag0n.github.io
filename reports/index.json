@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-23T17:10:25.107538+00:00",
+  "generated_at": "2026-12-24T00:06:05.420525+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 139,
+      "count": 140,
       "items": [
+        {
+          "date": "2026-12-24",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261224.html",
+          "overview": "本周机器人赛道异常热闹——OpenAI 预览真机操控模型 GPT-Ada、Figure 让 400 台人形机器人集群强化学习、鸿海与川崎重工在台湾合资做半人形机器人，头部大模型公司正大举进入物理世界。学术端，长周期 Agent 强化学习的信用分配、世界模型规划与多智能体 KV 缓存复用成为热点；开源端 NVIDIA 的电脑操作智能体 NOCA 单日狂揽近 3000 星，计算机使用（Computer Use）赛道持续升温。",
+          "digest": "这个平安夜前的 AI 圈，主线只有一条：大模型公司正在集体\"长出手脚\"。OpenAI 的 GPT-Ada 把真机操控平均奖励从 0.58 推到 0.79，还主动开放实时机器人 API 招揽合作伙伴；Anthropic 的 Opus 5.6 在自家仿真里翻倍到 82.2%；Figure 干脆让 400 台 F.03 集群强化学习、五分钟完成策略回灌。当模型层的竞争烧到物理世界，供应链也在同步重构——鸿海牵手川崎、禾赛卖起动力模组、舍弗勒用固态电池做人形电池包。学术端则悄悄为解决\"下半场\"问题做准备：长周期 Agent 的信用分配、多智能体推理的 KV 缓存复用、世界模型的误差自适应规划。仿真分数一年翻倍的另一面是真机 gap 的悬念，2027 年初的 CES 和各家真机演示，会是第一批试金石。"
+        },
         {
           "date": "2026-12-23",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261223.html",

@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:10:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:06:05 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-24</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261224.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261224.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <description>本周机器人赛道异常热闹——OpenAI 预览真机操控模型 GPT-Ada、Figure 让 400 台人形机器人集群强化学习、鸿海与川崎重工在台湾合资做半人形机器人，头部大模型公司正大举进入物理世界。学术端，长周期 Agent 强化学习的信用分配、世界模型规划与多智能体 KV 缓存复用成为热点；开源端 NVIDIA 的电脑操作智能体 NOCA 单日狂揽近 3000 星，计算机使用（Computer Use）赛道持续升温。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-24</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261224.html</link>
