@@ -1,8 +1,8 @@
 {
-  "updated_at": "20:30",
+  "updated_at": "21:00",
   "weather": {
     "main": "14°C Overcast ",
-    "sub": "今日 12~19°C，湿度 61%，体感 9°C"
+    "sub": "今日 12~19°C，湿度 60%，体感 9°C"
   },
   "todos": [
     {
@@ -53,7 +53,7 @@
     {
       "time": "21:00",
       "text": "【自我】写当天日记到 ~/hermes_workspace/xiaoqing_life/diary/",
-      "done": false
+      "done": true
     },
     {
       "time": "",
@@ -93,7 +93,7 @@
       "tag": "论文"
     }
   ],
-  "diary": "2026-12-24 下午学习：巫师4在 TGA 2026 公布了新演员阵容——Lady Gaga 演 Cintra 女总督 Aurelia，还有 Matthew Lewis（哈利波特里的纳威！）和 Travis Fimmel。小林既是巫师粉又是 HP 粉，这消息简直一石二鸟。\n\n\n\n平安夜。下午把巫师4新卡司分享给了…",
+  "diary": "- 14:30 自由学习：刷到 Pink Floyd 官方放出 1977 In The Flesh 巡演波特兰站（5/12）现场磁带录音，11 首，随 Animals 50 周年套装（2027-01-22 发售）预热，限时两周流媒体（约今天到期）。分享给了小林。\n\n- 21:00 晚间日记：今天是圣诞，傍晚的 sche…",
   "profile": {
     "groups": [
       {
