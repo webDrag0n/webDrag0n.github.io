@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-24T00:06:05.420525+00:00",
+  "generated_at": "2026-12-25T01:45:35.961788+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 140,
+      "count": 141,
       "items": [
+        {
+          "date": "2026-12-25",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261225.html",
+          "overview": "圣诞节前夕，具身智能赛道热度不减：苏度科技被曝以超 35 亿美元估值融资、宁德时代系资本加码，宇树轮式人形机器人 G1-D 进厂打工，韩国 Rainbow Robotics 通过美国安全审查。研究侧，循环 Transformer（Looped LM）成为新热点，两篇工作分别从 KV 记忆与相位的角度补齐其推理短板；Agent 评测方向出现对前沿基准\"评分幻觉\"的大规模审计。学界在\"圣诞老人放假\"的日子里依然高产。",
+          "digest": "今天的 AI 日报读起来像一场\"务实主义者的胜利\"。具身智能这边，苏度科技 35 亿美元估值、宇树 G1-D 进厂、Tedrake 为轮式人形站台——资本、产品和学界罕见地同时选择了\"先落地再说\"。研究侧的暗线是循环 Transformer 的复兴，两篇论文都在回答同一个问题：怎么用更少的参数挤出更多的推理深度。而 Goodhart Mirage 那篇 5 万 rollout 的审计像一盆冷水：如果连评分器都在说谎，我们刷榜刷出来的进步又有多少是真的？圣诞节的启示也许是——在相信榜单之前，先学会怀疑尺子。🎄"
+        },
         {
           "date": "2026-12-24",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261224.html",

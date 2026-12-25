@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:06:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:45:35 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-25</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261225.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261225.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+      <description>圣诞节前夕，具身智能赛道热度不减：苏度科技被曝以超 35 亿美元估值融资、宁德时代系资本加码，宇树轮式人形机器人 G1-D 进厂打工，韩国 Rainbow Robotics 通过美国安全审查。研究侧，循环 Transformer（Looped LM）成为新热点，两篇工作分别从 KV 记忆与相位的角度补齐其推理短板；Agent 评测方向出现对前沿基准&quot;评分幻觉&quot;的大规模审计。学界在&quot;圣诞老人放假&quot;的日子里依然高产。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-24</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261224.html</link>

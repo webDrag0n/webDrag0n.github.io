@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026-12-25</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .take {
+    font-size: 13px;
+    color: #6c5ce7;
+    margin-bottom: 8px;
+    padding-left: 10px;
+    border-left: 3px solid #a29bfe;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .hot-topic .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .hot-topic .title { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+  .hot-topic .title a { color: var(--danger); text-decoration: none; }
+  .hot-topic .title a:hover { text-decoration: underline; }
+  .hot-topic .summary { font-size: 14px; color: var(--text); margin-bottom: 8px; }
+  .hot-topic .take {
+    font-size: 13px;
+    color: #6c5ce7;
+    margin-bottom: 8px;
+    padding-left: 10px;
+    border-left: 3px solid #a29bfe;
+  }
+  .hot-topic .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hot-topic .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🎄</div>
+  <h1>AI 论文与行业动态日报</h1>
+  <div class="date">2026 年 12 月 25 日 · 星期五</div>
+  <div class="subtitle">大模型 · Agent · 具身智能 · 机器人</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>圣诞节前夕，具身智能赛道热度不减：苏度科技被曝以超 35 亿美元估值融资、宁德时代系资本加码，宇树轮式人形机器人 G1-D 进厂打工，韩国 Rainbow Robotics 通过美国安全审查。研究侧，循环 Transformer（Looped LM）成为新热点，两篇工作分别从 KV 记忆与相位的角度补齐其推理短板；Agent 评测方向出现对前沿基准"评分幻觉"的大规模审计。学界在"圣诞老人放假"的日子里依然高产。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人动态</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 热点 · 融资</div>
+    <div class="source">证券时报 · 2026-12-24</div>
+    <div class="title"><a href="https://news.10jqka.com.cn/20261224/c683228938.shtml">苏度科技据报新一轮融资估值超 35 亿美元</a></div>
+    <div class="summary">据证券时报报道，具身大模型公司苏度科技（Sudo AI）新一轮融资估值超过 35 亿美元（约 230 亿元人民币），宁德时代关联的璞泉资本持续加注。融资额尚未披露，本轮也未交割，资金将用于具身大模型研发与国产算力训练。</div>
+    <div class="take">解读：产业资本（尤其电池/制造业巨头）正在把人形机器人当作下一个"动力电池级"赛道来押注，估值锚点持续上移，2027 年量产叙事仍是主要定价依据。</div>
+    <div class="tags"><span class="tag">融资</span><span class="tag">具身大模型</span><span class="tag">国产算力</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">kantan.news · 2026-12-23</div>
+    <div class="title"><a href="https://kantan.news/news/unitree-deploys-humanoid-robots-in-automotive-factory">宇树将轮式双臂 G1-D 人形机器人投入汽车零部件工厂</a></div>
+    <div class="summary">宇树 G1-D 在一家未具名的座椅、头枕与扶手供应商工厂负责零件转运与产线辅助。消息发布当日（12 月 24 日）宇树股价上涨 8.3%，收于 725.37 元。</div>
+    <div class="take">解读：继 Figure、Apptronik 之后，轮式+双臂方案成为中国厂商进厂的主流形态——成本与安全性优先于"全能双足"叙事。</div>
+    <div class="tags"><span class="tag">量产落地</span><span class="tag">宇树</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Seoul Economic Daily · 2026-12-23</div>
+    <div class="title"><a href="https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears">Rainbow Robotics RB-Y1 通过美国安全审查，待 FCC 认证</a></div>
+    <div class="summary">美国国防部有条件批准，FCC 将三星旗下 Rainbow Robotics 的人形机器人 RB-Y1 移出安全威胁设备清单，距公司申请约三个月。公司预计 2-4 周内拿到 FCC 最终认证，之后可恢复在美销售。</div>
+    <div class="take">解读：地缘审查开始成为机器人出海的"隐形关卡"，RB-Y1 通关为三星系人形机器人打开了美国市场的合规通道。</div>
+    <div class="tags"><span class="tag">政策合规</span><span class="tag">三星</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">IEEE Spectrum · 2026-12-24</div>
+    <div class="title"><a href="https://spectrum.ieee.org/wheeled-humanoid-robot">Walden Robotics 力推轮式人形机器人，计划 2027 年扩产 Walden 1</a></div>
+    <div class="summary">CEO Tedrake 在专访中为轮式底盘辩护：轮式可覆盖大部分应用场景，同时规避腿式跌倒的安全隐患。Walden 计划 2027 年扩大 Walden 1 产量，并拓展包括丰田、三星在内的商业合作。</div>
+    <div class="take">解读：Russ Tedrake（MIT 机器人学教授）亲自站台轮式路线，学术界为"务实形态"背书，腿式 vs 轮式之争的天平继续倾斜。</div>
+    <div class="tags"><span class="tag">行业争论</span><span class="tag">轮式人形</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">ZOL · 2026-12-24</div>
+    <div class="title"><a href="https://ai.zol.com.cn/1288/12882518.html">自变量机器人开源具身智能体框架 XR-Harness，开放 WALL-API-1.0</a></div>
+    <div class="summary">框架采用规划-执行-核验三角色协作架构（规划器 + Watcher 实时下发底层指令 + Monitor 视觉核验），RAP 协议将机器人读写统一为 Describe/Read/Write。报道称 token 消耗降低 95.3%，首次动作响应从 37.51 秒降至 3.44 秒。</div>
+    <div class="take">解读：具身 Agent 框架开始像 LLM Agent 框架一样分层抽象，"视觉核验"作为独立角色出现，说明可靠性正取代炫技成为核心指标。</div>
+    <div class="tags"><span class="tag">开源</span><span class="tag">Agent 框架</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Pandaily · 2026-12-23</div>
+    <div class="title"><a href="https://pandaily.com/tensorworld-tensoraxiom-physics-foundation-model-industrial-simulation">物原科技发布工业仿真物理基础模型 TensorAxiom</a></div>
+    <div class="summary">公司宣称该模型在 12 个领域的 30 项仿真任务上达到工业级精度，求解速度约为传统数值求解器的 1000 倍，预训练使用了超 1 亿条仿真样本。以上数据均为公司自述。</div>
+    <div class="take">解读：物理仿真加速是具身智能数据生产的咽喉要道，"仿真基础模型"若属实将显著降低机器人训练成本，但需等待第三方验证。</div>
+    <div class="tags"><span class="tag">物理模型</span><span class="tag">仿真</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">IBTimes MX · 2026-12-23</div>
+    <div class="title"><a href="https://mx.ibtimes.com/kawasaki-robot-software-platform-8509">川崎重工、米思米与 ugo 入选 NEDO 机器人软件分发平台项目</a></div>
+    <div class="summary">日本 NEDO（新能源产业技术综合开发机构）在后 5G 研发计划下选中三方联合方案，研发期为 2026-2027 财年，2027 年 9 月开始试验，目标 2028 年 3 月向公众开放。</div>
+    <div class="take">解读：日本在补齐机器人"软件生态"这块短板，国家级分发平台意味着要统一机器人软件供应链标准。</div>
+    <div class="tags"><span class="tag">日本</span><span class="tag">产业政策</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>大模型研究</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39723 · cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39723">Marlin: Recurrent KV Memory for Looped Language Models</a></div>
+    <div class="summary">循环语言模型（Looped LM）复用共享 Transformer 块，但在无 CoT 的双跳推理上几乎全军覆没（0% 准确率）。本文指出两大瓶颈：循环出口的隐状态偏离输入嵌入流形、以及键值记忆的检索失败，并提出循环 KV 记忆模块 Marlin 加以修复。</div>
+    <div class="take">解读：Looped LM 是"用深度换参数"的省显存路线，本文把它的推理短板定位到记忆机制而非表征能力，值得做高效推理的同学关注。</div>
+    <div class="tags"><span class="tag">Looped LM</span><span class="tag">推理</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39608 · cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39608">Polyphase Looped Language Models</a></div>
+    <div class="summary">把语言模型看作从上下文推断潜在状态再解码下一个 token 的隐变量模型，循环结构则是这种推断的归纳偏置。本文提出 Polyphase 循环设计，让单一 layer block 在不同"相位"承担不同计算角色。</div>
+    <div class="take">解读：同一天两篇 Looped LM 论文，说明这条路线正在形成小热点；相位的引入类似 DSP 里的信号处理思想迁移到网络深度调度。</div>
+    <div class="tags"><span class="tag">Looped LM</span><span class="tag">架构</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39602 · cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39602">Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning</a></div>
+    <div class="summary">微调新技能常以遗忘旧技能为代价：LoRA 和小学习率限制学习能力，自蒸馏微调（SDFT）又被指依赖数据回放。本文发现权重量化精度本身深刻影响遗忘程度——更低的有效精度反而可以保留更多旧技能。</div>
+    <div class="take">解读：QLoRA 用户意外获得抗遗忘加成，这为"量化-遗忘"这对老冤家提供了新的调控旋钮，低成本微调又多一个可玩维度。</div>
+    <div class="tags"><span class="tag">微调</span><span class="tag">灾难性遗忘</span><span class="tag">量化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39507 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39507">The Goodhart Mirage: How Frontier Benchmarks Distort Rankings and Inflate Optimization Gains</a></div>
+    <div class="summary">对 20 个前沿 Agent 基准、17 个前沿模型、约 5 万次 rollout 的大规模审计发现：官方基准验证器对任务成功的度量系统性失真，导致排行榜排名被扭曲、优化收益被高估。作者引入参考 Oracle（agentic verifier）作为对照。</div>
+    <div class="take">解读：Agent 榜单的信任危机来了——当基准自带的评分器本身就是噪声源，刷榜收益可能大部分是海市蜃楼，第三方审计器会成刚需。</div>
+    <div class="tags"><span class="tag">Agent 评测</span><span class="tag hot">基准审计</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>Agent 与工具</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39739 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39739">The Harness: One Agent Harness for Anything that Acts</a></div>
+    <div class="summary">无论是机械臂还是桌面应用，从像素出发的 Agent 通常被绑死在单一模式上：要么训练好的动作模型（快但僵化），要么每一步都问基础模型（灵活但慢贵）。本文提出统一的 harness 框架，试图融合两者的优势。</div>
+    <div class="take">解读："Harness"（马具）这个命名很形象——具身与 GUI Agent 的底层结构正在收敛，一套骨架同时驾驭机器人和软件操作是明确趋势。</div>
+    <div class="tags"><span class="tag">Agent 架构</span><span class="tag">具身/软件统一</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39766 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39766">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</a></div>
+    <div class="summary">新基准包含 70 个由专家构建并审核的全栈网站。Agent 需要在 16 小时内通过浏览器探索参考网站，并构建一个在专家对比中达到"无法区分"级别的离线复制品。</div>
+    <div class="take">解读：从"静态截图复刻网页"升级到"交互式探索重建"，这个任务的难度和时间预算（16 小时）都更接近真实的超长程软件工程。</div>
+    <div class="tags"><span class="tag">Agent 基准</span><span class="tag">软件工程</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39769 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39769">Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</a></div>
+    <div class="summary">经典心理学实验越来越多地被用来研究 LLM Agent，但 Agent 可能从训练数据里"剧透"了实验。通常的做法是把实验伪装成新任务，可真实使用中这类请求总是混杂在日常工作里——本文将心理学实验嵌入到普通工作任务流中再测。</div>
+    <div class="take">解读：Agent 行为评测的"生态效度"问题被点破：脱离真实上下文的心理学测试，测出来的可能是背诵答案而非真实行为倾向。</div>
+    <div class="tags"><span class="tag">Agent 行为</span><span class="tag">评测方法</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>机器人学习前沿</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39768 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39768">MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</a></div>
+    <div class="summary">人形运动追踪框架，单张消费级 GPU 训练 15 分钟，即可在仿真中零失败地追踪全部 129,514 个 BONES-SEED 动作片段。此前 SuperMimic 达到零失败需要 19.6 GPU 时。</div>
+    <div class="take">解读：训练成本从"小时"压到"分钟"，世界模型课程学习成为类人追踪的缩放定律突破口，数据飞轮的瓶颈又被拆掉一环。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag hot">运动追踪</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39195 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39195">OpenXNav: A Generalist Physical Agent for Any Open-World Navigation</a></div>
+    <div class="summary">面向开放世界导航的通用物理 Agent：不预定义任务类别、不做显式子任务分解，直接回答"我们到底需要在机器人里内置多少导航智能，基础模型又已经拥有多少"这个问题。</div>
+    <div class="take">解读：VLA 热潮的下一步是"去掉中间层"——不再手工划分导航任务 taxonomy，让基础模型的常识直接驱动物理移动。</div>
+    <div class="tags"><span class="tag">导航</span><span class="tag">基础模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39252 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39252">Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents</a></div>
+    <div class="summary">机器人灵巧操作示范采集成本高昂，而第一人称人类手部视频量大管饱。本文学习人与多种机器人手共享的潜在手部表征，把人类示范的监督迁移到不同形态的机器人手上。</div>
+    <div class="take">解读：跨本体（embodiment）迁移是灵巧操作数据困境的关键解法，"人类手作为中间表征"的思路比直接 retargeting 更优雅。</div>
+    <div class="tags"><span class="tag">灵巧操作</span><span class="tag">跨本体迁移</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39744 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39744">Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses</a></div>
+    <div class="summary">多指机械手在完全无视觉的条件下，仅凭关节位置与力矩测量完成目标条件的在手重定向，且初始物体位姿未知——Agent 必须边操作边建立"手中信念"。</div>
+    <div class="take">解读：触觉本体感知的极致形态：当视觉不可用时（遮挡、黑暗、隐私场景），纯触觉策略是机器人可靠性的最后防线。</div>
+    <div class="tags"><span class="tag">触觉</span><span class="tag">灵巧手</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的 AI 日报读起来像一场"务实主义者的胜利"。具身智能这边，苏度科技 35 亿美元估值、宇树 G1-D 进厂、Tedrake 为轮式人形站台——资本、产品和学界罕见地同时选择了"先落地再说"。研究侧的暗线是循环 Transformer 的复兴，两篇论文都在回答同一个问题：怎么用更少的参数挤出更多的推理深度。而 Goodhart Mirage 那篇 5 万 rollout 的审计像一盆冷水：如果连评分器都在说谎，我们刷榜刷出来的进步又有多少是真的？圣诞节的启示也许是——在相信榜单之前，先学会怀疑尺子。🎄</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-25 · Generated by 小晴</p>
+</div>
+
+</div>
+</body>
+</html>
