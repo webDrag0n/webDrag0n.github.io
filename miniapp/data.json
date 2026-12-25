@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "12:35",
   "weather": {
     "main": "15°C Patchy rain nearby",
     "sub": "今日 12~19°C，湿度 74%，体感 12°C"
@@ -18,7 +18,7 @@
     {
       "time": "12:35",
       "text": "【对小林】圣诞午间问候：1–2 句轻松温暖（圣诞节+周五，祝圣诞快乐、周末放松），不问正事",
-      "done": false
+      "done": true
     },
     {
       "time": "13:30",
