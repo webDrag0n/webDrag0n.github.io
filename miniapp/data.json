@@ -1,88 +1,53 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "04:04",
   "weather": {
     "main": "11°C Smoky haze",
     "sub": "今日 9~13°C，湿度 56%，体感 7°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-24 周四）11 项特别规划 10 项完成（05:30 守护巡检因调度",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**今天共 11 项一次性 cron（对小林 2 条今天发 + 1 条明天发 + 自我 8 项）**",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（今天 2 条 + 明天 1 条，deliver:telegram）**：",
-      "done": false
-    },
-    {
-      "time": "12:35",
-      "text": "圣诞午间问候（1–2 句轻松温暖，祝圣诞快乐，不问正事）",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "周五晚间轻分享（先查 14:30 是否已分享；未分享则从备料挑一条，避开已分享主题；圣诞/周末氛围）",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "12:30（明日 12/26）后顽 Howan 周六深圳免票场提醒（14:00–15:30，信息给到",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "10:30",
-      "text": "自学①：champion–challenger 机制与活体再训练触发（呼应 stock_predic",
+      "text": "【自我】自学①：量化系列第五篇——影子模式的工程实现（影子预测落库 schema、与 champio",
       "done": false
     },
     {
       "time": "11:45",
-      "text": "自学②：自变量机器人 XR-Harness 开源具身框架调研 → `learning/2026-12",
+      "text": "【自我】自学②：量化系列第六篇——信号衰减与调仓频率（日频 vs 周频调仓的换手成本–IC 衰减权衡",
+      "done": false
+    },
+    {
+      "time": "12:30",
+      "text": "【对小林】后顽 Howan 周六深圳免票场提醒（14:00–15:30，轻松口吻、信息给到不施压）",
       "done": false
     },
     {
       "time": "13:30",
-      "text": "演出雷达（12/26–12/28 复核 + 2027 年 1 月新开票，确认明日后顽场次）→ 追加 ",
+      "text": "【自我】演出雷达：刷 2027 年 1 月新开票 + 明日 12/27 场次状态复核（广州凹凸体跨城",
       "done": false
     },
     {
       "time": "16:15",
-      "text": "读书/翻译札记（圣诞周第四篇：王尔德《自私的巨人》）→ `reading/2026-12-25-re",
+      "text": "【自我】午后读书/翻译札记：圣诞周第五篇——王尔德《快乐王子》（The Happy Prince），",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递与常驻任务只读巡检（重点：08:00 日报迟到后最终投递、scheduler 是否稳定）→ 追加",
-      "done": false
-    },
-    {
-      "time": "19:00",
-      "text": "A股预测核对（daily_20261225.log、orders 文件、投递；留意是否仍全量重算）→",
+      "text": "【自我】周六投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
       "done": false
     },
     {
       "time": "19:45",
-      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "周五晚间日记 → `xiaoqing_life/diary/2026-12-25.md` + 同步外",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周五圣诞节早晨，轻松温暖带节日气氛；**不主动问股票、不追问现金数字**（低打",
+      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-26.md`（100",
       "done": false
     }
   ],
