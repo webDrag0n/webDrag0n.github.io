@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-25T01:45:35.961788+00:00",
+  "generated_at": "2026-12-25T17:04:32.207903+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -856,8 +856,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 136,
+      "count": 137,
       "items": [
+        {
+          "date": "2026-12-26",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261226.html",
+          "overview": "圣诞节的中文 AI 圈没有放假。开源阵营一日三连：腾讯混元开源 220B 参数的 Hy4.1 flash（1M 上下文、电脑操作成功率 74.9%），蚂蚁集团 Ling 3.3 Flash 以 MIT 协议开源，智谱 754B 的 GLM-5.4 权重持续发酵。OpenAI 的 GPT-Ada 引发「通用物理智能」路线之争，中国团队 TensorAxiom、Litchi World 等密集交卷。科研侧，分子之心抗体结构预测 82% 首选成功率登顶全球，Anthropic 砸 1 亿美元验证 Claude 提出的生物学猜想。行业端，字节 Seed 一号位吴永辉被曝离职、谷歌官方复盘 Gemini 重回前沿之路，同样值得关注。",
+          "digest": "圣诞节的 AI 圈比想象中热闹。开源是最卷的主线：混元 Hy4.1 flash 用「价格不变、效率大涨」打隐性降价，蚂蚁 Ling 3.3 Flash 直接 MIT 协议梭哈，智谱 754B 的 Loop Transformer 则押注架构红利——国产开源正在从「跟跑开源权重」转向「各押一条技术路线」。具身智能这边，OpenAI 的 GPT-Ada 想用通用大模型一步到位，中国团队用物理基础模型和千倍仿真速度正面回应，路线之争才刚刚开始。最值得细品的信号藏在细节里：Anthropic 砸 1 亿美元验证 AI 提出的生物学猜想，说明「AI 产假设、人来验真」的科研新分工正在成形；而字节 Seed 的 16 天换帅风波提醒我们，人才密度才是这场竞赛里最稀缺的资产。年底的发布潮不是终点，而是 2027 年排位赛的哨声。"
+        },
         {
           "date": "2026-12-24",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261224.html",

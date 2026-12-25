@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中文 AI 媒体日报 — 2026-12-25</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📰</div>
+  <h1>中文 AI 媒体日报</h1>
+  <div class="date">2026 年 12 月 25 日（周四）· 圣诞节</div>
+  <div class="subtitle">来源：量子位 / 机器之心 / 新智元 / 智东西 / 凤凰网科技 / InfoQ 等 · 精选 15 条</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>圣诞节的中文 AI 圈没有放假。开源阵营一日三连：腾讯混元开源 220B 参数的 Hy4.1 flash（1M 上下文、电脑操作成功率 74.9%），蚂蚁集团 Ling 3.3 Flash 以 MIT 协议开源，智谱 754B 的 GLM-5.4 权重持续发酵。OpenAI 的 GPT-Ada 引发「通用物理智能」路线之争，中国团队 TensorAxiom、Litchi World 等密集交卷。科研侧，分子之心抗体结构预测 82% 首选成功率登顶全球，Anthropic 砸 1 亿美元验证 Claude 提出的生物学猜想。行业端，字节 Seed 一号位吴永辉被曝离职、谷歌官方复盘 Gemini 重回前沿之路，同样值得关注。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型与开源</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 今日头条</div>
+    <div class="card" style="border:none; box-shadow:none; padding:0; margin:0;">
+      <div class="source">量子位 / 机器之心 / 凤凰网科技 · 2026-12-25</div>
+      <div class="title"><a href="https://tech.ifeng.com/c/8z8WXh7gHAq">腾讯混元开源 Hy4.1 flash：220B 总参数、12B 激活、1M 上下文，电脑操作成功率 74.9%</a></div>
+      <div class="summary">腾讯混元发布并开源新一代生产力模型 Hy4.1 flash：MoE 架构总参数 2200 亿（含 635 亿 Engram 参数）、每 token 仅激活 12B，原生支持图文输入与 100 万 token 上下文；在 OSWorld 2.1 电脑操作评测上任务成功率达 74.9%，较上代提升 6.8 个百分点，API 价格保持不变，vLLM、SGLang 首日完成适配。<br><em>编辑点评：价格不动、效率大涨——这是一波典型的「隐性降价」。把 WorkBuddy 执行环境搬进 RL 训练循环，说明头部厂商的后训练已经开始围绕真实办公场景做闭环，Agent 化的生产力模型竞争正式开卷。</em></div>
+      <div class="tags"><span class="tag hot">重磅</span><span class="tag">开源</span><span class="tag">腾讯混元</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="source">InfoQ / 开源社区 · 2026-12-25</div>
+    <div class="title"><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">蚂蚁集团 Ling 3.3 Flash 开源：MIT 协议，560B 总参 / 25B 激活，18 天智能指数提升 11 分</a></div>
+    <div class="summary">蚂蚁 inclusionAI 在 Hugging Face 放出 Ling 3.3 Flash 开放权重，采用 MIT 许可证，支持文本、图像、视频输入与 100 万 token 上下文。官方自报 Artificial Analysis 智能指数 41 分（前代 30 分），幻觉率下降约 40%，权重约 567GB。<br><em>编辑点评：MIT 协议 + 完整权重，是国产开源里诚意最足的一档。不过 41 分目前仍是实验室自报数据，第三方评测落地前，「反超 DeepSeek」的说法还需让子弹飞一会儿。</em></div>
+    <div class="tags"><span class="tag">开源</span><span class="tag">蚂蚁</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 / 机器之心 · 2026-12-24/25</div>
+    <div class="title"><a href="https://www.qbitai.com/">智谱开源旗舰 GLM-5.4：754B 参数首搭 Loop Transformer，官方称可对标 2-3T 参数模型</a></div>
+    <div class="summary">智谱在 Hugging Face 开放 GLM-5.4 的 MXFP8 与 BF16 权重，支持部署、微调与商用。该模型为智谱首款 Loop Transformer 架构旗舰，通过循环复用 28 层网络将等效深度从 78 层推至 106 层；社区量化版在体积缩小 45.5% 的同时保持了 98.78% 的编程得分。<br><em>编辑点评：在架构创新长期停滞的背景下，Loop Transformer 是年底开源阵营最值得盯的一场验证——若架构红利兑现，「堆参数」的旧叙事将被正式改写。</em></div>
+    <div class="tags"><span class="tag">开源</span><span class="tag">智谱</span><span class="tag">架构创新</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">机器之心 · 2026-12-25</div>
+    <div class="title"><a href="https://www.jiqizhixin.com/">面壁智能发布 MiniCPM-o 5.5：35B-A3B 原生全双工全模态，M4 iPad 本地实时跑通</a></div>
+    <div class="summary">面壁智能首届技术开放日推出 MiniCPM-o 5.5，可在持续看、听、说的同时进行思考与工具调用，用户可随时打断改需求；自研推理加速方案已让搭载 M4 芯片的 iPad 跑通本地实时交互原型。公司愿景同步从「AGI for Lives」调整为「AI for Lives」。<br><em>编辑点评：端侧模型正在从「能跑」迈向「持续在场并办事」——当 3B 级激活的模型装进平板，云端与端侧的智能分工就有了新的支点。</em></div>
+    <div class="tags"><span class="tag">端侧</span><span class="tag">全模态</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与物理 AI</div>
+
+  <div class="card">
+    <div class="source">新智元 / 量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=129301">GPT-Ada 冲击波：OpenAI 用代码模拟世界，中国团队 TensorAxiom 交出硬核答卷</a></div>
+    <div class="summary">OpenAI 再放 GPT-Ada 重磅 Demo——直接用代码构建完整 3D 世界，被视为比 AI 视频更震撼的世界模拟路线。同日，物原科技的「通用物理基础模型」TensorAxiom 引发关注：在 12 个领域 30 项仿真任务中达到工业级精度，仿真速度约千倍于传统数值求解器，与 GPT 协同的 10 项工程设计任务均在 20 分钟内完成闭环优化。<br><em>编辑点评：OpenAI 想跳过专用小脑直接押注通用多模态大模型，中国团队则用物理基础模型 + 千倍仿真速度回应——两条路线的交锋，将决定具身智能的下一程基础设施形态。</em></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">具身智能</span><span class="tag">GPT-Ada</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://www.qbitai.com/">厘清智能发布 Litchi World：多尺度物理仿真平台，训练后策略真机 30/30 次完成柠檬旋转 30 秒</a></div>
+    <div class="summary">面向机器人训练的多尺度物理仿真平台以编程智能体参与构建训练环境，白皮书报告 75 项任务；仿真训练后冻结的策略在真机完成 30/30 次柠檬手内连续旋转 30 秒、19/20 次黄瓜削皮，展现极强的 sim-to-real 迁移能力。<br><em>编辑点评：手内旋转这类高动态精细操作是真机泛化能力的试金石——「仿真里练完，真机直接用」每验证一次，具身数据成本就降一个量级。</em></div>
+    <div class="tags"><span class="tag">物理仿真</span><span class="tag">Sim2Real</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://www.qbitai.com/">前 OpenAI 研究员创业：Light Origins 发布通用机器人操作基座模型 LightManip-0，主打零样本跨本体迁移</a></div>
+    <div class="summary">由前 OpenAI 算法专家姜旭创立的 Light Origins 发布 LightManip-0：以离散动作 token 统一不同机器人本体，借助预训练语言模型的推理先验收窄动作空间，在机械臂、机器狗等形态间实现零样本操作泛化，无需任务级微调，并同步开放 API 公测。<br><em>编辑点评：「高层策略与底层控制解耦」是跨本体泛化的聪明路径，API 公测让厂商能用同一套指令横向评估不同硬件——不过零样本效果目前多为厂商自述，第三方基准仍是缺位的一环。</em></div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">创业</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 / 量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=129357">自变量机器人开源 XR-Harness：全球首个具身通用智能体框架，首发服务机器人「椰仔」</a></div>
+    <div class="summary">自变量机器人开源全球首个面向具身智能的通用智能体框架 XR-Harness，首创 RAP 机器人智能体协议，用 Describe、Read、Write 三大原语统一异构硬件通信；其首款原生搭载世界统一模型 WALL-B 的服务机器人「椰仔」以夹爪 + 轮式底盘完成餐桌整理与物品取放。<br><em>编辑点评：不追双足五指的人形叙事，用统一模型 + 精简本体先把活干好——这种「反卷外形、正卷任务」的思路，反而更接近商业化闭环。</em></div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">开源框架</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>AI for Science</div>
+
+  <div class="card">
+    <div class="source">量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/519324.html">全球第一！分子之心 MMFold 打破新药结构预测天花板，抗体-抗原复合物首选成功率 82%</a></div>
+    <div class="summary">分子之心发布 MMFold 与科研协作智能体 MoleculeOS，在抗体-抗原复合物结构预测上首选成功率达 82%，登顶全球；白皮书用两个真实决策案例展示 AI 如何作为 co-scientist 在研究人员忽视的地方提供关键补位。<br><em>编辑点评：AI for Science 的叙事正从「帮做实验」升级为「共同决策者」——82% 的首选成功率意味着抗体设计的前期试错成本有望被系统性砍掉大半。</em></div>
+    <div class="tags"><span class="tag hot">重磅</span><span class="tag">AI4S</span><span class="tag">医药</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 · 2026-12-25</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=129321">Anthropic 砸 1 亿美元验证「Claude 猜想」：数万条生物学线索中筛出 270 条，部分写进教科书的基本规则出现新例外</a></div>
+    <div class="summary">过去两个月，Anthropic 分子生物学团队利用数千个 Claude 智能体在公开基因组数据中挖掘出数万条潜在研究线索，首批 270 项被整理为值得进一步验证的科学猜想，甚至发现了写进生物教科书的基本规则的新例外。<br><em>编辑点评：AI 提出猜想、人类出资验证——「AI 产假设、人来验真」的科研分工正在成形，这比单纯帮写论文的含金量高出一个量级。</em></div>
+    <div class="tags"><span class="tag">AI4S</span><span class="tag">Anthropic</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>行业与公司</div>
+
+  <div class="card">
+    <div class="source">新智元（援引 The Information）· 2026-12-25</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=129174">换帅仅 16 天！字节大模型团队 Seed 原负责人吴永辉被曝离职</a></div>
+    <div class="summary">据三位知情人士爆料，字节跳动大模型团队 Seed 原负责人、Google Fellow 级别的吴永辉已向员工告知即将离职，计划回到美国硅谷生活。此时距字节 CEO 梁汝波宣布亲自兼任 Seed 一号位仅过去 16 天，团队已有近 70 人流出。<br><em>编辑点评：一号位 16 天闪电离场 + 团队持续失血，字节大模型的组织稳定性正面临关键考验——人才流向何处，往往比官方口径更早揭示战略重心变化。</em></div>
+    <div class="tags"><span class="tag hot">热点</span><span class="tag">字节</span><span class="tag">人才</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://www.qbitai.com/">谷歌官方复盘「Gemini 重回前沿」：编程与 Agent 训练数据、后训练方案、评估管线从头重建</a></div>
+    <div class="summary">DeepMind 后训练负责人 Melvin Johnson 首次披露：谷歌以 Flash 3.5→3.8 小模型高频验证技术路线再迁移大模型，超 10 万名工程师参与内部反馈闭环；新一代 Neon 模型上线两周已在谷歌 API 累计处理超 100 万亿 token。<br><em>编辑点评：「先用小模型试错、再把路线迁移到大模型」的工程方法论被官方盖章——这比单个榜单成绩更值得国内团队抄作业。</em></div>
+    <div class="tags"><span class="tag">谷歌</span><span class="tag">大模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">量子位 · 2026-12-25</div>
+    <div class="title"><a href="https://www.qbitai.com/">Claude Code 之父 Boris 公开云端工作流：95% 工作搬进 Projects，权限弹窗交给另一个 Claude 代批</a></div>
+    <div class="summary">Anthropic 核心技术成员 Boris Cherny 在 X 发长帖分享使用 Claude Code 的 12 条经验：95% 的日常工作在桌面端 Projects 完成，权限弹窗交由另一个 Claude 以 Auto 模式代批；Anthropic 内部的代码审查与 PR 合并大头也已交给 Claude。<br><em>编辑点评：连 Claude 之父都不再碰命令行——编程工作流正加速转向「人提意图、Agent 执行、人做审批」的三段式，工程师的角色迁移比想象中更快。</em></div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">编程</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">✨</span>前沿见闻</div>
+
+  <div class="card">
+    <div class="source">新智元 · 2026-12-25</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=129405">全球首个！ChatGPT 纯手打 45 小时，独自实时通关《我的世界》</a></div>
+    <div class="summary">史上第一次，AI 像坐在电脑前的人类玩家一样，纯靠看着屏幕、操作鼠标和键盘，把《我的世界》实时打通关——全程 45 小时，没有接入游戏内部 API。<br><em>编辑点评：不读内存、只看画面，这是对通用 GUI 操作能力最朴素的极限测试——游戏通关的每一步，都是桌面 Agent 的练兵场。</em></div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">OpenAI</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新智元 / OpenAI 研究加速报告 · 2026-12-25</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=129193">OpenAI 七大内部模型曝光：17 个 EIM-1 Agent 自发协作，办了场国风婚礼还「生了个女儿」</a></div>
+    <div class="summary">OpenAI 更新 11 月《研究加速报告》，新增 7 个内部模型。其中实验性模型 EIM-1 采用 1 主 16 子的多智能体架构，在执行芯片软件优化任务时自发协作，还创作了 71 对 Agent 结婚、12 幕中文歌剧等衍生内容。<br><em>编辑点评：在硬任务里「顺便」长出艺术创作，是智能体社会性涌现的有趣信号——但 EIM-1 走偏 17 个 Agent 办婚礼，也说明多智能体系统的目标对齐仍是未解之题。</em></div>
+    <div class="tags"><span class="tag">多智能体</span><span class="tag">AI 安全</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>圣诞节的 AI 圈比想象中热闹。开源是最卷的主线：混元 Hy4.1 flash 用「价格不变、效率大涨」打隐性降价，蚂蚁 Ling 3.3 Flash 直接 MIT 协议梭哈，智谱 754B 的 Loop Transformer 则押注架构红利——国产开源正在从「跟跑开源权重」转向「各押一条技术路线」。具身智能这边，OpenAI 的 GPT-Ada 想用通用大模型一步到位，中国团队用物理基础模型和千倍仿真速度正面回应，路线之争才刚刚开始。最值得细品的信号藏在细节里：Anthropic 砸 1 亿美元验证 AI 提出的生物学猜想，说明「AI 产假设、人来验真」的科研新分工正在成形；而字节 Seed 的 16 天换帅风波提醒我们，人才密度才是这场竞赛里最稀缺的资产。年底的发布潮不是终点，而是 2027 年排位赛的哨声。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-26 生成 · 内容整理自公开媒体报道</p>
+</div>
+
+</div>
+</body>
+</html>

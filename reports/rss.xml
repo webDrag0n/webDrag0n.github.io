@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:04:32 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-26</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261226.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261226.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+      <description>圣诞节的中文 AI 圈没有放假。开源阵营一日三连：腾讯混元开源 220B 参数的 Hy4.1 flash（1M 上下文、电脑操作成功率 74.9%），蚂蚁集团 Ling 3.3 Flash 以 MIT 协议开源，智谱 754B 的 GLM-5.4 权重持续发酵。OpenAI 的 GPT-Ada 引发「通用物理智能」路线之争，中国团队 TensorAxiom、Litchi World 等密集交卷。科研侧，分子之心抗体结构预测 82% 首选成功率登顶全球，Anthropic 砸 1 亿美元验证 Claude 提出的生物学猜想。行业端，字节 Seed 一号位吴永辉被曝离职、谷歌官方复盘 Gemini</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-25</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261225.html</link>
