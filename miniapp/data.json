@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:18",
   "weather": {
-    "main": "16°C Overcast ",
-    "sub": "今日 12~19°C，湿度 64%，体感 11°C"
+    "main": "15°C Overcast ",
+    "sub": "今日 12~19°C，湿度 64%，体感 10°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "16:15",
       "text": "【自我】午后读书/翻译札记：圣诞周第四篇——王尔德《自私的巨人》（The Selfish Giant",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
