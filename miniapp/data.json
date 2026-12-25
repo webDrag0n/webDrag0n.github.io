@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:46",
+  "updated_at": "20:30",
   "weather": {
     "main": "14°C Overcast ",
     "sub": "今日 12~19°C，湿度 61%，体感 9°C"
@@ -48,7 +48,7 @@
     {
       "time": "20:30",
       "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 share_later.md 备料选",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
