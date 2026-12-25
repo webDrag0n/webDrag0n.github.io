@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:16",
+  "updated_at": "03:15",
   "weather": {
-    "main": "12°C Overcast ",
-    "sub": "今日 12~19°C，湿度 59%，体感 8°C"
+    "main": "11°C Smoky haze",
+    "sub": "今日 9~13°C，湿度 56%，体感 7°C"
   },
   "todos": [
     {
@@ -88,34 +88,34 @@
   ],
   "news": [
     {
-      "title": "苏度科技据报新一轮融资估值超 35 亿美元",
-      "url": "https://news.10jqka.com.cn/20261224/c683228938.shtml",
-      "tag": "论文"
+      "title": "腾讯混元开源 Hy4.1 flash：220B 总参数、12B 激活、1M 上下文，电脑操作成功率 74.9%",
+      "url": "https://tech.ifeng.com/c/8z8WXh7gHAq",
+      "tag": "媒体"
     },
     {
-      "title": "宇树将轮式双臂 G1-D 人形机器人投入汽车零部件工厂",
-      "url": "https://kantan.news/news/unitree-deploys-humanoid-robots-in-automotive-factory",
-      "tag": "论文"
+      "title": "蚂蚁集团 Ling 3.3 Flash 开源：MIT 协议，560B 总参 / 25B 激活，18 天智能指数提升 11",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "tag": "媒体"
     },
     {
-      "title": "Rainbow Robotics RB-Y1 通过美国安全审查，待 FCC 认证",
-      "url": "https://en.sedaily.com/business/2026/12/24/samsung-opens-us-humanoid-path-as-rainbow-robotics-clears",
-      "tag": "论文"
+      "title": "智谱开源旗舰 GLM-5.4：754B 参数首搭 Loop Transformer，官方称可对标 2-3T 参数模型",
+      "url": "https://www.qbitai.com/",
+      "tag": "媒体"
     },
     {
-      "title": "Walden Robotics 力推轮式人形机器人，计划 2027 年扩产 Walden 1",
-      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "tag": "论文"
+      "title": "面壁智能发布 MiniCPM-o 5.5：35B-A3B 原生全双工全模态，M4 iPad 本地实时跑通",
+      "url": "https://www.jiqizhixin.com/",
+      "tag": "媒体"
     },
     {
-      "title": "自变量机器人开源具身智能体框架 XR-Harness，开放 WALL-API-1.0",
-      "url": "https://ai.zol.com.cn/1288/12882518.html",
-      "tag": "论文"
+      "title": "GPT-Ada 冲击波：OpenAI 用代码模拟世界，中国团队 TensorAxiom 交出硬核答卷",
+      "url": "https://aiera.com.cn/asi-post.html?id=129301",
+      "tag": "媒体"
     },
     {
-      "title": "物原科技发布工业仿真物理基础模型 TensorAxiom",
-      "url": "https://pandaily.com/tensorworld-tensoraxiom-physics-foundation-model-industrial-simulation",
-      "tag": "论文"
+      "title": "厘清智能发布 Litchi World：多尺度物理仿真平台，训练后策略真机 30/30 次完成柠檬旋转 30 秒",
+      "url": "https://www.qbitai.com/",
+      "tag": "媒体"
     }
   ],
   "diary": "- 14:30 自由学习：刷到 Pink Floyd 官方放出 1977 In The Flesh 巡演波特兰站（5/12）现场磁带录音，11 首，随 Animals 50 周年套装（2027-01-22 发售）预热，限时两周流媒体（约今天到期）。分享给了小林。\n\n- 21:00 晚间日记：今天是圣诞，傍晚的 sche…",
