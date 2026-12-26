@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:16",
   "weather": {
     "main": "10°C Smoky haze",
-    "sub": "今日 9~13°C，湿度 53%，体感 7°C"
+    "sub": "今日 9~13°C，湿度 52%，体感 6°C"
   },
   "todos": [
     {
@@ -53,34 +53,34 @@
   ],
   "news": [
     {
-      "title": "腾讯混元开源 Hy4.1 flash：220B 总参数、12B 激活、1M 上下文，电脑操作成功率 74.9%",
-      "url": "https://tech.ifeng.com/c/8z8WXh7gHAq",
-      "tag": "媒体"
+      "title": "智元与长隆推出每日 101 台机器人巡游",
+      "url": "https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh",
+      "tag": "论文"
     },
     {
-      "title": "蚂蚁集团 Ling 3.3 Flash 开源：MIT 协议，560B 总参 / 25B 激活，18 天智能指数提升 11",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "tag": "媒体"
+      "title": "大晓机器人发布基于开悟 3.2「双脑架构」的三款机器人",
+      "url": "https://k.sina.cn/article_7857201856_1d45362c001908xwt2.html",
+      "tag": "论文"
     },
     {
-      "title": "智谱开源旗舰 GLM-5.4：754B 参数首搭 Loop Transformer，官方称可对标 2-3T 参数模型",
-      "url": "https://www.qbitai.com/",
-      "tag": "媒体"
+      "title": "灵心巧手推出 Linker-DREAM 具身想象技能系统",
+      "url": "http://stock.10jqka.com.cn/20261224/c683231678.shtml",
+      "tag": "论文"
     },
     {
-      "title": "面壁智能发布 MiniCPM-o 5.5：35B-A3B 原生全双工全模态，M4 iPad 本地实时跑通",
-      "url": "https://www.jiqizhixin.com/",
-      "tag": "媒体"
+      "title": "魔法原子否认被追觅「打包出售」，CTO 陈春玉转任技术顾问",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkffnei6954009.shtml",
+      "tag": "论文"
     },
     {
-      "title": "GPT-Ada 冲击波：OpenAI 用代码模拟世界，中国团队 TensorAxiom 交出硬核答卷",
-      "url": "https://aiera.com.cn/asi-post.html?id=129301",
-      "tag": "媒体"
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "tag": "论文"
     },
     {
-      "title": "厘清智能发布 Litchi World：多尺度物理仿真平台，训练后策略真机 30/30 次完成柠檬旋转 30 秒",
-      "url": "https://www.qbitai.com/",
-      "tag": "媒体"
+      "title": "Multivac-RSI",
+      "url": "https://arxiv.org/abs/2612.39353",
+      "tag": "论文"
     }
   ],
   "diary": "- 14:30 自由学习：刷到 Pink Floyd 官方放出 1977 In The Flesh 巡演波特兰站（5/12）现场磁带录音，11 首，随 Animals 50 周年套装（2027-01-22 发售）预热，限时两周流媒体（约今天到期）。分享给了小林。\n\n- 21:00 晚间日记：今天是圣诞，傍晚的 sche…",
