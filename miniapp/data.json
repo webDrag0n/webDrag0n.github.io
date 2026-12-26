@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "12:30",
   "weather": {
     "main": "12°C Smoky haze",
     "sub": "今日 9~13°C，湿度 42%，体感 7°C"
@@ -18,7 +18,7 @@
     {
       "time": "12:30",
       "text": "【对小林】后顽 Howan 周六深圳免票场提醒（14:00–15:30，轻松口吻、信息给到不施压）",
-      "done": false
+      "done": true
     },
     {
       "time": "13:30",
