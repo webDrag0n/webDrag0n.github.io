@@ -1,8 +1,8 @@
 {
-  "updated_at": "16:18",
+  "updated_at": "17:30",
   "weather": {
-    "main": "13°C Smoky haze",
-    "sub": "今日 9~13°C，湿度 37%，体感 8°C"
+    "main": "14°C Smoky haze",
+    "sub": "今日 9~14°C，湿度 35%，体感 8°C"
   },
   "todos": [
     {
@@ -33,7 +33,7 @@
     {
       "time": "17:30",
       "text": "【自我】周六投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": false
+      "done": true
     },
     {
       "time": "19:45",
