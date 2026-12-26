@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026-12-26</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  .header { text-align: center; padding: 40px 20px 30px; margin-bottom: 30px; }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+  .summary-banner {
+    background: var(--card-bg); border-radius: 12px; padding: 20px 24px;
+    margin-bottom: 24px; border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px; font-weight: 700; color: var(--text);
+    margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+  .card {
+    background: var(--card-bg); border-radius: 10px; padding: 18px 22px;
+    margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .card .title { font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+  .card .title a { color: var(--accent); text-decoration: none; }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary { font-size: 14px; color: var(--text-secondary); margin-bottom: 8px; }
+  .card .take { font-size: 13px; color: var(--text); margin-bottom: 8px; padding: 8px 12px; background: #f1f6fb; border-radius: 6px; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: var(--tag-bg); color: var(--tag-text); }
+  .card .tag.hot { background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .hot-topic {
+    background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px;
+    padding: 18px 22px; margin-bottom: 16px;
+  }
+  .hot-topic .label { font-size: 12px; font-weight: 700; color: #e17055; text-transform: uppercase; margin-bottom: 4px; }
+  .hot-topic .source { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+  .hot-topic .title { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+  .hot-topic .title a { color: var(--danger); text-decoration: none; }
+  .hot-topic .title a:hover { text-decoration: underline; }
+  .hot-topic .summary { font-size: 14px; color: var(--text); margin-bottom: 8px; }
+  .hot-topic .take { font-size: 13px; color: var(--text); margin-bottom: 8px; padding: 8px 12px; background: #fff3d6; border-radius: 6px; }
+  .hot-topic .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .hot-topic .tag { font-size: 12px; padding: 2px 10px; border-radius: 12px; background: #ffeaa7; color: #d63031; font-weight: 600; }
+  .insights {
+    background: var(--card-bg); border-radius: 12px; padding: 24px; margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+  .footer { text-align: center; font-size: 12px; color: #b2bec3; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📰</div>
+  <h1>AI 日报 · 论文与开源动态</h1>
+  <div class="date">2026 年 12 月 26 日 · 星期六</div>
+  <div class="subtitle">arXiv · HuggingFace Daily Papers · GitHub Trending · RobotOverflow</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>今日学术圈最醒目的信号是「递归自我改进」（RSI）集中爆发——HuggingFace 日报前三名全部围绕 AI 智能体自我进化，arXiv 同日出现三篇 RSI 框架与基准论文。具身智能继续向商业化深水区推进：智元机器人与珠海长隆启动每日 101 台规模的常态化巡游，大晓机器人发布「通用模型 + 物理大脑」双脑架构新品。开源社区方面，Agent 工具链持续平民化，UI/UX 设计 Skill 与移动端 Agent 遥控器单日增星破千。岁末的 AI 圈没有停下来的意思。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能与机器人动态</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 热点 · 大规模商用部署</div>
+    <div class="source">AGIBOT 官方新闻室 · 2026-12-25</div>
+    <div class="title"><a href="https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh">智元与长隆推出每日 101 台机器人巡游</a></div>
+    <div class="summary">珠海横琴长隆飞船乐园的每日巡游动用了 101 台机器人，其中含 33 台 X2 人形机器人。智元披露园区累计部署已超 600 台，仅 9 月 24 日至 11 月 30 日就完成超 300 万次人机互动。</div>
+    <div class="take">解读：单日百台级、常态化、面向公众开放的部署，标志着人形机器人开始走出展厅与试点工厂，进入「客流运营」这一最考验稳定性的场景。每日 101 台的运维数据积累，本身就是具身模型最稀缺的训练燃料。</div>
+    <div class="tags"><span class="tag">智元</span><span class="tag">商用落地</span><span class="tag">热点</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">中国青年报（新浪）· 2026-12-25</div>
+    <div class="title"><a href="https://k.sina.cn/article_7857201856_1d45362c001908xwt2.html">大晓机器人发布基于开悟 3.2「双脑架构」的三款机器人</a></div>
+    <div class="summary">三款新品由「通用模型 + 开悟 3.2」协同驱动：通用模型负责任务规划，开悟模型专注物理预测、执行与反馈，形成规划与控制的显式分工。已完成华为云适配，规格与价格尚未公布。</div>
+    <div class="take">解读：「双脑」本质是 VLA 系统级解耦——把慢思考与快反射拆成两个模块，与学界 World Action Model 的兴起互为呼应，产业侧也在主动寻找比端到端更可维护的架构。</div>
+    <div class="tags"><span class="tag">大晓机器人</span><span class="tag">双脑架构</span><span class="tag">新品发布</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">同花顺 · 2026-12-24</div>
+    <div class="title"><a href="http://stock.10jqka.com.cn/20261224/c683231678.shtml">灵心巧手推出 Linker-DREAM 具身想象技能系统</a></div>
+    <div class="summary">系统用视频生成模型产出任务关键帧，再由通用大模型规划灵巧手动作，全程无需针对具体任务训练。公司称 70 次真机试验成功率为 80%，RoboDojo 仿真得分 90.5。</div>
+    <div class="take">解读：把「想象」交给视频生成模型、把「执行」交给动作规划，是 dexterous manipulation 绕开数据瓶颈的一条务实路线——用世界模型的想象力替代昂贵的真机数据采集。</div>
+    <div class="tags"><span class="tag">灵巧手</span><span class="tag">世界模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">新浪科技 · 2026-12-24</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkffnei6954009.shtml">魔法原子否认被追觅「打包出售」，CTO 陈春玉转任技术顾问</a></div>
+    <div class="summary">针对母公司追觅或将出售魔法原子的传闻，公司回应称报道不实、融资照常推进。工商信息显示法定代表人已由 CTO 陈春玉变更为总裁顾诗韬，陈转任技术顾问。</div>
+    <div class="take">解读：人形机器人赛道进入「估值检验期」，独立性与治理结构调整会被市场放大解读；CTO 转顾问叠加法人变更，值得后续关注是否与融资条款相关。</div>
+    <div class="tags"><span class="tag">行业传闻</span><span class="tag">公司治理</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>大模型研究</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 热点 · 递归自我改进（RSI）三连发</div>
+    <div class="source">HuggingFace Daily Papers / arXiv · 2026-12-24/25</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41450">RSIBench: Can AI Agents Improve Their Own Harnesses?</a> · <a href="https://arxiv.org/abs/2612.39353">Multivac-RSI</a> · <a href="https://huggingface.co/papers/2612.41368">RSI-Galaxy</a></div>
+    <div class="summary">HuggingFace 今日榜前三名全部指向同一主题：AI 智能体的递归自我改进。RSIBench 系统评测 LLM 智能体能否改进自身的 harness（工具与提示框架）；Multivac-RSI 提出统一的「循环 + 门控」平台，让任意对象在多样化目标下自我进化；RSI-Galaxy 则尝试把进化、规模化与内化（evolve, scale and internalize）整合为通用智能体的通用流程。</div>
+    <div class="take">解读：单一论文是灵感，同日三篇是风向。2024 年的 self-improving agent 还停在「修 prompt」层面，如今 RSI 已经有了基准、平台和规模化的完整方法论闭环——评估「智能体能否改进自己的运行框架」正在成为一个正经的研究学科。</div>
+    <div class="tags"><span class="tag">RSI</span><span class="tag">自我进化</span><span class="tag">Agent</span><span class="tag">热点</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.38897 · cs.CV</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.38897">LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence</a></div>
+    <div class="summary">面向 computer-use agent 与具身 AI 的高帧率视觉感知需求，提出 codec 原生的全帧率流式视觉智能架构，论文以 GPT-6.3 Astra 的直接运动感知能力为对标参照。</div>
+    <div class="take">解读：GUI/具身 Agent 的下一步瓶颈是「看得够快」——全帧率流式理解让模型从「看截图」进化到「看视频」，codec-native 路线可能是压缩感知延迟的关键。</div>
+    <div class="tags"><span class="tag">多模态</span><span class="tag">流式视觉</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.32186 · cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.32186">ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM</a></div>
+    <div class="summary">混合式语言模型（线性递归 + softmax 注意力）为限制长上下文 KV 缓存而生，但驱逐历史状态会破坏 attention sink，导致性能塌陷。ReSink 分析了保留递归状态时 attention sink 失效的机制并给出修复方案。</div>
+    <div class="take">解读：线性注意力/混合架构是长上下文推理降本的最热路线之一，而 attention sink 被「误伤」是工程化中的真实暗坑——这类机理研究往往比新架构本身更影响落地节奏。</div>
+    <div class="tags"><span class="tag">高效推理</span><span class="tag">长上下文</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.40502 · cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.40502">The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</a></div>
+    <div class="summary">长上下文推理被 KV 缓存卡脖子：Qwen3-4B 上 bf16 存一个 token 的 KV 要 147 KB，24 GB 显存装不下长文。本文让多层直接共享一份跨层 KV 缓存，把单 token 存储压到 2 KB。</div>
+    <div class="take">解读：「跨层共享 KV」相当于认定不同层的注意力存在大量冗余，73 倍的压缩比若可泛化，将直接改写边缘端跑长上下文模型的成本模型。</div>
+    <div class="tags"><span class="tag">KV Cache</span><span class="tag">推理优化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41057 · cs.LG</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41057">Nesterov Policy Optimization</a></div>
+    <div class="summary">针对 LLM 强化学习中带可验证奖励（RLVR）的现实离策略训练场景，将优化领域的 Nesterov 加速思想引入策略优化，缓解 off-policy 更新带来的不稳定性。</div>
+    <div class="take">解读：RLVR 后训练正在从「同步 on-policy」走向异步离策略生产管线，优化算法的稳定性成为新瓶颈——经典凸优化思想回流 RL，是近期一条清晰的脉络。</div>
+    <div class="tags"><span class="tag">RLVR</span><span class="tag">后训练</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>Agent 与工具</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.35524 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.35524">Omni-Agent: Harnessing Agents for Any Modality</a></div>
+    <div class="summary">人类与仪器产生的数据远不止文本、图像、音频、视频：医学体数据、生理与地震信号、雷达、3D 扫描……Omni-Agent 把 agent harness 泛化到任意模态的数据处理任务上。</div>
+    <div class="take">解读：「Agent 不在乎输入是什么模态」这个命题一旦成立，科学仪器数据、工业传感器数据都能直接接入智能体管线——垂直行业 Agent 的基础设施拼图又少了一块。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">多模态</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.31967 · cs.AI</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.31967">Organizational AGI: From Autonomous Agents to Self-Evolving Organizations</a></div>
+    <div class="summary">论文的核心类比：人类文明的重大突破不来自孤立个体，而来自角色清晰、可以长期存续的组织。据此提出 Organizational AGI——从自主智能体走向自我进化的组织化智能。</div>
+    <div class="take">解读：从 single agent 到 multi-agent 再到「组织」，智能体的形态叙事在两年内走完三级跳；与其纠结是不是 AGI，不如观察「组织架构设计」会不会成为新的 prompt engineering。</div>
+    <div class="tags"><span class="tag">Multi-Agent</span><span class="tag">AGI</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41406 · cs.CL</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41406">Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss</a></div>
+    <div class="summary">编码智能体会检索历史问题记录作为记忆，但不合适的记录反而会让智能体搞砸它本可以独立完成的任务。本文给出带净损失上界的记忆存储方案，让记忆注入的期望收益可控。</div>
+    <div class="take">解读：「记忆有毒」是 coding agent 上生产环境的真实痛点——不加筛选的长期记忆会污染决策，给记忆系统加「净损失预算」是务实且可落地的思路。</div>
+    <div class="tags"><span class="tag">Coding Agent</span><span class="tag">记忆系统</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>机器人学习前沿</div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41454 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41454">WAM Beats VLA on Most Tasks in a Controlled Comparison</a></div>
+    <div class="summary">以往 VLA（视觉-语言-动作）与 WAM（世界动作模型）的对比总是混杂着骨干网络、动作专家与训练数据的差异。本文在受控条件下系统比较，结果 WAM 在多数任务上胜出。</div>
+    <div class="take">解读：这与今日大晓「双脑架构」的产业动态互为印证——显式的世界/物理预测模块正在对端到端 VLA 形成挑战，「先想象、后执行」的路线声量渐强。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">世界模型</span><span class="tag hot">对照实验</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.40964 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.40964">MoRA-World: A World Robots Can Practice In</a></div>
+    <div class="summary">机器人学习依赖环境来采集数据、训练策略与评估表现，真机成本高、场景重置慢。MoRA-World 构建供机器人「练习」的世界模型环境，解决规模化训练的环境瓶颈。</div>
+    <div class="take">解读：真机数据贵是具身智能的第一性约束，「可练习的世界」+「从仿真到真机」的闭环成熟度，基本决定了各家具身团队的成本曲线斜率。</div>
+    <div class="tags"><span class="tag">世界模型</span><span class="tag">仿真训练</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.39768 · cs.RO</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.39768">MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</a></div>
+    <div class="summary">人形动作追踪框架：单张消费级 GPU 训练 15 分钟，即在仿真中零失败跟踪全部 129,514 条 BONES-SEED 动作片段；而此前覆盖最全的 SuperMimic 需要 19.6 GPU 小时。</div>
+    <div class="take">解读：70 倍以上的训练效率提升来自世界模型课程学习——动作数据「消化效率」的快速下降，意味着人形机器人技能库扩容的瓶颈正从训练算力转向数据质量本身。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">运动追踪</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">💻</span>开源与工具</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 单日 +1,962 ★（累计 171k）</div>
+    <div class="title"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a></div>
+    <div class="summary">一个为跨平台专业 UI/UX 构建提供设计智能的 AI Skill，单日近 2000 星冲上趋势榜前列。</div>
+    <div class="take">解读：「设计 Skill」成为 Agent 生态的新爆款品类——模型能力趋同后，高质量的领域工作流封装（skill/prompt 包）正在取代模型本身成为分发单位。</div>
+    <div class="tags"><span class="tag">Skill</span><span class="tag">设计</span><span class="tag hot">Trending</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 单日 +469 ★（累计 61k）</div>
+    <div class="title"><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></div>
+    <div class="summary">阿里巴巴开源的代码评审工具：确定性流水线 + 混合架构，主打安全、快速、高效，经过阿里内部大规模场景实战检验。Go 语言实现。</div>
+    <div class="take">解读：大厂把内部 code review 基建开源，说明 AI 代码评审已从「助手插件」进化为需要确定性管线的工程系统——幻觉控制与可审计性是核心卖点。</div>
+    <div class="tags"><span class="tag">代码评审</span><span class="tag">阿里巴巴</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 单日 +1,281 ★（累计 112k）</div>
+    <div class="title"><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></div>
+    <div class="summary">Theo 团队出品的 Claude Code / Codex 远程控制台：从任何电脑或手机控制你的编码 Agent。TypeScript 实现。</div>
+    <div class="tags"><span class="tag">Claude Code</span><span class="tag">远程控制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 单日 +294 ★（累计 10k）</div>
+    <div class="title"><a href="https://github.com/pydantic/monty">pydantic/monty</a></div>
+    <div class="summary">Pydantic 团队用 Rust 编写的安全 Python 沙箱，专门用于执行 AI 生成的代码。</div>
+    <div class="take">解读：「让 LLM 写码」与「敢让 LLM 的码跑起来」之间隔着一层沙箱——monty 切中的是 Agent 自动执行代码这一最危险也最刚需的环节，Rust 实现的内存安全是正确卖点。</div>
+    <div class="tags"><span class="tag">沙箱</span><span class="tag">Rust</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · 单日 +950 ★（累计 18k）</div>
+    <div class="title"><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a></div>
+    <div class="summary">「你自己的 AI 新闻雷达」：生成中英文每日简报的个人化资讯聚合工具，Python 实现。</div>
+    <div class="tags"><span class="tag">资讯聚合</span><span class="tag">自动化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Awesome 列表动态 · 本周更新</div>
+    <div class="title">awesome-generative-ai 新增 Orca；awesome-ai-agents 更新 AutoGPT 条目</div>
+    <div class="summary">从 sindresorhus/awesome 元索引出发的巡检：steven2358/awesome-generative-ai 于 12 月 19 日收录生成式 AI 项目 Orca；e2b-dev/awesome-ai-agents 本周更新了 AutoGPT 平台条目（许可证状态转为 source-available）。</div>
+    <div class="take">解读：老牌 Agent 项目 AutoGPT 的许可证调整被主流 awesome 列表同步标注，是观察 Agent 开源生态商业化转向的一个小而准的窗口。</div>
+    <div class="tags"><span class="tag">Awesome 列表</span><span class="tag">生态观察</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天的 AI 日报有一个罕见的现象级信号：HuggingFace 热榜前三被同一个主题承包——递归自我改进（RSI）。三年前「AI 自我进化」还是科幻叙事，如今同一天出现了基准（RSIBench）、平台（Multivac-RSI）和规模化方法（RSI-Galaxy），说明「智能体能否改进自己的框架」已经从哲学讨论变成可测量、可复现的工程问题。研究侧的第二条暗线是世界模型的「反攻」：WAM 在受控实验中压过 VLA、MoRA-World 给机器人造练习场、灵心巧手用视频生成模型「想象」灵巧手动作——而产业侧大晓机器人的「双脑架构」几乎是同一思路的产品化表达。具身智能这边，智元 101 台机器人进长隆每日巡游，是第一次在 C 端客流场景实现百台级常态化运营。年末的 AI 圈没有淡季，只有换挡：从卷模型参数，到卷自我进化与世界想象力。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-26 · Generated by Hermes Agent</p>
+</div>
+
+</div>
+</body>
+</html>

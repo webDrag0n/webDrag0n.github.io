@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-25T17:04:32.207903+00:00",
+  "generated_at": "2026-12-26T00:11:37.922212+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 141,
+      "count": 142,
       "items": [
+        {
+          "date": "2026-12-26",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261226.html",
+          "overview": "今日学术圈最醒目的信号是「递归自我改进」（RSI）集中爆发——HuggingFace 日报前三名全部围绕 AI 智能体自我进化，arXiv 同日出现三篇 RSI 框架与基准论文。具身智能继续向商业化深水区推进：智元机器人与珠海长隆启动每日 101 台规模的常态化巡游，大晓机器人发布「通用模型 + 物理大脑」双脑架构新品。开源社区方面，Agent 工具链持续平民化，UI/UX 设计 Skill 与移动端 Agent 遥控器单日增星破千。岁末的 AI 圈没有停下来的意思。",
+          "digest": "今天的 AI 日报有一个罕见的现象级信号：HuggingFace 热榜前三被同一个主题承包——递归自我改进（RSI）。三年前「AI 自我进化」还是科幻叙事，如今同一天出现了基准（RSIBench）、平台（Multivac-RSI）和规模化方法（RSI-Galaxy），说明「智能体能否改进自己的框架」已经从哲学讨论变成可测量、可复现的工程问题。研究侧的第二条暗线是世界模型的「反攻」：WAM 在受控实验中压过 VLA、MoRA-World 给机器人造练习场、灵心巧手用视频生成模型「想象」灵巧手动作——而产业侧大晓机器人的「双脑架构」几乎是同一思路的产品化表达。具身智能这边，智元 101 台机器人进长隆每日巡游，是第一次在 C 端客流场景实现百台级常态化运营。年末的 AI 圈没有淡季，只有换挡：从卷模型参数，到卷自我进化与世界想象力。"
+        },
         {
           "date": "2026-12-25",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261225.html",
