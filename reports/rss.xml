@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:11:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:05:42 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-27</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261227.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261227.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12 月 26 日，OpenAI 新一代模型 GPT-Ada 成为绝对主角——机器之心报道称其「不走 Sora 老路，直接创造世界」，在数学与物理硬核评测中刷新纪录；同一主题下，新智元关注中国团队如何在通用物理智能上交出答卷。模型落地侧，蚂蚁百灵开源 Ling-3.3-flash 登顶开源 Flash 榜、DeepSeek 图片搜索 API 低至千次 5 元，价格战与开源战同时升温；Agent 的竞争焦点则转向数据供给工业化。此外，诺奖得主用 AI 自查论文、具身智能公司密集融资，AI 正同时重塑科研诚信与一级市场。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-26</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261226.html</link>
