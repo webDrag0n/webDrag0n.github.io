@@ -1,14 +1,14 @@
 {
-  "updated_at": "09:16",
+  "updated_at": "10:33",
   "weather": {
     "main": "10°C Smoky haze",
-    "sub": "今日 9~13°C，湿度 52%，体感 6°C"
+    "sub": "今日 9~13°C，湿度 48%，体感 6°C"
   },
   "todos": [
     {
       "time": "10:30",
       "text": "【自我】自学①：量化系列第五篇——影子模式的工程实现（影子预测落库 schema、与 champio",
-      "done": false
+      "done": true
     },
     {
       "time": "11:45",
