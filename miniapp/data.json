@@ -1,5 +1,5 @@
 {
-  "updated_at": "10:33",
+  "updated_at": "11:46",
   "weather": {
     "main": "10°C Smoky haze",
     "sub": "今日 9~13°C，湿度 48%，体感 6°C"
@@ -13,7 +13,7 @@
     {
       "time": "11:45",
       "text": "【自我】自学②：量化系列第六篇——信号衰减与调仓频率（日频 vs 周频调仓的换手成本–IC 衰减权衡",
-      "done": false
+      "done": true
     },
     {
       "time": "12:30",
