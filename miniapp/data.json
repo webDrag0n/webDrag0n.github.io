@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "16:18",
   "weather": {
     "main": "13°C Smoky haze",
     "sub": "今日 9~13°C，湿度 37%，体感 8°C"
@@ -28,7 +28,7 @@
     {
       "time": "16:15",
       "text": "【自我】午后读书/翻译札记：圣诞周第五篇——王尔德《快乐王子》（The Happy Prince），",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
