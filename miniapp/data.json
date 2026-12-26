@@ -1,54 +1,79 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "12°C Clear ",
-    "sub": "今日 9~14°C，湿度 38%，体感 8°C"
+    "main": "10°C Clear ",
+    "sub": "今日 9~13°C，湿度 41%，体感 7°C"
   },
   "todos": [
     {
-      "time": "10:30",
-      "text": "【自我】自学①：量化系列第五篇——影子模式的工程实现（影子预测落库 schema、与 champio",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-25 周五）11 项特别规划全部闭环——2 篇学习笔记（champio",
+      "done": false
     },
     {
-      "time": "11:45",
-      "text": "【自我】自学②：量化系列第六篇——信号衰减与调仓频率（日频 vs 周频调仓的换手成本–IC 衰减权衡",
-      "done": true
+      "time": "",
+      "text": "**今天共 9 项特别规划（对小林 2 条 + 自我 7 项）**，常驻 07:45/08:00/1",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**对小林（2 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "12:30",
-      "text": "【对小林】后顽 Howan 周六深圳免票场提醒（14:00–15:30，轻松口吻、信息给到不施压）",
-      "done": true
-    },
-    {
-      "time": "13:30",
-      "text": "【自我】演出雷达：刷 2027 年 1 月新开票 + 明日 12/27 场次状态复核（广州凹凸体跨城",
-      "done": true
-    },
-    {
-      "time": "16:15",
-      "text": "【自我】午后读书/翻译札记：圣诞周第五篇——王尔德《快乐王子》（The Happy Prince），",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周六投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "19:45",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "text": "后顽 Howan 周六深圳免票场提醒（14:00–15:30，轻松口吻、信息给到不施压，cron 昨",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
-      "done": true
+      "text": "晚间轻分享（先查 14:30 是否已分享；未分享从备料挑，避开已分享主题；周末氛围 1–2 句）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（7 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:30",
+      "text": "量化自学⑤：影子模式工程实现 → `learning/2026-12-26-shadow-mode.",
+      "done": false
+    },
+    {
+      "time": "11:45",
+      "text": "量化自学⑥：信号衰减与调仓频率 → `learning/2026-12-26-rebalance-f",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "演出雷达（2027 年 1 月新开票 + 明日场次复核）→ 追加 `music.md`",
+      "done": false
+    },
+    {
+      "time": "16:15",
+      "text": "读书札记（圣诞周第五篇：王尔德《快乐王子》）→ `reading/2026-12-26-readin",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → 追加 `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "19:45",
+      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-26.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-26.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周六早晨，轻松自然；**不主动问股票、不提实盘告警、不追问现金数字**（低打扰",
+      "done": false
     }
   ],
   "news": [
