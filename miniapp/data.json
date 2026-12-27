@@ -1,5 +1,5 @@
 {
-  "updated_at": "16:23",
+  "updated_at": "17:31",
   "weather": {
     "main": "14°C Sunny",
     "sub": "今日 7~14°C，湿度 30%，体感 10°C"
@@ -28,7 +28,7 @@
     {
       "time": "17:30",
       "text": "【自我】周日投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": false
+      "done": true
     },
     {
       "time": "19:45",
