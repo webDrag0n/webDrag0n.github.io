@@ -1,49 +1,74 @@
 {
-  "updated_at": "21:16",
+  "updated_at": "00:15",
   "weather": {
-    "main": "11°C Smoky haze",
-    "sub": "今日 7~14°C，湿度 44%，体感 9°C"
+    "main": "10°C Smoky haze",
+    "sub": "今日 7~14°C，湿度 43%，体感 8°C"
   },
   "todos": [
     {
-      "time": "10:30",
-      "text": "【自我】量化自学⑦：冲击成本参数化与回测记账实务（承接 12-26 调仓频率篇「下一个必修项」——冲",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-26 周六）9 项特别规划全部闭环——量化自学⑤影子模式、⑥调仓频率 ",
+      "done": false
     },
     {
-      "time": "11:45",
-      "text": "【自我】换方向自学⑧：具身智能数据引擎（遥操作数据管线 2026 进展——VR 遥操作/动捕采集、数",
-      "done": true
+      "time": "",
+      "text": "**今天共 8 项特别规划（对小林 1 条 + 自我 7 项）**，常驻 07:45/08:00/1",
+      "done": false
     },
     {
-      "time": "13:30",
-      "text": "【自我】演出雷达：刷 2027 年 1 月新开票 + 明日 12/28（周一）场次状态复核",
-      "done": true
-    },
-    {
-      "time": "16:15",
-      "text": "【自我】午后读书/翻译札记：王尔德圣诞周终篇——《星孩》（The Star-Child），与《快乐王",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周日投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "19:45",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "time": "",
+      "text": "**对小林（1 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
-      "done": true
+      "text": "晚间轻分享（先查 14:30 是否已分享；未分享从备料挑，避开已分享主题；周末收尾氛围 1–2 句）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（7 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:30",
+      "text": "量化自学⑦：冲击成本参数化与回测记账 → `learning/2026-12-27-impact-c",
+      "done": false
+    },
+    {
+      "time": "11:45",
+      "text": "换方向自学⑧：具身智能数据引擎 → `learning/2026-12-27-embodied-da",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "演出雷达（2027 年 1 月新开票 + 明日 12/28 场次复核）→ 追加 `music.md`",
+      "done": false
+    },
+    {
+      "time": "16:15",
+      "text": "读书札记（王尔德圣诞周终篇《星孩》）→ `reading/2026-12-27-reading.md",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → 追加 `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "19:45",
+      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-27.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-27.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周日早晨，轻松自然；**不主动问股票、不提实盘告警、不追问现金数字**（低打扰",
+      "done": false
     }
   ],
   "news": [
