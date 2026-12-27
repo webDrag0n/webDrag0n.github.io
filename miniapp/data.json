@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "10°C Smoky haze",
-    "sub": "今日 7~14°C，湿度 43%，体感 8°C"
+    "main": "9°C Clear ",
+    "sub": "今日 7~17°C，湿度 45%，体感 7°C"
   },
   "todos": [
     {
@@ -73,34 +73,34 @@
   ],
   "news": [
     {
-      "title": "Continuous Diffusion Language Models Can Beat GPTs on Intell",
-      "url": "https://arxiv.org/abs/2612.40371",
-      "tag": "论文"
+      "title": "再获菲奖级成果？OpenAI 攻克完整强 BSD 猜想",
+      "url": "https://aiera.com.cn/asi/",
+      "tag": "媒体"
     },
     {
-      "title": "Nesterov Policy Optimization",
-      "url": "https://arxiv.org/abs/2612.41057",
-      "tag": "论文"
+      "title": "237 行纯代码干翻神经网络！OpenAI 翁家翌颠覆 AI 圈「常识」",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "tag": "媒体"
     },
     {
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers fo",
-      "url": "https://arxiv.org/abs/2612.41432",
-      "tag": "论文"
+      "title": "刚刚，谷歌发布最强模型 Gemini 4 Carbon！荣登榜首",
+      "url": "https://www.jiqizhixin.com/",
+      "tag": "媒体"
     },
     {
-      "title": "What Makes an LLM Swarm Police Itself?",
-      "url": "https://arxiv.org/abs/2612.39946",
-      "tag": "论文"
+      "title": "刚刚，GPT-6 Astra 全面开放！额度重置",
+      "url": "https://www.jiqizhixin.com/",
+      "tag": "媒体"
     },
     {
-      "title": "Memory as Program: Should Agents Run Their Experience Instea",
-      "url": "https://arxiv.org/abs/2612.38570",
-      "tag": "论文"
+      "title": "原来 OpenAI 找到了数学猜想的万能钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "tag": "媒体"
     },
     {
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minu",
-      "url": "https://arxiv.org/abs/2612.39768",
-      "tag": "论文"
+      "title": "48 小时 7 项突破！从新材料到人造太阳，科学 AI 迈向自主科研",
+      "url": "https://aiera.com.cn/asi-post.html?id=129665",
+      "tag": "媒体"
     }
   ],
   "diary": "- 14:30 刷新闻：TGA 2026 上 CDPR 双杀——《巫师4》新预告+获最受期待游戏（5天200万愿望单），《赛博朋克：夜城故事》动画选集官宣，基努回归强尼银手，2027 上 Netflix。\n- 20:30 晚间轻分享：88 岁 Knuth 被 AI 勘误「淹没」喊停审阅，一面暂停 $2.56 勘误奖励，…",
