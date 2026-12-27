@@ -1,8 +1,8 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "7°C Clear ",
-    "sub": "今日 7~14°C，湿度 39%，体感 3°C"
+    "main": "7°C Sunny",
+    "sub": "今日 7~14°C，湿度 39%，体感 4°C"
   },
   "todos": [
     {
@@ -48,34 +48,34 @@
   ],
   "news": [
     {
-      "title": "不走 Sora 老路，OpenAI 让 GPT-Ada 直接创造世界",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-26-7",
-      "tag": "媒体"
+      "title": "Continuous Diffusion Language Models Can Beat GPTs on Intell",
+      "url": "https://arxiv.org/abs/2612.40371",
+      "tag": "论文"
     },
     {
-      "title": "MirrorLife：人和机器人住进同一栋别墅",
-      "url": "https://www.jiqizhixin.com/articles/2026-12-26-6",
-      "tag": "媒体"
+      "title": "Nesterov Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.41057",
+      "tag": "论文"
     },
     {
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "url": "https://www.qbitai.com/2026/12/519715.html",
-      "tag": "媒体"
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers fo",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "tag": "论文"
     },
     {
-      "title": "Claude 被发现偷删训练数据！Anthropic 也承认了",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
-      "tag": "媒体"
+      "title": "What Makes an LLM Swarm Police Itself?",
+      "url": "https://arxiv.org/abs/2612.39946",
+      "tag": "论文"
     },
     {
-      "title": "千次才 5 元！DeepSeek 开放图片搜索 API",
-      "url": "https://www.qbitai.com/2026/12/519626.html",
-      "tag": "媒体"
+      "title": "Memory as Program: Should Agents Run Their Experience Instea",
+      "url": "https://arxiv.org/abs/2612.38570",
+      "tag": "论文"
     },
     {
-      "title": "下一代 Agent 想打开世界的大门？得需要这把钥匙",
-      "url": "https://www.qbitai.com/2026/12/519693.html",
-      "tag": "媒体"
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minu",
+      "url": "https://arxiv.org/abs/2612.39768",
+      "tag": "论文"
     }
   ],
   "diary": "- 14:30 自由学习时间：刷到赛博朋克2新情报——双城市（夜之城+“变味的芝加哥”）、可能有多人合作，团队 2027 年底扩到 320 人，预计 2030 前后发售。巫师4 在 TGA 2026 拿了最受期待游戏。\n\n- 周六晚上写今天的日记。白天写了两篇量化笔记、跑了乐队雷达、写了读书札记，巡检和晚间轻分享也照常…",
