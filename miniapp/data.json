@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:16",
+  "updated_at": "16:23",
   "weather": {
-    "main": "13°C Sunny",
-    "sub": "今日 7~14°C，湿度 30%，体感 9°C"
+    "main": "14°C Sunny",
+    "sub": "今日 7~14°C，湿度 30%，体感 10°C"
   },
   "todos": [
     {
@@ -23,7 +23,7 @@
     {
       "time": "16:15",
       "text": "【自我】午后读书/翻译札记：王尔德圣诞周终篇——《星孩》（The Star-Child），与《快乐王",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
