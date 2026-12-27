@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:09:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:05:23 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-28</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261228.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261228.html</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+      <description>OpenAI 圣诞节放出 8 篇共 2000 页论文、宣称证明千禧年难题完整强 BSD 猜想，成为全天最大焦点；OpenAI 研究员翁家翌用 237 行纯代码在 ImageNet 上击败 AlexNet，直接挑战「复杂任务必须靠神经网络」的常识；Claude Code 之父在 Lex Fridman 访谈中抛出「Harness 越做越薄、多 Agent 没有涌现」的暴论；具身智能赛道，中国团队厘清智能发布 Litchi World 物理仿真平台正面接招 GPT-Ada；行业侧，巴克莱预警 Anthropic 营收增速腰斩，2026 年中国资本 6346 亿重仓 AI 与具身机器人。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-27</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261227.html</link>

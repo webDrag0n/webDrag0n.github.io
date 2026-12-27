@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-27T00:09:45.908043+00:00",
+  "generated_at": "2026-12-27T17:05:23.190302+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -868,8 +868,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 138,
+      "count": 139,
       "items": [
+        {
+          "date": "2026-12-28",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261228.html",
+          "overview": "OpenAI 圣诞节放出 8 篇共 2000 页论文、宣称证明千禧年难题完整强 BSD 猜想，成为全天最大焦点；OpenAI 研究员翁家翌用 237 行纯代码在 ImageNet 上击败 AlexNet，直接挑战「复杂任务必须靠神经网络」的常识；Claude Code 之父在 Lex Fridman 访谈中抛出「Harness 越做越薄、多 Agent 没有涌现」的暴论；具身智能赛道，中国团队厘清智能发布 Litchi World 物理仿真平台正面接招 GPT-Ada；行业侧，巴克莱预警 Anthropic 营收增速腰斩，2026 年中国资本 6346 亿重仓 AI 与具身机器人。",
+          "digest": "12 月 27 日的 AI 圈像一个被拧到最大档的离心机。OpenAI 圣诞节甩出 2000 页手稿、宣称攻下强 BSD 猜想，把「AI 做数学」从惊喜推向「每周一个千禧难题」的魔幻节奏；翁家翌用 237 行纯代码击败 AlexNet，又在另一头挑战神经网络的不可替代性。喧嚣之下有两条冷静的暗线：一是 Claude Code 之父坦言 80% 的魔法来自基模而非 Harness，多 Agent 堆不出涌现——工程护城河正在塌缩为模型护城河；二是巴克莱对 Anthropic 增速腰斩的预警与 6346 亿中国资本的流向图，共同指向同一个问题：2027 年，AI 必须开始「结账」了。对从业者而言，比追新闻更重要的，是把自己的工作流建成可复用、可验证、能止损的系统——未来来得越快，品味和判断力越值钱。"
+        },
         {
           "date": "2026-12-27",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261227.html",
