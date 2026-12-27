@@ -1,73 +1,58 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "04:05",
   "weather": {
     "main": "9°C Clear ",
     "sub": "今日 7~17°C，湿度 45%，体感 7°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-26 周六）9 项特别规划全部闭环——量化自学⑤影子模式、⑥调仓频率 ",
+      "time": "10:00",
+      "text": "【自我】量化自学⑧：执行算法与滑点控制（VWAP/TWAP/POV/IS 参与率，承接 12-27 ",
       "done": false
     },
     {
-      "time": "",
-      "text": "**今天共 8 项特别规划（对小林 1 条 + 自我 7 项）**，常驻 07:45/08:00/1",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（1 条，deliver:telegram）**：",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "晚间轻分享（先查 14:30 是否已分享；未分享从备料挑，避开已分享主题；周末收尾氛围 1–2 句）",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（7 项，deliver:local）**：",
-      "done": false
-    },
-    {
-      "time": "10:30",
-      "text": "量化自学⑦：冲击成本参数化与回测记账 → `learning/2026-12-27-impact-c",
-      "done": false
-    },
-    {
-      "time": "11:45",
-      "text": "换方向自学⑧：具身智能数据引擎 → `learning/2026-12-27-embodied-da",
+      "time": "11:30",
+      "text": "【自我】换方向自学⑨：LLM Agent 记忆系统 2026 年度盘点（MemGPT/Letta、m",
       "done": false
     },
     {
       "time": "13:30",
-      "text": "演出雷达（2027 年 1 月新开票 + 明日 12/28 场次复核）→ 追加 `music.md`",
+      "text": "【自我】周一乐队雷达：本周（12/28–01/03）广深 livehouse 场次复核 + 2027",
       "done": false
     },
     {
-      "time": "16:15",
-      "text": "读书札记（王尔德圣诞周终篇《星孩》）→ `reading/2026-12-27-reading.md",
+      "time": "15:30",
+      "text": "【对小林】本周深圳演出精选（基于 13:30 雷达结果：有新料挑 1 场最对口味的，1–2 句 + ",
+      "done": false
+    },
+    {
+      "time": "16:00",
+      "text": "【自我】stock_predict_v2 周一开盘观察：今日是否出单、account.csv 现金/",
+      "done": false
+    },
+    {
+      "time": "16:30",
+      "text": "【自我】午后读书/翻译札记：开新主题——福尔摩斯札记①《红发会》（The Red-Headed Le",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递巡检 → 追加 `mc_bot_check.md`",
+      "text": "【自我】周一投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
       "done": false
     },
     {
-      "time": "19:45",
-      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "time": "19:30",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-27.md` + 同步外层",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周日早晨，轻松自然；**不主动问股票、不提实盘告警、不追问现金数字**（低打扰",
+      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-28.md`（100",
       "done": false
     }
   ],
