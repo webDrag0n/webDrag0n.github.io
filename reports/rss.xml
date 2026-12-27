@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:05:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:09:45 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-27</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261227.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261227.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <description>圣诞节后的工作日，AI 领域热点集中在三条线：一是连续扩散语言模型在智能任务上首次正面击败自回归 GPT，基础模型架构之争再起波澜；二是具身智能密集落地——智元 101 台机器人进驻珠海长隆每日巡游、苏度科技估值冲至 35 亿美元、自变量开源具身 agent 框架，赛道从 demo 全面转向工程化与商业化；三是 agent 工程基础设施持续升温，agent 记忆、群体自净、评测观测平台成为学术与开源社区共同焦点。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-27</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261227.html</link>

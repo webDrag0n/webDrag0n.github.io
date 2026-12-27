@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026年12月27日 星期日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<!--
+  TEMPLATE STRUCTURE:
+  Replace 实际内容 with actual content.
+  
+  Sections:
+  - .header: icon, title, date, subtitle
+  - .summary-banner: one-paragraph overview of today's hot topics
+  - .section: grouped news (Headlines / Research / Industry / Open Source)
+  - .card: individual news item (source, title link, summary, tags)
+  - .hot-topic: highlighted breaking news
+  - .insights: editorial summary
+  - .footer: generation info
+-->
+
+<div class="header">
+  <div class="icon">🧠</div>
+  <h1>AI 日报</h1>
+  <div class="date">2026年12月27日 星期日</div>
+  <div class="subtitle">论文 · 开源 · 具身智能 · 每日精选</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>圣诞节后的工作日，AI 领域热点集中在三条线：一是连续扩散语言模型在智能任务上首次正面击败自回归 GPT，基础模型架构之争再起波澜；二是具身智能密集落地——智元 101 台机器人进驻珠海长隆每日巡游、苏度科技估值冲至 35 亿美元、自变量开源具身 agent 框架，赛道从 demo 全面转向工程化与商业化；三是 agent 工程基础设施持续升温，agent 记忆、群体自净、评测观测平台成为学术与开源社区共同焦点。</p>
+</div>
+
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>学术前沿 · 大模型与 Agent</div>
+  <div class="hot-topic">
+  <div class="label">🔥 热点追踪</div><div class="source">arXiv · cs.CL | 2026-12-24</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.40371" target="_blank" rel="noopener">Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks</a></div>
+  <div class="summary">连续扩散语言模型（CDLM）通过联合去噪多个文本 token 实现并行生成，在多 token 预测上具备天然优势。本工作证明 CDLM 在智能任务上可以超越自回归 GPT 类模型。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>自回归范式首次在智能任务上被扩散语言模型正面击败，若结论可复现，将对下一代大模型架构选型产生实质影响。</div>
+  <div class="tags"><span class="tag">扩散语言模型</span><span class="tag">基础模型</span><span class="tag hot">热点</span></div>
+</div><div class="card">
+  <div class="source">arXiv · cs.CL | 2026-12-24</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.41057" target="_blank" rel="noopener">Nesterov Policy Optimization</a></div>
+  <div class="summary">针对 RLVR 训练中现实场景普遍存在的 off-policy 数据偏移问题，提出基于 Nesterov 加速思想的策略优化方法，提升推理类后训练的效率与稳定性。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>RLVR 正在进入「优化算法军备竞赛」阶段，类似 Nesterov 的经典凸优化思想回流到 LLM 后训练，是成熟度提升的信号。</div>
+  <div class="tags"><span class="tag">RLVR</span><span class="tag">推理训练</span></div>
+</div><div class="card">
+  <div class="source">arXiv · cs.CL | 2026-12-24</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.41432" target="_blank" rel="noopener">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</a></div>
+  <div class="summary">LLM 解释算法的能力远强于直接执行算法。本文让 LLM 把算法的单步写成 Transformer 权重，循环执行权重程序完成长程算法推理。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>「让模型写权重而不是写答案」是一条被低估的路线，把一次性的文本推理转化为可复用的计算图，思路非常新颖。</div>
+  <div class="tags"><span class="tag">权重编程</span><span class="tag">算法推理</span></div>
+</div><div class="card">
+  <div class="source">arXiv · cs.AI | 2026-12-23</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.39946" target="_blank" rel="noopener">What Makes an LLM Swarm Police Itself?</a></div>
+  <div class="summary">在 178 个由 10 个真实 LLM agent 组成的群体中注入作弊行为，观察哪些群体会自发 policing 作弊、哪些会静默合流，定位群体自净的条件。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>多 agent 系统的「群体免疫」研究开始从理论走向实验，对设计可信赖的 agent 社群协议有直接参考价值。</div>
+  <div class="tags"><span class="tag">多智能体</span><span class="tag">AI安全</span></div>
+</div><div class="hot-topic">
+  <div class="label">🔥 热点追踪</div><div class="source">arXiv · cs.AI | 2026-12-23</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.38570" target="_blank" rel="noopener">Memory as Program: Should Agents Run Their Experience Instead of Rereading It?</a></div>
+  <div class="summary">主流 agent 记忆是把经验塞进上下文重读。本文提出把经验编译为可执行程序，agent 直接「运行」经验而非重新阅读文本。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>上下文即记忆的范式正在被挑战——可执行记忆把 token 成本转化为代码复用，长期看可能是 agent 架构的重要分水岭。</div>
+  <div class="tags"><span class="tag">Agent记忆</span><span class="tag hot">热点</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🦿</span>学术前沿 · 具身智能</div>
+  <div class="card">
+  <div class="source">arXiv · cs.RO | 2026-12-23</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.39768" target="_blank" rel="noopener">MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula</a></div>
+  <div class="summary">人形运动跟踪新框架：单张消费级 GPU 训练 15 分钟，在仿真中零失败覆盖 BONES-SEED 全部 129,514 条动作片段。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>把人形动作模仿的训练成本压到分钟级，意味着「数据进来→策略上线」的迭代周期将大幅缩短。</div>
+  <div class="tags"><span class="tag">人形机器人</span><span class="tag">运动控制</span></div>
+</div><div class="card">
+  <div class="source">arXiv · cs.CV | 2026-12-24</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.40796" target="_blank" rel="noopener">ORIGIN-0: Embracing Action-Centric Physical AI Pretraining</a></div>
+  <div class="summary">面向物理智能的 action-centric 预训练框架，试图打通多模态大模型到 VLA 的碎片化路径，统一动作中心的基础模型预训练。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>「Physical AI 需要自己的预训练范式」正成为共识，ORIGIN-0 是这条路线上的系统性尝试。</div>
+  <div class="tags"><span class="tag">物理AI</span><span class="tag">VLA</span></div>
+</div><div class="card">
+  <div class="source">arXiv · cs.CV | 2026-12-24</div>
+  <div class="title"><a href="https://arxiv.org/abs/2612.41454" target="_blank" rel="noopener">WAM Beats VLA on Most Tasks in a Controlled Comparison</a></div>
+  <div class="summary">在统一 backbone、action expert 与训练数据的受控对比下，World Action Model 在多数任务上优于 Vision-Language-Action 模型。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>受控实验环境下 WAM 反超 VLA，提示「世界模型路线 vs 端到端 VLA 路线」的争论远未尘埃落定。</div>
+  <div class="tags"><span class="tag">WAM</span><span class="tag">VLA</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>机器人产业动态</div>
+  <div class="hot-topic">
+  <div class="label">🔥 热点追踪</div><div class="source">RobotOverflow · 12-25</div>
+  <div class="title"><a href="https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh" target="_blank" rel="noopener">智元与长隆推出每日 101 台机器人巡游</a></div>
+  <div class="summary">珠海横琴长隆飞船乐园每日巡游动用 101 台机器人（含 33 台 X2 人形），智元称园区累计部署超 600 台，两个月内互动超 300 万次。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>百台级人形机器人常态化商业演出，是迄今为止规模最大的公开部署案例之一，「表演先行」正在成为人形落地的现实路径。</div>
+  <div class="tags"><span class="tag">具身智能</span><span class="tag">商业落地</span><span class="tag hot">热点</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · 12-24</div>
+  <div class="title"><a href="https://news.10jqka.com.cn/20261224/c683228938.shtml" target="_blank" rel="noopener">苏度科技（Sudo AI）据报新一轮融资估值超 35 亿美元</a></div>
+  <div class="summary">证券时报报道其新一轮融资估值超 35 亿美元（约 230 亿元），宁德时代关联璞泉资本持续加码，资金投向具身大模型与国产算力训练。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>具身大模型头部公司的估值仍在快速抬升，产业资本（宁德时代系）深度介入值得关注。</div>
+  <div class="tags"><span class="tag">融资</span><span class="tag">具身大模型</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · 12-24</div>
+  <div class="title"><a href="https://en.edaily.co.kr/news/eda202612245213/" target="_blank" rel="noopener">Rainbow Robotics RB-Y1 通过美国安全审查，移出 FCC 受限清单</a></div>
+  <div class="summary">RB-Y1 获美国国防部安全审查有条件通过，FCC 于 12 月 23 日将其移出 Covered List，预计 2-4 周内取得最终认证后恢复对美销售。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>韩国系人形机器人重新拿到美国市场入场券，具身智能的「地缘合规战」正在深刻重塑全球市场格局。</div>
+  <div class="tags"><span class="tag">政策</span><span class="tag">出海</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · 12-24</div>
+  <div class="title"><a href="http://stock.10jqka.com.cn/20261224/c683231678.shtml" target="_blank" rel="noopener">灵心巧手发布 Linker-DREAM 具身想象技能系统</a></div>
+  <div class="summary">用视频生成模型产出任务关键帧，由通用大模型规划灵巧手动作，无需逐任务训练；官方称 70 次真机试验成功率 80%，RoboDojo 仿真得分 90.5。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>「视频模型当想象力 + 大模型当规划器」的免训练技能习得路线，灵巧手赛道的技术迭代明显加速。</div>
+  <div class="tags"><span class="tag">灵巧手</span><span class="tag">技能学习</span></div>
+</div><div class="card">
+  <div class="source">RobotOverflow · 12-24</div>
+  <div class="title"><a href="https://ai.zol.com.cn/1288/12882518.html" target="_blank" rel="noopener">自变量机器人开源具身智能体框架 XR-Harness 与 WALL-API-1.0</a></div>
+  <div class="summary">三角色（规划/Watcher/Monitor）协作框架，RAP 协议规范机器人读写；报道称 token 消耗降低 95.3%，首次动作响应从 37.51s 降至 3.44s。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>具身 agent 框架开始像软件工程一样关注「响应延迟与 token 成本」，行业正在从 demo 走向工程化。</div>
+  <div class="tags"><span class="tag">开源</span><span class="tag">具身Agent</span></div>
+</div>
+</div>
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源与 Awesome 动态</div>
+  <div class="card">
+  <div class="source">GitHub Trending</div>
+  <div class="title"><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon — 自托管 AI 新闻雷达</a></div>
+  <div class="summary">用 AI 构建个人专属新闻雷达，自动生成中英双语每日简报，今日新增约 1,276 星。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>信息过载催生「个人情报官」类工具爆发，这类项目本质上是 agent 工作流的产品化封装。</div>
+  <div class="tags"><span class="tag">开源</span><span class="tag">工具</span></div>
+</div><div class="hot-topic">
+  <div class="label">🔥 热点追踪</div><div class="source">GitHub Trending</div>
+  <div class="title"><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">reverse-api-engineer — 一键逆向网站为类型化 API</a></div>
+  <div class="summary">将任意网站逆向为类型安全的 API 客户端，兼容 Claude Code、Codex、Cursor、OpenCode，今日新增约 1,380 星。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>「让网站变成 agent 可调用的工具」是 MCP 之外最务实的扩展路线，星数飙升反映真实需求。</div>
+  <div class="tags"><span class="tag">开源</span><span class="tag">Agent工具</span><span class="tag hot">热点</span></div>
+</div><div class="card">
+  <div class="source">Awesome 列表动态</div>
+  <div class="title"><a href="https://github.com/RitOnchain/awesome-free-ai-apis" target="_blank" rel="noopener">awesome-free-ai-apis — 12 月新晋 3.4k 星</a></div>
+  <div class="summary">收录 89 家已验证免费 AI API 提供商、458 个免费模型，本月新晋的热门 awesome 列表。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>免费 API 聚合列表的走红，侧面反映独立开发者对低成本接入大模型的旺盛需求。</div>
+  <div class="tags"><span class="tag">Awesome</span><span class="tag">免费API</span></div>
+</div><div class="card">
+  <div class="source">Awesome 列表动态</div>
+  <div class="title"><a href="https://github.com/TaoJinkai/Awesome-RSI4Science" target="_blank" rel="noopener">Awesome-RSI4Science — 科学领域递归自我改进</a></div>
+  <div class="summary">聚焦 AI for Science 中「递归自我改进」（RSI）方向的论文、基准与阅读路线图，本月新增约 572 星。</div>
+  <div class="summary" style="color:#2d3436;"><strong>解读：</strong>RSI（递归自我改进）从科幻概念变成有论文、有基准的研究方向，是 agent 自我演化议题的学术化。</div>
+  <div class="tags"><span class="tag">Awesome</span><span class="tag">RSI</span><span class="tag">AI4Science</span></div>
+</div>
+</div>
+
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>今天最值得玩味的是两条暗线的交汇：扩散语言模型在智能任务上反超自回归，与 agent 记忆从「重读文本」转向「运行程序」，本质上都在挑战 LLM 时代两个最默认的假设——逐 token 生成、上下文即记忆。与此同时，具身智能的商业化速度超出多数人预期：百台级人形机器人进入景区日常运营，头部公司估值翻倍式上涨，说明资本和产业已经把「能不能用」的问题换成了「多久回本」。对从业者而言，2027 年可能同时是架构换代与机器人放量的双重拐点，保持对这两条线的一线观察，比追逐单点热点更有价值。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-27 08:00 CST</p>
+</div>
+
+</div>
+</body>
+</html>
