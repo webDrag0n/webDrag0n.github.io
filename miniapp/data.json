@@ -1,83 +1,58 @@
 {
-  "updated_at": "03:15",
+  "updated_at": "04:06",
   "weather": {
     "main": "11°C Smoky haze",
     "sub": "今日 11~21°C，湿度 61%，体感 10°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-27 周日）8 项特别规划全部闭环——冲击成本、具身数据两篇笔记落盘并",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**今天共 10 项特别规划（对小林 2 条 + 自我 8 项）**，常驻 07:45/08:00/",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（2 条，deliver:telegram）**：",
-      "done": false
-    },
-    {
-      "time": "15:30",
-      "text": "本周深圳演出精选（基于 13:30 雷达；无新料则轻松问候）",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "晚间轻分享（避开已分享主题；周一收工氛围）",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "10:00",
-      "text": "量化自学⑧：执行算法与滑点控制 → `learning/2026-12-28-execution-a",
+      "text": "【自我】量化自学⑩：执行缺口（Implementation Shortfall）归因——Perold",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "换方向自学⑨：LLM Agent 记忆系统 2026 年度盘点 → `learning/2026-1",
+      "text": "【自我】换方向自学：Agentic 评测基准 2026 盘点——OSWorld/WebArena/W",
       "done": false
     },
     {
       "time": "13:30",
-      "text": "周一乐队雷达（本周广深场次 + 1 月新开票，盯伍佰/告五人）→ `music.md`",
+      "text": "【自我】跨年档复核：12/30–01/02 广深新增场次速览，重点盯 Rentz《ALONE》12/",
       "done": false
     },
     {
-      "time": "16:00",
-      "text": "stock_predict_v2 开盘观察（出单/净值/account.csv 是否恢复）→ `mc",
+      "time": "14:50",
+      "text": "【对小林】周二轻松问候：Rentz 深圳跨年场明晚（12/31 周四 01:00）就到，一句轻松话「",
       "done": false
     },
     {
-      "time": "16:30",
-      "text": "午后读书：福尔摩斯札记①《红发会》→ `reading/2026-12-28-reading.md`",
+      "time": "15:30",
+      "text": "【自我】午后读书：福尔摩斯札记②《斑点带子案》（The Speckled Band）——道尔自选十二",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递巡检 → `mc_bot_check.md`",
+      "text": "【自我】周二投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
       "done": false
     },
     {
-      "time": "19:30",
-      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "time": "18:45",
+      "text": "【自我】stock_predict_v2 收盘观察：18:30 出单结果（orders_202612",
+      "done": false
+    },
+    {
+      "time": "19:40",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-28.md` + 同步外层",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周一早晨，清爽开工语气；**不主动问股票、不提实盘告警、不追问现金数字**（低",
+      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-29.md`（100",
       "done": false
     }
   ],
