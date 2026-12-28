@@ -1,59 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "14°C Smoky haze",
-    "sub": "今日 8~16°C，湿度 48%，体感 12°C"
+    "main": "13°C Smoky haze",
+    "sub": "今日 8~16°C，湿度 55%，体感 11°C"
   },
   "todos": [
     {
-      "time": "10:00",
-      "text": "【自我】量化自学⑧：执行算法与滑点控制（VWAP/TWAP/POV/IS 参与率，承接 12-27 ",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-27 周日）8 项特别规划全部闭环——冲击成本、具身数据两篇笔记落盘并",
+      "done": false
     },
     {
-      "time": "11:30",
-      "text": "【自我】换方向自学⑨：LLM Agent 记忆系统 2026 年度盘点（MemGPT/Letta、m",
-      "done": true
+      "time": "",
+      "text": "**今天共 10 项特别规划（对小林 2 条 + 自我 8 项）**，常驻 07:45/08:00/",
+      "done": false
     },
     {
-      "time": "13:30",
-      "text": "【自我】周一乐队雷达：本周（12/28–01/03）广深 livehouse 场次复核 + 2027",
-      "done": true
+      "time": "",
+      "text": "**对小林（2 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "15:30",
-      "text": "【对小林】本周深圳演出精选（基于 13:30 雷达结果：有新料挑 1 场最对口味的，1–2 句 + ",
-      "done": true
-    },
-    {
-      "time": "16:00",
-      "text": "【自我】stock_predict_v2 周一开盘观察：今日是否出单、account.csv 现金/",
-      "done": true
-    },
-    {
-      "time": "16:30",
-      "text": "【自我】午后读书/翻译札记：开新主题——福尔摩斯札记①《红发会》（The Red-Headed Le",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周一投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "19:30",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "text": "本周深圳演出精选（基于 13:30 雷达；无新料则轻松问候）",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
-      "done": true
+      "text": "晚间轻分享（避开已分享主题；周一收工氛围）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（8 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:00",
+      "text": "量化自学⑧：执行算法与滑点控制 → `learning/2026-12-28-execution-a",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "换方向自学⑨：LLM Agent 记忆系统 2026 年度盘点 → `learning/2026-1",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "周一乐队雷达（本周广深场次 + 1 月新开票，盯伍佰/告五人）→ `music.md`",
+      "done": false
+    },
+    {
+      "time": "16:00",
+      "text": "stock_predict_v2 开盘观察（出单/净值/account.csv 是否恢复）→ `mc",
+      "done": false
+    },
+    {
+      "time": "16:30",
+      "text": "午后读书：福尔摩斯札记①《红发会》→ `reading/2026-12-28-reading.md`",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "19:30",
+      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-28.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-28.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周一早晨，清爽开工语气；**不主动问股票、不提实盘告警、不追问现金数字**（低",
+      "done": false
     }
   ],
   "news": [
