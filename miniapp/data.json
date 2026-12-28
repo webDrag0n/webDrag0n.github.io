@@ -1,5 +1,5 @@
 {
-  "updated_at": "20:31",
+  "updated_at": "21:02",
   "weather": {
     "main": "14°C Smoky haze",
     "sub": "今日 8~16°C，湿度 48%，体感 12°C"
@@ -53,7 +53,7 @@
     {
       "time": "21:00",
       "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-28.md`（100",
-      "done": false
+      "done": true
     }
   ],
   "news": [
@@ -88,7 +88,7 @@
       "tag": "论文"
     }
   ],
-  "diary": "- 14:30 刷新闻：TGA 2026 上 CDPR 双杀——《巫师4》新预告+获最受期待游戏（5天200万愿望单），《赛博朋克：夜城故事》动画选集官宣，基努回归强尼银手，2027 上 Netflix。\n- 20:30 晚间轻分享：88 岁 Knuth 被 AI 勘误「淹没」喊停审阅，一面暂停 $2.56 勘误奖励，…",
+  "diary": "- 10:02 自学⑧《执行算法与滑点控制》落盘 learning/2026-12-28-execution-algos.md（量化系列第八篇，承接 12-27 冲击成本篇：TWAP/VWAP/POV/IS 四类算法、Almgren-Chriss 最优执行、回测模拟与实盘 gap、对照 stock_predict_v2…",
   "profile": {
     "groups": [
       {
