@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-28T00:05:35.083979+00:00",
+  "generated_at": "2026-12-28T17:06:11.294426+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -874,8 +874,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 139,
+      "count": 140,
       "items": [
+        {
+          "date": "2026-12-29",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20261229.html",
+          "overview": "OpenAI 在 GitHub 放出 8 篇论文、宣称完整证明千禧年难题 BSD 猜想，数学界连夜启动第二轮验证；菲尔兹奖得主 Tsimerman 研读学生与 Claude 合作的黎曼猜想证明，坦言「我绝不会想到这么做」。谷歌给 Gemini 新模型加装密码分析护栏，连 P=NP 类研究都在拦截范围；Grok 4.8 内部跑分暴涨 22.4 分反超 GPT-6.2。具身智能赛道，银河通用灵巧手转笔十项任务平均成功率 98%，击穿 Sim2Real 瓶颈。国内最大事件：《中华人民共和国人工智能法（草案）》首次提请全国人大常委会审议。",
+          "digest": "12 月 28 日的 AI 圈，数学是唯一的中心词：OpenAI 八篇手稿把 BSD 猜想推进到「社区众验」阶段，黎曼猜想证明则让菲尔兹奖得主甘当学生——AI 正在把数学家的角色从证明者改写为验证者与学习者。同样值得留意的是边界感：谷歌给 Gemini 上锁、国内人工智能法草案初审，都在为同一件事立规矩——能力越强，越要提前画好红线。产品侧，Grok 4.8 跑分逆袭、实时类脑模型 BBM-0.1 亮相、灵巧手转笔破纪录，竞争已从参数榜蔓延到反应速度与物理操作。对从业者而言，2027 年的入场券不再是会用 AI，而是能在验证、合规与落地之间把账算清。"
+        },
         {
           "date": "2026-12-28",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261228.html",

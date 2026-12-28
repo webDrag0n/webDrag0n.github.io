@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:05:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:06:11 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-29</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261229.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261229.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <description>OpenAI 在 GitHub 放出 8 篇论文、宣称完整证明千禧年难题 BSD 猜想，数学界连夜启动第二轮验证；菲尔兹奖得主 Tsimerman 研读学生与 Claude 合作的黎曼猜想证明，坦言「我绝不会想到这么做」。谷歌给 Gemini 新模型加装密码分析护栏，连 P=NP 类研究都在拦截范围；Grok 4.8 内部跑分暴涨 22.4 分反超 GPT-6.2。具身智能赛道，银河通用灵巧手转笔十项任务平均成功率 98%，击穿 Sim2Real 瓶颈。国内最大事件：《中华人民共和国人工智能法（草案）》首次提请全国人大常委会审议。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-28</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261228.html</link>
