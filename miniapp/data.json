@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:16",
+  "updated_at": "13:35",
   "weather": {
     "main": "13°C Partly Cloudy ",
     "sub": "今日 8~16°C，湿度 38%，体感 11°C"
@@ -18,7 +18,7 @@
     {
       "time": "13:30",
       "text": "【自我】周一乐队雷达：本周（12/28–01/03）广深 livehouse 场次复核 + 2027",
-      "done": false
+      "done": true
     },
     {
       "time": "15:30",
