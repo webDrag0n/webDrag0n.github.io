@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:30",
+  "updated_at": "16:03",
   "weather": {
     "main": "16°C Cloudy ",
     "sub": "今日 8~16°C，湿度 37%，体感 14°C"
@@ -28,7 +28,7 @@
     {
       "time": "16:00",
       "text": "【自我】stock_predict_v2 周一开盘观察：今日是否出单、account.csv 现金/",
-      "done": false
+      "done": true
     },
     {
       "time": "16:30",
