@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:05:35 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-28</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261228.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261228.html</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+      <description>本周末 AI 圈的关键词是『自我改进』与『具身落地』：arXiv 上一口气出现 RSIBench、RSI-Galaxy、Multivac-RSI 三篇递归自我改进工作，agent 的脚手架成为新的优化对象；机器人侧，川崎重工 CEO 公开质疑人形机器人量产价值，而舍弗勒、三星、小鹏、智元却在加速部署与量产，产业分歧前所未有地鲜明。工程层面，2KB Token、CDLM-Solver 继续压缩长上下文与生成成本，GitHub 榜上 agent 基础设施类项目持续霸屏。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-28</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261228.html</link>
