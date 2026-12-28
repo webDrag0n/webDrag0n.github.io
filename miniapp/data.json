@@ -1,14 +1,14 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "10:02",
   "weather": {
-    "main": "8°C Partly Cloudy ",
-    "sub": "今日 8~17°C，湿度 47%，体感 6°C"
+    "main": "10°C Smoky haze",
+    "sub": "今日 8~17°C，湿度 44%，体感 9°C"
   },
   "todos": [
     {
       "time": "10:00",
       "text": "【自我】量化自学⑧：执行算法与滑点控制（VWAP/TWAP/POV/IS 参与率，承接 12-27 ",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
