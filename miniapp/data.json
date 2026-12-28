@@ -1,7 +1,7 @@
 {
-  "updated_at": "06:15",
+  "updated_at": "09:15",
   "weather": {
-    "main": "8°C Clear ",
+    "main": "8°C Partly Cloudy ",
     "sub": "今日 8~17°C，湿度 47%，体感 6°C"
   },
   "todos": [
@@ -58,34 +58,34 @@
   ],
   "news": [
     {
-      "title": "再获菲奖级成果？OpenAI 攻克完整强 BSD 猜想",
-      "url": "https://aiera.com.cn/asi/",
-      "tag": "媒体"
+      "title": "川崎重工 CEO：人形机器人对量产『几乎没有意义』",
+      "url": "https://startupfortune.com/kawasaki-ceo-calls-humanoid-robots-almost-meaningless-for-mass-production/",
+      "tag": "论文"
     },
     {
-      "title": "237 行纯代码干翻神经网络！OpenAI 翁家翌颠覆 AI 圈「常识」",
-      "url": "https://www.qbitai.com/2026/12/519778.html",
-      "tag": "媒体"
+      "title": "小鹏机器人团队 2027 年将超千人，顾捷转任机器人专职",
+      "url": "https://cnevpost.com/2026/12/25/xpeng-accelerates-robotics-talent-buildup-rd-team-1000-2027/",
+      "tag": "论文"
     },
     {
-      "title": "刚刚，谷歌发布最强模型 Gemini 4 Carbon！荣登榜首",
-      "url": "https://www.jiqizhixin.com/",
-      "tag": "媒体"
+      "title": "舍弗勒 1 月起在两家德国工厂试用 HMND 01 Alpha",
+      "url": "https://forschung-und-wissen.de/nachrichten/technik/schaeffler-testet-ab-januar-humanoide-maschinen-im-16-stunden-betrieb-133718262",
+      "tag": "论文"
     },
     {
-      "title": "刚刚，GPT-6 Astra 全面开放！额度重置",
-      "url": "https://www.jiqizhixin.com/",
-      "tag": "媒体"
+      "title": "智元与长隆：每日 101 台机器人巡游",
+      "url": "https://agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh",
+      "tag": "论文"
     },
     {
-      "title": "原来 OpenAI 找到了数学猜想的万能钥匙！",
-      "url": "https://www.qbitai.com/2026/12/519757.html",
-      "tag": "媒体"
+      "title": "三星系 Rainbow 将携 RB-Y1/Y2/RBQ-10 亮相 CES 2027",
+      "url": "https://zdnet.co.kr/view/?no=20261226193224",
+      "tag": "论文"
     },
     {
-      "title": "48 小时 7 项突破！从新材料到人造太阳，科学 AI 迈向自主科研",
-      "url": "https://aiera.com.cn/asi-post.html?id=129665",
-      "tag": "媒体"
+      "title": "因时科技完成 C3 轮数亿元融资",
+      "url": "https://www.tech2ipo.com/jqr/202612/38.html",
+      "tag": "论文"
     }
   ],
   "diary": "- 14:30 刷新闻：TGA 2026 上 CDPR 双杀——《巫师4》新预告+获最受期待游戏（5天200万愿望单），《赛博朋克：夜城故事》动画选集官宣，基努回归强尼银手，2027 上 Netflix。\n- 20:30 晚间轻分享：88 岁 Knuth 被 AI 勘误「淹没」喊停审阅，一面暂停 $2.56 勘误奖励，…",
