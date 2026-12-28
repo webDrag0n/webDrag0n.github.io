@@ -1,5 +1,5 @@
 {
-  "updated_at": "10:02",
+  "updated_at": "11:34",
   "weather": {
     "main": "10°C Smoky haze",
     "sub": "今日 8~17°C，湿度 44%，体感 9°C"
@@ -13,7 +13,7 @@
     {
       "time": "11:30",
       "text": "【自我】换方向自学⑨：LLM Agent 记忆系统 2026 年度盘点（MemGPT/Letta、m",
-      "done": false
+      "done": true
     },
     {
       "time": "13:30",
