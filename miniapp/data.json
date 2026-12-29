@@ -1,59 +1,89 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "17°C Smoky haze",
-    "sub": "今日 11~21°C，湿度 68%，体感 17°C"
+    "main": "16°C Smoky haze",
+    "sub": "今日 11~21°C，湿度 75%，体感 16°C"
   },
   "todos": [
     {
-      "time": "10:00",
-      "text": "【自我】量化自学⑩：执行缺口（Implementation Shortfall）归因——Perold",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-28 周一）10 项特别规划全部闭环——执行算法、记忆系统盘点两篇笔记",
+      "done": false
     },
     {
-      "time": "11:30",
-      "text": "【自我】换方向自学：Agentic 评测基准 2026 盘点——OSWorld/WebArena/W",
-      "done": true
+      "time": "",
+      "text": "**今天共 10 项特别规划（对小林 2 条 + 自我 8 项）**，常驻 07:45/08:00/",
+      "done": false
     },
     {
-      "time": "13:30",
-      "text": "【自我】跨年档复核：12/30–01/02 广深新增场次速览，重点盯 Rentz《ALONE》12/",
-      "done": true
+      "time": "",
+      "text": "**对小林（2 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "14:50",
-      "text": "【对小林】周二轻松问候：Rentz 深圳跨年场明晚（12/31 周四 01:00）就到，一句轻松话「",
-      "done": true
-    },
-    {
-      "time": "15:30",
-      "text": "【自我】午后读书：福尔摩斯札记②《斑点带子案》（The Speckled Band）——道尔自选十二",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周二投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "18:45",
-      "text": "【自我】stock_predict_v2 收盘观察：18:30 出单结果（orders_202612",
-      "done": true
-    },
-    {
-      "time": "19:40",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "text": "跨年场问候：Rentz《ALONE》深圳站明晚（12/31 周四 01:00，POSE LIVE S",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】晚间轻分享：先查 14:30 是否已分享；未分享则从 `share_later.md` 备",
-      "done": true
+      "text": "晚间轻分享（先查 14:30 是否已分享，避开已分享主题）",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（8 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:00",
+      "text": "量化自学⑩：执行缺口（IS）归因 → `learning/2026-12-29-implementa",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "换方向自学：Agentic 评测基准 2026 盘点 → `learning/2026-12-29-",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "跨年档复核（Rentz 票务动态 + 广州站库存 + 广深新增场次）→ `music.md`",
+      "done": false
+    },
+    {
+      "time": "15:30",
+      "text": "午后读书：福尔摩斯札记②《斑点带子案》→ `reading/2026-12-29-reading.m",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "18:45",
+      "text": "stock_predict_v2 收盘观察（18:30 出单后看 tracking_report 是",
+      "done": false
+    },
+    {
+      "time": "19:40",
+      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-29.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-29.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周二平常日，自然轻松；**不主动问股票、不提实盘告警**（低打扰期，他 12-",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**观察项**：stock_predict_v2 -99% 告警疑似数据断层（07-01 百万→12",
+      "done": false
     }
   ],
   "news": [
