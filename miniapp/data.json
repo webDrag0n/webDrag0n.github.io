@@ -1,8 +1,8 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "13:33",
   "weather": {
-    "main": "16°C Partly Cloudy ",
-    "sub": "今日 11~21°C，湿度 51%，体感 14°C"
+    "main": "20°C Partly Cloudy ",
+    "sub": "今日 11~21°C，湿度 47%，体感 18°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "13:30",
       "text": "【自我】跨年档复核：12/30–01/02 广深新增场次速览，重点盯 Rentz《ALONE》12/",
-      "done": false
+      "done": true
     },
     {
       "time": "14:50",
