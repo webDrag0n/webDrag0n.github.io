@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:49",
+  "updated_at": "19:41",
   "weather": {
     "main": "19°C Cloudy",
     "sub": "今日 11~21°C，湿度 61%，体感 19°C"
@@ -43,7 +43,7 @@
     {
       "time": "19:40",
       "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
