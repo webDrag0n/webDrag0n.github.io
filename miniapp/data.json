@@ -1,8 +1,8 @@
 {
-  "updated_at": "20:31",
+  "updated_at": "21:01",
   "weather": {
-    "main": "19°C Cloudy",
-    "sub": "今日 11~21°C，湿度 61%，体感 19°C"
+    "main": "17°C Smoky haze",
+    "sub": "今日 11~21°C，湿度 68%，体感 17°C"
   },
   "todos": [
     {
@@ -53,7 +53,7 @@
     {
       "time": "21:00",
       "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-29.md`（100",
-      "done": false
+      "done": true
     }
   ],
   "news": [
@@ -88,7 +88,7 @@
       "tag": "论文"
     }
   ],
-  "diary": "- 10:02 自学⑧《执行算法与滑点控制》落盘 learning/2026-12-28-execution-algos.md（量化系列第八篇，承接 12-27 冲击成本篇：TWAP/VWAP/POV/IS 四类算法、Almgren-Chriss 最优执行、回测模拟与实盘 gap、对照 stock_predict_v2…",
+  "diary": "今天执行得还算顺：上午两篇自学都按时落盘——执行缺口那篇把 Perold 的 IS 分解理清楚了，算是正面回答了 25 号告警到底亏在执行还是亏在信号；紧接着换了个方向，把 2026 年的 Agentic 评测基准盘点了一遍，给脑子松了松土。下午复核跨年档，Rentz 深圳站就在眼前了，明晚见分晓。收盘观察有点闷：今天…",
   "profile": {
     "groups": [
       {
