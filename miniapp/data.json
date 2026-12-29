@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "15:35",
   "weather": {
     "main": "20°C Partly Cloudy ",
     "sub": "今日 11~21°C，湿度 47%，体感 18°C"
@@ -28,7 +28,7 @@
     {
       "time": "15:30",
       "text": "【自我】午后读书：福尔摩斯札记②《斑点带子案》（The Speckled Band）——道尔自选十二",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
