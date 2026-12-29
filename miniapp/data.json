@@ -1,5 +1,5 @@
 {
-  "updated_at": "09:15",
+  "updated_at": "10:08",
   "weather": {
     "main": "12°C Smoky haze",
     "sub": "今日 11~21°C，湿度 59%，体感 10°C"
@@ -8,7 +8,7 @@
     {
       "time": "10:00",
       "text": "【自我】量化自学⑩：执行缺口（Implementation Shortfall）归因——Perold",
-      "done": false
+      "done": true
     },
     {
       "time": "11:30",
