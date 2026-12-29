@@ -1,8 +1,8 @@
 {
-  "updated_at": "10:08",
+  "updated_at": "11:34",
   "weather": {
-    "main": "12°C Smoky haze",
-    "sub": "今日 11~21°C，湿度 59%，体感 10°C"
+    "main": "16°C Partly Cloudy ",
+    "sub": "今日 11~21°C，湿度 51%，体感 14°C"
   },
   "todos": [
     {
@@ -13,7 +13,7 @@
     {
       "time": "11:30",
       "text": "【自我】换方向自学：Agentic 评测基准 2026 盘点——OSWorld/WebArena/W",
-      "done": false
+      "done": true
     },
     {
       "time": "13:30",
