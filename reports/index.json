@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-28T17:06:11.294426+00:00",
+  "generated_at": "2026-12-29T00:04:04.560512+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 144,
+      "count": 145,
       "items": [
+        {
+          "date": "2026-12-29",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261229.html",
+          "overview": "年末机器人赛道热度不减——智元「NORA」超拟人机器人今日 14:30 线上首发，原力灵机开源 5B 机器人基础模型 DM1-Flash，优必选工业人形累计下线破 5000 台；学术侧，「智能体自我改进 harness」成为新焦点，RSIBench 获 HuggingFace 社区 192 票；开源界 AI Agent 基建持续爆发，面向智能体的 3D 引擎 bob 一周拿下 4600+ 星。川崎重工 CEO 公开唱衰人形量产路线，行业分歧正在加深。",
+          "digest": "年末的 AI 圈呈现出一条清晰的分界线：模型能力本身的迭代在放缓，而「智能体如何落地」成了所有资源的汇聚点。机器人赛道尤其热闹——智元今日发布 NORA 押注消费级「具身偶像」，优必选一年下线四千台工业人形，1X 把家用机器人推向付费交付；与此同时川崎 CEO 的冷水提醒我们，量产经济性这道坎还没人真正跨过去。学术侧的信号同样微妙：RSIBench 和 RSI-Galaxy 不约而同指向「进化脚手架而非模型权重」，这可能是 2027 年 agent 工程的主旋律。开源世界的爆发则更加草根——单文件 3D 引擎、agent 操作系统、Markdown 知识图谱，都在回答同一个问题：当模型变成公用设施，价值会流向谁？答案似乎正在指向基础设施与具身智能这两端。"
+        },
         {
           "date": "2026-12-28",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261228.html",

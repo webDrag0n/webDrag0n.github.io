@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2026-12-29</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 日报 · 论文 · 开源 · 具身智能</h1>
+  <div class="date">2026年12月29日 星期二</div>
+  <div class="subtitle">arXiv · HuggingFace · GitHub · RobotOverflow</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>年末机器人赛道热度不减——智元「NORA」超拟人机器人今日 14:30 线上首发，原力灵机开源 5B 机器人基础模型 DM1-Flash，优必选工业人形累计下线破 5000 台；学术侧，「智能体自我改进 harness」成为新焦点，RSIBench 获 HuggingFace 社区 192 票；开源界 AI Agent 基建持续爆发，面向智能体的 3D 引擎 bob 一周拿下 4600+ 星。川崎重工 CEO 公开唱衰人形量产路线，行业分歧正在加深。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🦾</span>机器人与具身智能</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 今日热点 · 12月29日 14:30 首发</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml">智元机器人预告超拟人机器人 NORA，号称首个「具身偶像」</a></div>
+    <div class="summary">智元宣布今日 14:30 线上发布 NORA：高度拟人的外观 + 敏捷运动能力，定位娱乐与人机交互场景，打「具身智能偶像」概念牌。这是智元继工业 Walker 系之后的又一次品类扩张。</div>
+    <div class="tags"><span class="tag hot">今日首发</span><span class="tag">智元 AgiBot</span><span class="tag">人形机器人</span><span class="tag">商业化</span></div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 开源热点</div>
+    <div class="title"><a href="https://huggingface.co/Dexmal/DM1-Flash">原力灵机开源 DM1-Flash：5B 参数机器人基础模型（Apache-2.0）</a></div>
+    <div class="summary">基于 Qwen3.5-4B 骨干的 5B 机器人基座模型，官方实测真机零样本成功率 62.92%（Thinking 模式，534 次试验），LIBERO-PRO 基准 75.14%。开源权重让小团队也能在真机上跑出可用的 VLA 模型。</div>
+    <div class="tags"><span class="tag hot">开源</span><span class="tag">VLA</span><span class="tag">机器人基座模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">10jqka · 12月26日</div>
+    <div class="title"><a href="http://news.10jqka.com.cn/20261227/c683306139.shtml">优必选工业人形机器人累计下线突破 5000 台</a></div>
+    <div class="summary">第 5000 台 Walker S3 于 12 月 26 日在柳州工厂下线，仪式上数十台 S3 自行「拆箱」。从第 1000 台到第 5000 台仅用一年，工业人形的量产爬坡速度超出多数预期。</div>
+    <div class="tags"><span class="tag">UBTECH</span><span class="tag">量产</span><span class="tag">工业场景</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Singularity Hub · 12月28日</div>
+    <div class="title"><a href="https://singularityhub.com/2026/12/28/your-robot-butler-arrives-in-2027">1X：NEO 将于 2027 年初交付美国付费用户，年目标 5 万台</a></div>
+    <div class="summary">NEO 定价 $20,000 或 $499/月，支持远程操作员接管（Expert Mode），并与 Hayward 合作渠道。家用双足机器人正式进入「付费交付」倒计时。</div>
+    <div class="tags"><span class="tag">1X</span><span class="tag">家用机器人</span><span class="tag">商业化</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Startup Fortune（转 FT 采访）· 12月27日</div>
+    <div class="title"><a href="https://startupfortune.com/kawasaki-ceo-calls-humanoid-robots-almost-meaningless-for-mass-production">川崎重工 CEO：人形机器人对量产「几乎没有意义」</a></div>
+    <div class="summary">川崎 CEO 认为专用机器在单一任务上会击败通用人形，但公司仍计划 2030 年左右推出 Kaleido 及船舶焊接机器人。「通用人形 vs 专用自动化」的路线之争进入主流工业界视野。</div>
+    <div class="tags"><span class="tag hot">行业争论</span><span class="tag">人形 vs 专用</span><span class="tag">川崎重工</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Forschung und Wissen · 12月26日</div>
+    <div class="title"><a href="https://forschung-und-wissen.de/nachrichten/technik/schaeffler-testet-ab-januar-humanoide-maschinen-">舍弗勒 1 月起在两家德国工厂试用 Humanoid HMND 01 Alpha</a></div>
+    <div class="summary">轮式人形将在 Herzogenaurach 和 Schweinfurt 工厂进行最长 6 个月、每天 16 小时的实测；舍弗勒同时通过 2031 年长期协议向 Humanoid 供应过半关节执行器。零部件巨头正深度绑定人形供应链。</div>
+    <div class="tags"><span class="tag">Schaeffler</span><span class="tag">Humanoid</span><span class="tag">供应链</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">ZDNet Korea · 12月27日</div>
+    <div class="title"><a href="https://zdnet.co.kr/view/?no=20261226193224">三星 CES 2027 将首发自研人形机器人 HR / HE</a></div>
+    <div class="summary">三星子公司 Rainbow 同期展出轮式人形 RB-Y1、RB-Y2 与四足 RBQ-10；HR 定位工厂机器人，预计先上三星自家产线。大厂下场，CES 2027 的人形阵容值得关注。</div>
+    <div class="tags"><span class="tag">Samsung</span><span class="tag">CES 2027</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>学术前沿</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 HuggingFace ⭐192 · 社区最热</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41450">RSIBench: Can AI Agents Improve Their Own Harnesses?</a></div>
+    <div class="summary">把递归自我改进（RSI）落到近处：不改进模型权重，而是让 agent 进化自己的 harness（上下文组织、工具调用、反馈回路）。RSIBench 系统评测这类「脚手架自我进化」的能力边界——这被认为是比改权重更现实的 RSI 路径。</div>
+    <div class="tags"><span class="tag hot">Agent</span><span class="tag">自我改进</span><span class="tag">RSI</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41456 · HuggingFace ⭐84</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41456">One Native MLLM：统一流式空间推理与 3D 重建</a></div>
+    <div class="summary">单一原生多模态大模型同时做视频流的空间问答与显式几何恢复（深度、相机位姿），打通「理解」与「重建」两个长期分离的任务，对机器人视觉与 AR 都有直接意义。</div>
+    <div class="tags"><span class="tag">MLLM</span><span class="tag">空间智能</span><span class="tag">3D 重建</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41454 · HuggingFace ⭐15</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41454">受控对比：WAM 在多数任务上击败 VLA</a></div>
+    <div class="summary">在统一骨干（Qwen3-VL-8B / Wan2.2-TI2V-5B）与相同数据下对比世界动作模型（WAM）与视觉-语言-动作模型（VLA），排除预训练差异后 WAM 占优。为「机器人该学动作还是学世界」提供了少见的干净证据。</div>
+    <div class="tags"><span class="tag">VLA</span><span class="tag">世界模型</span><span class="tag">机器人学习</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41291 · HuggingFace ⭐240</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41291">3DGameAgentBench：在需求变更下评测 Coding Agent</a></div>
+    <div class="summary">让 coding agent 在多轮对话中持续开发 3D 游戏、中途增改撤需求，考验长期维护与回归能力——比一次性生成代码更接近真实软件工程。</div>
+    <div class="tags"><span class="tag">Coding Agent</span><span class="tag">评测基准</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.40964 · HuggingFace ⭐20</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.40964">MoRA-World：机器人可以反复练习的世界模型</a></div>
+    <div class="summary">混合神经模拟器，结合视频生成与物理仿真，为机器人策略训练提供低成本、可并行重置的「练习场」，缓解真机数据贵、场景重置慢的核心瓶颈。</div>
+    <div class="tags"><span class="tag">具身智能</span><span class="tag">世界模型</span><span class="tag">仿真</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv 2612.41338</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.41338">CDLM-Solver：连续扩散语言模型 16 步生成 1000 token</a></div>
+    <div class="summary">为连续扩散语言模型（CDLM）设计的高效采样器，把概率流 ODE 的求解大幅压缩步数——扩散路线追赶自回归推理成本的重要一步。</div>
+    <div class="tags"><span class="tag">扩散语言模型</span><span class="tag">推理加速</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目与生态</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 GitHub 一周 4600+ 星</div>
+    <div class="title"><a href="https://github.com/Bndrwe/bob">bob：为 AI Agent 打造的 3D 建模 / 光照 / 渲染引擎</a></div>
+    <div class="summary">单文件、零依赖，让 agent 可以直接程序化生成 3D 场景并渲染成图。「Agent 需要自己的图形栈」这个判断正在被快速验证。</div>
+    <div class="tags"><span class="tag hot">开源热榜</span><span class="tag">Agent 基建</span><span class="tag">3D</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · 12月22日创建</div>
+    <div class="title"><a href="https://github.com/erfanzar/inferrax">inferrax：Rust + Metal 的 Apple Silicon LLM 推理引擎</a></div>
+    <div class="summary">独立实现的苹果芯片推理/服务引擎，95B MoE 模型约 23GB 内存即可运行，数日斩获 1000+ 星。端侧大模型推理的军备竞赛仍在升温。</div>
+    <div class="tags"><span class="tag">推理引擎</span><span class="tag">Apple Silicon</span><span class="tag">Rust</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · 早期 Alpha</div>
+    <div class="title"><a href="https://github.com/pingdotgg/t3os">t3os：给 Agent 用的「操作系统」</a></div>
+    <div class="summary">知名开发者 Theo 团队的实验项目：为多个 AI agent 提供运行时、调度与沙箱的类 OS 层。概念粗糙但方向明确——agent 运行时可能成为下一个基础设施热点。</div>
+    <div class="tags"><span class="tag">Agent 运行时</span><span class="tag">基础设施</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · 12月19日创建 · ⭐1800+</div>
+    <div class="title"><a href="https://github.com/Sudhendra/pretrain-index">pretrain-index：预训练知识图谱库</a></div>
+    <div class="summary">Markdown 优先的预训练知识库与轻量图谱：354 篇前沿实验室技术报告、1100+ 实时验证来源，附 REST/Scalar API 与 MCP 接口——用 agent 友好的方式把各厂预训练经验结构化。</div>
+    <div class="tags"><span class="tag">预训练</span><span class="tag">知识库</span><span class="tag">MCP</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub · Awesome 生态</div>
+    <div class="title"><a href="https://github.com/steven2358/awesome-generative-ai">awesome-generative-ai 收录 Orca；awesome-llm-agents 持续活跃维护</a></div>
+    <div class="summary">生成式 AI 主流 awesome 列表本周新增 Orca 等项目；awesome-llm-agents 保持周更节奏，agent 工具生态条目持续扩充。从 sindresorhus/awesome 元索引出发，agent 与机器人子领域列表是近期增长最快的分支。</div>
+    <div class="tags"><span class="tag">Awesome List</span><span class="tag">生态观察</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>年末的 AI 圈呈现出一条清晰的分界线：模型能力本身的迭代在放缓，而「智能体如何落地」成了所有资源的汇聚点。机器人赛道尤其热闹——智元今日发布 NORA 押注消费级「具身偶像」，优必选一年下线四千台工业人形，1X 把家用机器人推向付费交付；与此同时川崎 CEO 的冷水提醒我们，量产经济性这道坎还没人真正跨过去。学术侧的信号同样微妙：RSIBench 和 RSI-Galaxy 不约而同指向「进化脚手架而非模型权重」，这可能是 2027 年 agent 工程的主旋律。开源世界的爆发则更加草根——单文件 3D 引擎、agent 操作系统、Markdown 知识图谱，都在回答同一个问题：当模型变成公用设施，价值会流向谁？答案似乎正在指向基础设施与具身智能这两端。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2026-12-29</p>
+</div>
+
+</div>
+</body>
+</html>

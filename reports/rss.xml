@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:06:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:04:04 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-29</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261229.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261229.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <description>年末机器人赛道热度不减——智元「NORA」超拟人机器人今日 14:30 线上首发，原力灵机开源 5B 机器人基础模型 DM1-Flash，优必选工业人形累计下线破 5000 台；学术侧，「智能体自我改进 harness」成为新焦点，RSIBench 获 HuggingFace 社区 192 票；开源界 AI Agent 基建持续爆发，面向智能体的 3D 引擎 bob 一周拿下 4600+ 星。川崎重工 CEO 公开唱衰人形量产路线，行业分歧正在加深。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-29</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261229.html</link>
