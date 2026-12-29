@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:04:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:07:13 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-30</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261230.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261230.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <description>12 月 29 日的 AI 圈堪称「岁末冲刺」：我国《人工智能法（草案）》首次提请全国人大常委会审议，为行业发展立规；Sand.ai 开源 4820 亿参数视频模型 MAGI-2，国产 AI 视频开源阵营再添旗舰；OpenAI 初代机器人负责人抛出「大模型替工程师写代码」的 agentic robotics 路线，与基于学习的具身路线正面交锋；安全侧同样热闹——360 起底 AI 全自动攻击，国内首次发现针对 AI 开发环境的木马病毒，谷歌则为 Gemini 加上密码学护栏。具身智能与 AI 安全，成为年末最热的两条主线。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-29</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261229.html</link>
