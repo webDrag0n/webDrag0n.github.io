@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "15:32",
   "weather": {
     "main": "22°C Patchy rain nearby",
     "sub": "今日 15~22°C，湿度 69%，体感 22°C"
@@ -23,7 +23,7 @@
     {
       "time": "15:30",
       "text": "【自我】午后读书：福尔摩斯札记③《蓝宝石案》（The Blue Carbuncle）——圣诞档期应景",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
