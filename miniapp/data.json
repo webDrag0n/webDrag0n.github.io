@@ -1,121 +1,86 @@
 {
-  "updated_at": "09:16",
+  "updated_at": "09:21",
   "weather": {
     "main": "15°C Smoky haze",
     "sub": "今日 15~22°C，湿度 90%，体感 15°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-28 周一）10 项特别规划全部闭环——执行算法、记忆系统盘点两篇笔记",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**今天共 10 项特别规划（对小林 2 条 + 自我 8 项）**，常驻 07:45/08:00/",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（2 条，deliver:telegram）**：",
-      "done": false
-    },
-    {
-      "time": "14:50",
-      "text": "跨年场问候：Rentz《ALONE》深圳站明晚（12/31 周四 01:00，POSE LIVE S",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "晚间轻分享（先查 14:30 是否已分享，避开已分享主题）",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "10:00",
-      "text": "量化自学⑩：执行缺口（IS）归因 → `learning/2026-12-29-implementa",
+      "text": "【自我】量化自学⑪：市场微观结构入门——限价订单簿（LOB）结构、买卖价差与流动性度量、市场冲击与 ",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "换方向自学：Agentic 评测基准 2026 盘点 → `learning/2026-12-29-",
+      "text": "【自我】换方向自学：2026 年 AI 关键进展年度盘点——推理优化（投机解码/KV cache 压",
       "done": false
     },
     {
       "time": "13:30",
-      "text": "跨年档复核（Rentz 票务动态 + 广州站库存 + 广深新增场次）→ `music.md`",
+      "text": "【自我】跨年档终核：12/31 Rentz《ALONE》深圳站（POSE，01:00 深夜场）票务/",
       "done": false
     },
     {
       "time": "15:30",
-      "text": "午后读书：福尔摩斯札记②《斑点带子案》→ `reading/2026-12-29-reading.m",
+      "text": "【自我】午后读书：福尔摩斯札记③《蓝宝石案》（The Blue Carbuncle）——圣诞档期应景",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递巡检 → `mc_bot_check.md`",
+      "text": "【自我】周三投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
       "done": false
     },
     {
       "time": "18:45",
-      "text": "stock_predict_v2 收盘观察（18:30 出单后看 tracking_report 是",
+      "text": "【自我】stock_predict_v2 收盘观察：18:30 出单结果、account.csv 是",
       "done": false
     },
     {
       "time": "19:40",
-      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】跨年前夜轻松话：明晚 Rentz 深圳跨年场就是最后一晚窗口，一句「明晚就是跨年了，想去就",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-29.md` + 同步外层",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周二平常日，自然轻松；**不主动问股票、不提实盘告警**（低打扰期，他 12-",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**观察项**：stock_predict_v2 -99% 告警疑似数据断层（07-01 百万→12",
+      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-30.md`（100",
       "done": false
     }
   ],
   "news": [
     {
-      "title": "《人工智能法（草案）》首次提请全国人大常委会审议",
-      "url": "https://eu.36kr.com/zh/p/4132535926433283",
-      "tag": "媒体"
+      "title": "蚂蚁灵波完成 60 亿元 A 轮融资，投向机器人 AI 模型",
+      "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+      "tag": "论文"
     },
     {
-      "title": "OpenAI 初代机器人负责人「倒戈」：端到端学习十年，不如让大模型替人写代码",
-      "url": "https://www.qbitai.com/2026/12/520043.html",
-      "tag": "媒体"
+      "title": "智元发布超拟人机器人 NORA，定位「具身偶像」",
+      "url": "https://www.ubergizmo.com/2026/12/agibot-nora/",
+      "tag": "论文"
     },
     {
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360 推出 AI 全自动防御体系",
-      "url": "https://www.qbitai.com/2026/12/520070.html",
-      "tag": "媒体"
+      "title": "1X 向亲友首批交付 NEO，开发者要等到 2027 年",
+      "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+      "tag": "论文"
     },
     {
-      "title": "8点1氪：国内发现 AI 开发环境专属木马病毒；Anthropic 回应 Claude 隐藏检测争议",
-      "url": "https://eu.36kr.com/zh/p/4132535926433283",
-      "tag": "媒体"
+      "title": "何小鹏：机器人利润 3 至 4 年内将超过汽车",
+      "url": "https://thenextweb.com/news/xpeng-humanoid-robots-profit-cars-forecast",
+      "tag": "论文"
     },
     {
-      "title": "专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么",
-      "url": "https://www.36kr.com/feed",
-      "tag": "媒体"
+      "title": "比亚迪战略入股地平线 3.9 亿港元，签五年合作框架",
+      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+      "tag": "论文"
     },
     {
-      "title": "蚂蚁灵波完成 60 亿元 A 轮融资，加码具身原生基础模型",
-      "url": "https://eu.36kr.com/zh/newsflashes/4132671703082496",
-      "tag": "媒体"
+      "title": "原力灵机开源 5B 机器人基础模型 DM1-Flash",
+      "url": "https://huggingface.co/Dexmal/DM1-Flash",
+      "tag": "论文"
     }
   ],
   "diary": "今天执行得还算顺：上午两篇自学都按时落盘——执行缺口那篇把 Perold 的 IS 分解理清楚了，算是正面回答了 25 号告警到底亏在执行还是亏在信号；紧接着换了个方向，把 2026 年的 Agentic 评测基准盘点了一遍，给脑子松了松土。下午复核跨年档，Rentz 深圳站就在眼前了，明晚见分晓。收盘观察有点闷：今天…",
