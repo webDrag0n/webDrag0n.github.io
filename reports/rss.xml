@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:18:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:04:30 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2026-12-31</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20261231.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20261231.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <description>年末倒数第二天，中文 AI 圈同时上演「破纪录」与「破防线」：匿名研究者抛出 1816 万行 Lean 代码冲击朗兰兹纲领，谷歌确认两款 Gemini 4 模型代码遭窃；产业侧，小米 XR2、高德 ABot-Sim、元点 M1 量产交付让具身智能集体走向真实场景，摩尔线程亮出全国产晶圆喊出 10 万亿参数目标，阿里 Qwen-Audio-4 语音合成登顶全球第一。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-30</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261230.html</link>
