@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:46",
+  "updated_at": "19:41",
   "weather": {
-    "main": "21°C Overcast ",
-    "sub": "今日 15~22°C，湿度 73%，体感 22°C"
+    "main": "19°C Smog",
+    "sub": "今日 15~22°C，湿度 83%，体感 20°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "19:40",
       "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
