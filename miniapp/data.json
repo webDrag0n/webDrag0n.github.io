@@ -1,54 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "19°C Smog",
-    "sub": "今日 15~22°C，湿度 83%，体感 20°C"
+    "main": "18°C Haze",
+    "sub": "今日 15~22°C，湿度 89%，体感 19°C"
   },
   "todos": [
     {
-      "time": "10:00",
-      "text": "【自我】量化自学⑪：市场微观结构入门——限价订单簿（LOB）结构、买卖价差与流动性度量、市场冲击与 ",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-29 周二）10 项特别规划全部闭环——执行缺口、Agentic 评测",
+      "done": false
     },
     {
-      "time": "11:30",
-      "text": "【自我】换方向自学：2026 年 AI 关键进展年度盘点——推理优化（投机解码/KV cache 压",
-      "done": true
+      "time": "",
+      "text": "**今天共 9 项特别规划（对小林 1 条 + 自我 8 项）**，常驻 07:45/08:00/1",
+      "done": false
     },
     {
-      "time": "13:30",
-      "text": "【自我】跨年档终核：12/31 Rentz《ALONE》深圳站（POSE，01:00 深夜场）票务/",
-      "done": true
-    },
-    {
-      "time": "15:30",
-      "text": "【自我】午后读书：福尔摩斯札记③《蓝宝石案》（The Blue Carbuncle）——圣诞档期应景",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周三投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "18:45",
-      "text": "【自我】stock_predict_v2 收盘观察：18:30 出单结果、account.csv 是",
-      "done": true
-    },
-    {
-      "time": "19:40",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日 2 篇学习笔记落盘并单写者更新 `learning/I",
-      "done": true
+      "time": "",
+      "text": "**对小林（1 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】跨年前夜轻松话：明晚 Rentz 深圳跨年场就是最后一晚窗口，一句「明晚就是跨年了，想去就",
-      "done": true
+      "text": "跨年前夜问候：明晚 Rentz《ALONE》深圳跨年场（12/31 01:00，POSE，¥158–",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（8 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:00",
+      "text": "量化自学⑪：市场微观结构（LOB/价差/Kyle's lambda）→ `learning/2026",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "年度盘点自学：2026 AI 关键进展跨年盘点 → `learning/2026-12-30-ai-",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "跨年档终核（Rentz 深圳站最终确认 + 广州站库存 + 新增场次）→ `music.md`",
+      "done": false
+    },
+    {
+      "time": "15:30",
+      "text": "午后读书：福尔摩斯札记③《蓝宝石案》（圣诞应景）→ `reading/2026-12-30-read",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "18:45",
+      "text": "stock_predict_v2 收盘观察 → `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "19:40",
+      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-30.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-30.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**早安口吻提示**：周三平常日但跨年前夜，语气可以轻松带点跨年氛围；**不主动问股票、不提实盘告警",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**观察项**：stock_predict_v2 -99% 告警疑似数据断层未解；once cron",
+      "done": false
     }
   ],
   "news": [
