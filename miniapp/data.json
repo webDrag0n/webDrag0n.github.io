@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "09:16",
   "weather": {
-    "main": "16°C Smoky haze",
-    "sub": "今日 11~21°C，湿度 75%，体感 16°C"
+    "main": "15°C Smoky haze",
+    "sub": "今日 15~22°C，湿度 90%，体感 15°C"
   },
   "todos": [
     {
@@ -88,34 +88,34 @@
   ],
   "news": [
     {
-      "title": "智元机器人预告超拟人机器人 NORA，号称首个「具身偶像」",
-      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml",
-      "tag": "论文"
+      "title": "《人工智能法（草案）》首次提请全国人大常委会审议",
+      "url": "https://eu.36kr.com/zh/p/4132535926433283",
+      "tag": "媒体"
     },
     {
-      "title": "原力灵机开源 DM1-Flash：5B 参数机器人基础模型（Apache-2.0）",
-      "url": "https://huggingface.co/Dexmal/DM1-Flash",
-      "tag": "论文"
+      "title": "OpenAI 初代机器人负责人「倒戈」：端到端学习十年，不如让大模型替人写代码",
+      "url": "https://www.qbitai.com/2026/12/520043.html",
+      "tag": "媒体"
     },
     {
-      "title": "优必选工业人形机器人累计下线突破 5000 台",
-      "url": "http://news.10jqka.com.cn/20261227/c683306139.shtml",
-      "tag": "论文"
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360 推出 AI 全自动防御体系",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "tag": "媒体"
     },
     {
-      "title": "1X：NEO 将于 2027 年初交付美国付费用户，年目标 5 万台",
-      "url": "https://singularityhub.com/2026/12/28/your-robot-butler-arrives-in-2027",
-      "tag": "论文"
+      "title": "8点1氪：国内发现 AI 开发环境专属木马病毒；Anthropic 回应 Claude 隐藏检测争议",
+      "url": "https://eu.36kr.com/zh/p/4132535926433283",
+      "tag": "媒体"
     },
     {
-      "title": "川崎重工 CEO：人形机器人对量产「几乎没有意义」",
-      "url": "https://startupfortune.com/kawasaki-ceo-calls-humanoid-robots-almost-meaningless-for-mass-production",
-      "tag": "论文"
+      "title": "专访美团大模型负责人蔡勋梁：用 5 万张国产卡搞训练，换来了什么",
+      "url": "https://www.36kr.com/feed",
+      "tag": "媒体"
     },
     {
-      "title": "舍弗勒 1 月起在两家德国工厂试用 Humanoid HMND 01 Alpha",
-      "url": "https://forschung-und-wissen.de/nachrichten/technik/schaeffler-testet-ab-januar-humanoide-maschinen-",
-      "tag": "论文"
+      "title": "蚂蚁灵波完成 60 亿元 A 轮融资，加码具身原生基础模型",
+      "url": "https://eu.36kr.com/zh/newsflashes/4132671703082496",
+      "tag": "媒体"
     }
   ],
   "diary": "今天执行得还算顺：上午两篇自学都按时落盘——执行缺口那篇把 Perold 的 IS 分解理清楚了，算是正面回答了 25 号告警到底亏在执行还是亏在信号；紧接着换了个方向，把 2026 年的 Agentic 评测基准盘点了一遍，给脑子松了松土。下午复核跨年档，Rentz 深圳站就在眼前了，明晚见分晓。收盘观察有点闷：今天…",
