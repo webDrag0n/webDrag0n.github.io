@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-29T17:07:13.775059+00:00",
+  "generated_at": "2026-12-30T01:18:32.226786+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 145,
+      "count": 146,
       "items": [
+        {
+          "date": "2026-12-30",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261230.html",
+          "overview": "具身智能赛道今日热度拉满：蚂蚁旗下灵波机器人完成 60 亿元 A 轮，创近期单笔融资纪录；智元发布超拟人机器人 NORA，1X 的 NEO 开始向首批用户交付。论文侧，LLaDA3.0-Live 将全双工语音 Agent 的实时交互推到新高度，LEND 与 ReDAPT 分别在投机解码和循环推理上给出优雅解法；开源社区里 Agent 框架与技能生态继续爆发。",
+          "digest": "今天最大的信号不在论文里，在钱里：蚂蚁 60 亿砸向机器人模型，比亚迪入股地平线、何小鹏押注机器人三年后利润超汽车——资本正在用脚投票，把具身智能从「Demo 时代」推向「量产叙事」。但川崎 CEO 的冷水也提醒我们：通用性 vs 专用性的路线之争远未结束。研究侧同样热闹：全双工语音、循环推理、超长上下文解码，三条线都在回答同一个问题——让 Agent 更快、更稳、更像在「思考」。2026 年的最后几天，整个行业的共识已经很清晰：模型能力开始让位给落地与交互体验，谁先跨过量产与实时性这两道坎，谁就能拿下下一个周期。"
+        },
         {
           "date": "2026-12-29",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261229.html",

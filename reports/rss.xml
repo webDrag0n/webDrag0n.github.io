@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:07:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:18:32 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-30</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261230.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261230.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <description>具身智能赛道今日热度拉满：蚂蚁旗下灵波机器人完成 60 亿元 A 轮，创近期单笔融资纪录；智元发布超拟人机器人 NORA，1X 的 NEO 开始向首批用户交付。论文侧，LLaDA3.0-Live 将全双工语音 Agent 的实时交互推到新高度，LEND 与 ReDAPT 分别在投机解码和循环推理上给出优雅解法；开源社区里 Agent 框架与技能生态继续爆发。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-30</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261230.html</link>
