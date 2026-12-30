@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "18:46",
   "weather": {
     "main": "21°C Overcast ",
     "sub": "今日 15~22°C，湿度 73%，体感 22°C"
@@ -33,7 +33,7 @@
     {
       "time": "18:45",
       "text": "【自我】stock_predict_v2 收盘观察：18:30 出单结果、account.csv 是",
-      "done": false
+      "done": true
     },
     {
       "time": "19:40",
