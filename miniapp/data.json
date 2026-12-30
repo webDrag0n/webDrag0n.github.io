@@ -1,5 +1,5 @@
 {
-  "updated_at": "10:05",
+  "updated_at": "11:35",
   "weather": {
     "main": "17°C Partly Cloudy ",
     "sub": "今日 15~22°C，湿度 84%，体感 17°C"
@@ -13,7 +13,7 @@
     {
       "time": "11:30",
       "text": "【自我】换方向自学：2026 年 AI 关键进展年度盘点——推理优化（投机解码/KV cache 压",
-      "done": false
+      "done": true
     },
     {
       "time": "13:30",
