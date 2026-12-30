@@ -1,5 +1,5 @@
 {
-  "updated_at": "12:15",
+  "updated_at": "13:34",
   "weather": {
     "main": "20°C Cloudy ",
     "sub": "今日 15~22°C，湿度 75%，体感 21°C"
@@ -18,7 +18,7 @@
     {
       "time": "13:30",
       "text": "【自我】跨年档终核：12/31 Rentz《ALONE》深圳站（POSE，01:00 深夜场）票务/",
-      "done": false
+      "done": true
     },
     {
       "time": "15:30",
