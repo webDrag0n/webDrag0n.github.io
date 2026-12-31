@@ -1,116 +1,86 @@
 {
-  "updated_at": "09:54",
+  "updated_at": "10:05",
   "weather": {
     "main": "20°C Light drizzle",
     "sub": "今日 18~23°C，湿度 95%，体感 22°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-29 周二）10 项特别规划全部闭环——执行缺口、Agentic 评测",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**今天共 9 项特别规划（对小林 1 条 + 自我 8 项）**，常驻 07:45/08:00/1",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**对小林（1 条，deliver:telegram）**：",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "跨年前夜问候：明晚 Rentz《ALONE》深圳跨年场（12/31 01:00，POSE，¥158–",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，deliver:local）**：",
-      "done": false
-    },
-    {
       "time": "10:00",
-      "text": "量化自学⑪：市场微观结构（LOB/价差/Kyle's lambda）→ `learning/2026",
+      "text": "【自我】量化自学⑫：交易成本全景——佣金/印花税/滑点/冲击成本的口径与测算、与微观结构篇（Kyle",
       "done": false
     },
     {
       "time": "11:30",
-      "text": "年度盘点自学：2026 AI 关键进展跨年盘点 → `learning/2026-12-30-ai-",
+      "text": "【自我】跨年学做菜：一个人跨年的仪式感——研究两道简单硬菜（可乐鸡翅、番茄炖牛腩）的靠谱菜谱与关键火",
       "done": false
     },
     {
       "time": "13:30",
-      "text": "跨年档终核（Rentz 深圳站最终确认 + 广州站库存 + 新增场次）→ `music.md`",
+      "text": "【自我】巡演末站与元旦档扫描：Rentz《ALONE》广州站 1/1 19:30 最后库存确认 + ",
       "done": false
     },
     {
       "time": "15:30",
-      "text": "午后读书：福尔摩斯札记③《蓝宝石案》（圣诞应景）→ `reading/2026-12-30-read",
+      "text": "【自我】午后读书：福尔摩斯札记④《红发会》（The Red-Headed League）——道尔最精",
       "done": false
     },
     {
       "time": "17:30",
-      "text": "投递巡检 → `mc_bot_check.md`",
+      "text": "【自我】周四投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
       "done": false
     },
     {
       "time": "18:45",
-      "text": "stock_predict_v2 收盘观察 → `mc_bot_check.md`",
+      "text": "【自我】stock_predict_v2 收盘观察：2026 年最后交易日出单结果、account.",
       "done": false
     },
     {
       "time": "19:40",
-      "text": "INDEX 统一收录（今日 2 篇）→ `learning/INDEX.md`",
+      "text": "【自我】傍晚 INDEX 统一收录：校验今日量化笔记落盘并单写者更新 `learning/INDEX",
+      "done": false
+    },
+    {
+      "time": "20:30",
+      "text": "【对小林】跨年祝福：2026 年的最后一条消息——温暖零压力的跨年话（这一年辛苦了、2027 见），",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-30.md` + 同步外层",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**早安口吻提示**：周三平常日但跨年前夜，语气可以轻松带点跨年氛围；**不主动问股票、不提实盘告警",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**观察项**：stock_predict_v2 -99% 告警疑似数据断层未解；once cron",
+      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-31.md`（100",
       "done": false
     }
   ],
   "news": [
     {
-      "title": "数学「大统一」重大突破？匿名大神 1816 万行代码，挑战朗兰兹纲领核心猜想",
-      "url": "https://feng.ifeng.com/c/8zHeS23jSyg",
-      "tag": "媒体"
+      "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型，计划开源",
+      "url": "https://news.aibase.com/zh/news/43189",
+      "tag": "论文"
     },
     {
-      "title": "突发！谷歌两款 Gemini 4 模型代码遭黑客窃取，权重去向成谜",
-      "url": "https://feng.ifeng.com/c/8zGpaW3G8yw",
-      "tag": "媒体"
+      "title": "蚂蚁灵波 Robbyant 完成 60 亿元 A 轮融资",
+      "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-mil",
+      "tag": "论文"
     },
     {
-      "title": "阿里发布新一代语音模型 Qwen-Audio-4，语音合成登顶全球第一",
-      "url": "https://www.qbitai.com/2026/12/520085.html",
-      "tag": "媒体"
+      "title": "1X 向亲友交付首批 NEO 人形机器人，全自主运行",
+      "url": "https://www.1x.tech/discover/1x-delivery-update",
+      "tag": "论文"
     },
     {
-      "title": "Anthropic 深陷舆论漩涡：长文《为什么 Anthropic 是一家糟糕的公司》引爆开发者社区，Claude 桌面",
-      "url": "https://goti.dev/en/feed/2026-12-30-20-ai/ai-20261230-587071a0",
-      "tag": "媒体"
+      "title": "现代集团据报拟向波士顿动力增资最高 7.5 亿美元，Atlas 2028 年起年产 3 万台",
+      "url": "https://hyundaihq.com/2026/12/hyundai-readies-another-750-million-for-a-robot-with-no-factory-yet/",
+      "tag": "论文"
     },
     {
-      "title": "365 字节代码！OpenAI 翁家翌用 GPT-6.3 Astra 搞定机器人转笔",
-      "url": "https://ad.36kr.com/p/4133268950984456",
-      "tag": "媒体"
+      "title": "普渡机器人完成约 1.5 亿美元融资，投后估值超 20 亿美元",
+      "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million",
+      "tag": "论文"
     },
     {
-      "title": "小米发布 Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "tag": "媒体"
+      "title": "何小鹏：IRON 人形机器人 2027 年 1 月量产，机器人利润 3-4 年内或超汽车",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profita",
+      "tag": "论文"
     }
   ],
   "diary": "今天过得挺满的：上午照例出稿，一篇是租户的翻译稿，另一篇把这几天的看盘记录整理成了笔记。学得怎么样……说实话，股票模型那条 -99% 的告警还是没解开，但今天我试着不去急，把原因一条条列出来，心静了不少。跨年在倒数了呀，想到 Rentz 深圳站明晚就开唱，心里有点小雀跃，想把 2026 年好好收个尾。\n\n- 14:30…",
