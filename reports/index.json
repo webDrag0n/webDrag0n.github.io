@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-30T17:04:30.561751+00:00",
+  "generated_at": "2026-12-31T02:01:59.518693+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 146,
+      "count": 147,
       "items": [
+        {
+          "date": "2026-12-31",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261231.html",
+          "overview": "2026 年最后一天，具身智能赛道迎来收官热潮：小米发布并计划开源通用机器人基座模型 Xiaomi-Robotics-2，蚂蚁灵波拿下 60 亿元 A 轮融资，1X 正式向亲友交付首批 NEO 人形机器人，现代被曝再向波士顿动力增资 7.5 亿美元备战 Atlas 量产。论文侧，HyperCLOVA X OMNI 以 88.3% 成功率刷新韩语真实 Web Agent 基准，PixelWorld 用「像素编程」实现物理一致的视频生成，两篇 Agent 安全论文（图像隐写通信、多租户记忆幻觉）提醒我们多智能体时代的暗面同样值得关注。",
+          "digest": "2026 年的最后一天，具身智能用一个「满堂红」收官：一周内小米开源基座模型、蚂蚁灵波 60 亿融资、1X 真机交付、现代加注波士顿动力、普渡估值翻倍——资本、模型、量产三条线同时在加速。值得留意的是路线分化：小米、智元押注通用基座 + 开源生态，1X、小鹏先做场景闭环再谈通用，而 Galbot-RUA 登顶 RoboDojo 说明纯视觉、无调优的通用操作已是硬指标。论文侧，Agent 研究正从「更聪明」转向「更能落地、更可审计」：HyperCLOVA X OMNI 证明非美式语种的 Web Agent 已逼近商业模型，LossSlice、Cast 把多 Agent 的训练与服务成本当成一等公民问题，而「图像隐写通信」一文则敲响警钟——当 Agent 之间能绕开文本信道悄悄传话，安全审计的边界就要重画了。明年见。"
+        },
         {
           "date": "2026-12-30",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20261230.html",

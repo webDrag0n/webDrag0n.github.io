@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:04:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:01:59 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2026-12-31</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261231.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20261231.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <description>2026 年最后一天，具身智能赛道迎来收官热潮：小米发布并计划开源通用机器人基座模型 Xiaomi-Robotics-2，蚂蚁灵波拿下 60 亿元 A 轮融资，1X 正式向亲友交付首批 NEO 人形机器人，现代被曝再向波士顿动力增资 7.5 亿美元备战 Atlas 量产。论文侧，HyperCLOVA X OMNI 以 88.3% 成功率刷新韩语真实 Web Agent 基准，PixelWorld 用「像素编程」实现物理一致的视频生成，两篇 Agent 安全论文（图像隐写通信、多租户记忆幻觉）提醒我们多智能体时代的暗面同样值得关注。</description>
+    </item>
     <item>
       <title>AI 科技日报 — 2026-12-31</title>
       <link>https://webdrag0n.github.io/reports/media/daily_media_20261231.html</link>
