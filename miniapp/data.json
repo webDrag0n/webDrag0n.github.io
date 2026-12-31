@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:41",
+  "updated_at": "20:31",
   "weather": {
     "main": "22°C Patchy rain nearby",
     "sub": "今日 18~23°C，湿度 81%，体感 24°C"
@@ -43,7 +43,7 @@
     {
       "time": "20:30",
       "text": "【对小林】跨年祝福：2026 年的最后一条消息——温暖零压力的跨年话（这一年辛苦了、2027 见），",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
