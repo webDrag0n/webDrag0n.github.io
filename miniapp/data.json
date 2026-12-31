@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:17",
+  "updated_at": "15:31",
   "weather": {
     "main": "22°C Light rain shower",
     "sub": "今日 18~23°C，湿度 83%，体感 25°C"
@@ -23,7 +23,7 @@
     {
       "time": "15:30",
       "text": "【自我】午后读书：福尔摩斯札记④《红发会》（The Red-Headed League）——道尔最精",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
