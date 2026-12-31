@@ -1,54 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "00:15",
   "weather": {
-    "main": "21°C Patchy rain nearby",
-    "sub": "今日 18~23°C，湿度 84%，体感 22°C"
+    "main": "18°C Patchy rain nearby",
+    "sub": "今日 18~23°C，湿度 74%，体感 16°C"
   },
   "todos": [
     {
-      "time": "10:15",
-      "text": "【自我】量化自学⑫：交易成本全景——佣金/印花税/滑点/冲击成本的口径与测算、与微观结构篇（Kyle",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-30 周三）9 项特别规划全部闭环——微观结构、年度盘点两篇笔记落盘并",
+      "done": false
     },
     {
-      "time": "11:30",
-      "text": "【自我】跨年学做菜：一个人跨年的仪式感——研究两道简单硬菜（可乐鸡翅、番茄炖牛腩）的靠谱菜谱与关键火",
-      "done": true
+      "time": "",
+      "text": "**今天共 9 项特别规划（对小林 1 条 + 自我 8 项）**，常驻 07:45/08:00/1",
+      "done": false
     },
     {
-      "time": "13:30",
-      "text": "【自我】巡演末站与元旦档扫描：Rentz《ALONE》广州站 1/1 19:30 最后库存确认 + ",
-      "done": true
-    },
-    {
-      "time": "15:30",
-      "text": "【自我】午后读书：福尔摩斯札记④《红发会》（The Red-Headed League）——道尔最精",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周四投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "18:45",
-      "text": "【自我】stock_predict_v2 收盘观察：2026 年最后交易日出单结果、account.",
-      "done": true
-    },
-    {
-      "time": "19:40",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日量化笔记落盘并单写者更新 `learning/INDEX",
-      "done": true
+      "time": "",
+      "text": "**对小林（1 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】跨年祝福：2026 年的最后一条消息——温暖零压力的跨年话（这一年辛苦了、2027 见），",
-      "done": true
+      "text": "跨年祝福：2026 年最后一条消息，温暖零压力（这一年辛苦了、2027 见）+ 顺带 Rentz 广",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（8 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:15",
+      "text": "量化自学⑫：交易成本全景 → `learning/2026-12-31-trading-costs.",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "跨年学做菜：可乐鸡翅 + 番茄炖牛腩 → `learning/2026-12-31-cooking.",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "巡演末站与元旦档扫描（Rentz 广州 1/1 最终库存 + 广深 1/02–1/04 口味向新场）",
+      "done": false
+    },
+    {
+      "time": "15:30",
+      "text": "午后读书：福尔摩斯札记④《红发会》→ `reading/2026-12-31-reading.md`",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "18:45",
+      "text": "stock_predict_v2 收官收盘观察（2026 最后交易日）→ `mc_bot_check",
+      "done": false
+    },
+    {
+      "time": "19:40",
+      "text": "INDEX 统一收录 → `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2026-12-31.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2026-12-31.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**口吻提示**：跨年夜，早安/晚间消息可自然带跨年氛围；**不主动问股票、不提实盘告警**（他 1",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**观察项**：stock_predict_v2 -99% 告警未解（account.csv 停 1",
+      "done": false
     }
   ],
   "news": [
