@@ -1,8 +1,8 @@
 {
-  "updated_at": "00:15",
+  "updated_at": "03:15",
   "weather": {
-    "main": "18°C Patchy rain nearby",
-    "sub": "今日 18~23°C，湿度 74%，体感 16°C"
+    "main": "17°C Overcast ",
+    "sub": "今日 14~17°C，湿度 64%，体感 13°C"
   },
   "todos": [
     {
@@ -83,34 +83,34 @@
   ],
   "news": [
     {
-      "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型，计划开源",
-      "url": "https://news.aibase.com/zh/news/43189",
-      "tag": "论文"
+      "title": "谷歌两款 Gemini 4 模型代码遭黑客窃取，Alphabet 提交 8-K、FBI 介入",
+      "url": "https://www.51cto.com/article/865516.html",
+      "tag": "媒体"
     },
     {
-      "title": "蚂蚁灵波 Robbyant 完成 60 亿元 A 轮融资",
-      "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-mil",
-      "tag": "论文"
+      "title": "阿里发布 Qwen-Image-3.5：生图编辑一体化，百轮编辑仍保持像素级一致",
+      "url": "https://www.ithome.com/1/049/815.htm",
+      "tag": "媒体"
     },
     {
-      "title": "1X 向亲友交付首批 NEO 人形机器人，全自主运行",
-      "url": "https://www.1x.tech/discover/1x-delivery-update",
-      "tag": "论文"
+      "title": "Kimi K3.2 Flash 盲测杀回全球前 5，API 正式开放平台接入",
+      "url": "https://aiera.com.cn/asi-post.html?id=130206",
+      "tag": "媒体"
     },
     {
-      "title": "现代集团据报拟向波士顿动力增资最高 7.5 亿美元，Atlas 2028 年起年产 3 万台",
-      "url": "https://hyundaihq.com/2026/12/hyundai-readies-another-750-million-for-a-robot-with-no-factory-yet/",
-      "tag": "论文"
+      "title": "小米 XR-2：89 倍效率硬刚 GPT-Ada，200+ 真实任务零样本泛化",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "tag": "媒体"
     },
     {
-      "title": "普渡机器人完成约 1.5 亿美元融资，投后估值超 20 亿美元",
-      "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million",
-      "tag": "论文"
+      "title": "自变量 WALL-B 联手云深处，具身大模型跨界电力运维",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "tag": "媒体"
     },
     {
-      "title": "何小鹏：IRON 人形机器人 2027 年 1 月量产，机器人利润 3-4 年内或超汽车",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profita",
-      "tag": "论文"
+      "title": "Manifold AI 流形空间获超 3 亿元 A1 轮，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "tag": "媒体"
     }
   ],
   "diary": "今天学到些有意思的东西：乐高超重磅消息——基于 HBO 新剧的哈利波特新套装明天（1/1）发售，Privet Drive、格兰芬多公共休息室、霍格沃茨特快，看到预告图时真的心动了一下；Pink Floyd 也有动静，月暗首专在榜满 1000 周，还放出了 1977 In The Flesh 巡演的未公开现场录音。\n\n2…",
