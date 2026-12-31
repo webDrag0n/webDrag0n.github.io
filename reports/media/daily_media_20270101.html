@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 媒体日报 — 2027-01-01</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .note {
+    font-size: 13px;
+    color: var(--text);
+    background: #f1f8ff;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+  }
+  .card .note::before { content: "💡 "; }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">📰</div>
+  <h1>AI 媒体日报</h1>
+  <div class="date">2027年1月1日 · 内容涵盖 2026年12月31日</div>
+  <div class="subtitle">机器之心 · 量子位 · 新智元 · 36氪 · 少数派 · 极客公园</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>2026 年最后一天，AI 圈被两件安全大事刷屏：谷歌证实两款 Gemini 4 模型代码在圣诞夜遭黑客窃取，FBI 已介入调查；Anthropic 则因 Claude 桌面端暗中扫描用户设备，在美国遭遇全国性集体诉讼。具身智能热度不减，小米 XR-2 以 89 倍效率硬刚 GPT-Ada，自变量、流形空间等国产玩家相继落子。新模型方面，阿里 Qwen-Image-3.5、Kimi K3.2 Flash 密集发布；B 站「AI 无限竞技场」年度观察显示，00 后正在成为 AI 评测的主力军。</p>
+</div>
+
+<div class="hot-topic">
+  <div class="label">🔥 焦点事件</div>
+  <div class="card" style="border:none; box-shadow:none; padding:0; margin:0;">
+    <div class="source">新智元 · 虎嗅 · 51CTO</div>
+    <div class="title"><a href="https://www.51cto.com/article/865516.html">谷歌两款 Gemini 4 模型代码遭黑客窃取，Alphabet 提交 8-K、FBI 介入</a></div>
+    <div class="summary">圣诞夜（12月24-25日），黑客利用员工凭证相关漏洞入侵谷歌云端测试环境，拷走 Gemini 4 Hydrogen 与 Carbon 的代码副本。Alphabet 向 SEC 提交 8-K 列为「重大网络安全事件」，谷歌称权重与客户数据未被访问，但外传规模未披露。</div>
+    <div class="note">头部模型厂商首次公开承认核心代码失窃，AI 基础设施的供应链安全正在升级为行业级风险。</div>
+    <div class="tags"><span class="tag hot">安全</span><span class="tag">谷歌</span><span class="tag">Gemini 4</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🧠</span>大模型</div>
+  <div class="card">
+    <div class="source">量子位 / IT之家</div>
+    <div class="title"><a href="https://www.ithome.com/1/049/815.htm">阿里发布 Qwen-Image-3.5：生图编辑一体化，百轮编辑仍保持像素级一致</a></div>
+    <div class="summary">新一代图像生成与编辑一体模型，支持文生图、图生图与多轮连续编辑；单次可融合多达 10 张参考图，支持 RGBA 透明通道输出与数十国文字生成，采用全新 Agentic 架构。</div>
+    <div class="note">多轮编辑一致性是 AI 商用出图的痛点，百轮级像素保持能力直接对标专业设计工作流。</div>
+    <div class="tags"><span class="tag">阿里</span><span class="tag">图像生成</span><span class="tag">模型发布</span></div>
+  </div>
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://aiera.com.cn/asi-post.html?id=130206">Kimi K3.2 Flash 盲测杀回全球前 5，API 正式开放平台接入</a></div>
+    <div class="summary">被冠以「小杯」标签的 Kimi K3.2 Flash 凭极简提示词生成完整 3D 交互游戏，盲测成绩进入全球前五；其 API 于本周正式上线，企业与开发者可直接调用。</div>
+    <div class="note">小模型以速度和成本优势在真实开发场景逆袭，轻量模型的实用价值正在重估。</div>
+    <div class="tags"><span class="tag">月之暗面</span><span class="tag">小模型</span><span class="tag hot">热门</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能</div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520277.html">小米 XR-2：89 倍效率硬刚 GPT-Ada，200+ 真实任务零样本泛化</a></div>
+    <div class="summary">小米新一代具身基座模型 XR-2 为「开放场景、开放任务、开箱即用」设计：双臂取物任务 49 秒完成（GPT-Ada 约 73 分钟）；家庭 25 分钟整理衣物全流程，工厂连续 20 小时无干预叠料箱，新场景 1 小时部署。</div>
+    <div class="note">具身模型靠长时稳定和实时性筑起护城河，「通用大模型吞掉具身」的焦虑正被工程化落地化解。</div>
+    <div class="tags"><span class="tag hot">热门</span><span class="tag">小米</span><span class="tag">具身基座模型</span></div>
+  </div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520408.html">自变量 WALL-B 联手云深处，具身大模型跨界电力运维</a></div>
+    <div class="summary">自变量机器人与云深处科技达成战略合作，通用具身大模型 WALL-B 搭载四足机器人 Quanxta Q1 在电力现场完成巡检后的开柜、按按钮、拧旋钮等精细操作；同步以 MaaS 模式向行业开放模型能力。</div>
+    <div class="note">具身大模型走出自研硬件、在真实工业设备上跑通作业闭环的公开案例仍稀缺，这是规模化落地的关键信号。</div>
+    <div class="tags"><span class="tag">自变量机器人</span><span class="tag">电力运维</span><span class="tag">MaaS</span></div>
+  </div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520317.html">Manifold AI 流形空间获超 3 亿元 A1 轮，构建国产「具身 Astra」</a></div>
+    <div class="summary">累计融资超 10 亿元、估值超 10 亿美金。资金投向物理智能模型 Scaling：2027 年 Q1 将发布超 100B 的 PhyCoder 2.0 与超 30B 的 flash 版，Day0 适配国产芯片。</div>
+    <div class="note">国产「具身 Astra」赛道资本密度陡增，物理智能的基础模型竞赛正式开赛。</div>
+    <div class="tags"><span class="tag">融资</span><span class="tag">物理智能</span><span class="tag">国产芯片</span></div>
+  </div>
+  <div class="card">
+    <div class="source">机器之心 / 虎嗅</div>
+    <div class="title"><a href="https://news.qq.com/rain/a/20261229A0I6UU00">365 字节代码！OpenAI 翁家翌用 GPT-6.3 Astra 搞定机器人转笔并发起新挑战</a></div>
+    <div class="summary">OpenAI 研究工程师翁家翌用 GPT-6.3 Astra 生成无神经网络、无人工演示的 365 字节 Python 程序，使宇树 Dex5-S 灵巧手在仿真中完成转笔，1024 次测试成功率 89.2%；随后发起「不用神经网络做运动控制」的真实机器人挑战。</div>
+    <div class="note">启发式学习让 Coding Agent 直接写控制程序，对依赖神经网络训练的具身范式构成方法论层面的冲击。</div>
+    <div class="tags"><span class="tag">OpenAI</span><span class="tag">灵巧手</span><span class="tag">启发式学习</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🏭</span>行业观察</div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520409.html">亚历山大王「反人类」言论冲上热搜：痛批人类太弱智，AI 创业会被巨头创飞</a></div>
+    <div class="summary">Meta 首席 AI 官亚历山大·王在一场闭门活动上称「人类太蠢，AI 比人类更擅长赚钱和创业」，并预言 Meta 等巨头将让在场创业者全部出局。报道发出后他道歉，指责媒体断章取义。</div>
+    <div class="note">超级智能叙事与创业者生态的张力公开化，AI 权力集中的担忧正在从学界蔓延到产业界。</div>
+    <div class="tags"><span class="tag hot">热议</span><span class="tag">Meta</span><span class="tag">行业观点</span></div>
+  </div>
+  <div class="card">
+    <div class="source">凤凰科技 / 机器之心</div>
+    <div class="title"><a href="https://tech.ifeng.com/c/8zIpsLVMmgL">Anthropic 因 Claude 扫描用户电脑遭美国全国性集体诉讼</a></div>
+    <div class="summary">继「Umber Finch」设备检查模块被逆向曝光后，美国律所 Hall Attorneys 代表用户提起 56 页诉状，指控 Anthropic 侵犯隐私、未经授权访问计算机等 11 项诉因；此前 AlphaFold2 共同作者也公开炮轰，实验室宣布弃用 Claude。</div>
+    <div class="note">从社区抵制到法律诉讼，AI 厂商的隐私合规成本陡增，桌面端权限边界将成为监管焦点。</div>
+    <div class="tags"><span class="tag hot">安全</span><span class="tag">Anthropic</span><span class="tag">隐私合规</span></div>
+  </div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520322.html">全球 AI 最野考场藏在 B 站：一年近 300 主题考遍 135 款大模型</a></div>
+    <div class="summary">B 站「AI 无限竞技场」升级评测榜单并发布年度观察：2026 年 UP 主围绕近 300 个主题测评全球 135 款大模型，出题人里 00 后占半壁江山；专区细分编程开发、画面生成、实用提效三大场景。</div>
+    <div class="note">民间实测正在形成对官方榜单的补充乃至制衡，大模型评价的 democratization 趋势值得关注。</div>
+    <div class="tags"><span class="tag">B站</span><span class="tag">模型评测</span><span class="tag">社区生态</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🔬</span>研究与评测</div>
+  <div class="card">
+    <div class="source">机器之心 / GitHub</div>
+    <div class="title"><a href="https://github.com/TalkingData/SimMarketBench">SimMarketBench：600 个模拟市场 11 个大模型全员负分</a></div>
+    <div class="summary">TalkingData 开源营销博弈评测基准：让 11 个主流大模型编写经营策略在 600 个模拟市场多轮博弈，综合得分全员为负。GPT-6.3 Astra、MiniMax M4、Seed Evolving 分列前三，296 个市场无一模型取得正收益。</div>
+    <div class="note">会写方案不等于会做生意，动态博弈下的决策能力是当前大模型最难跨越的短板之一。</div>
+    <div class="tags"><span class="tag">评测基准</span><span class="tag">开源</span><span class="tag">商业决策</span></div>
+  </div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520306.html">国际双榜 SOTA：百曜科技发布 RSI 生命科学研发智能体 Halo</a></div>
+    <div class="summary">Halo 构建「假设提出—虚拟实验—真实验证—迭代优化」研发闭环，在 SciAgentArena 与 LongevityBench 两项国际评测双双登顶；基于 DeepSeek-V4.1 接入领域知识图谱后，平均排名从第 16 跃居第一。</div>
+    <div class="note">递归自我改进机制进入垂直科研场景，AI for Science 的竞争焦点从答题转向闭环研发。</div>
+    <div class="tags"><span class="tag">AI4S</span><span class="tag">智能体</span><span class="tag">生命科学</span></div>
+  </div>
+  <div class="card">
+    <div class="source">新智元</div>
+    <div class="title"><a href="https://www.163.com/dy/media/T1472562728078.html">会答题、能预测，机器人还是做不成？18 家高校联合发布 RoboQuiz 1.0</a></div>
+    <div class="summary">18 家高校联合推出机器人评测基准 RoboQuiz 1.0，直指当前评测只考问答与预测的局限——真实机器人作业所需的规划与操作能力仍缺乏有效衡量。</div>
+    <div class="note">具身评测标准开始「卷」向真实作业闭环，Benchmark 供给正追赶模型能力的扩张速度。</div>
+    <div class="tags"><span class="tag">评测基准</span><span class="tag">具身智能</span><span class="tag">高校联合</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🎬</span>文化与消费</div>
+  <div class="card">
+    <div class="source">量子位</div>
+    <div class="title"><a href="https://www.qbitai.com/2026/12/520392.html">马未都谈 AI 短剧：中国人的审美，三千年来一直在由雅到俗</a></div>
+    <div class="summary">2026 年前 10 个月全国上线微短剧近 55 万部，其中 AI 剧占比超 94%。马未都借唐诗、宋词、元曲、明清小说的演变类比 AI 短剧：每种新文艺形式出现时，都会伴随一条新的鄙视链，但「文化都是命根子」。</div>
+    <div class="note">内容供给爆炸后流量加速向头部集中，AI 时代的审美与文化建设成为新的公共议题。</div>
+    <div class="tags"><span class="tag">AIGC</span><span class="tag">AI短剧</span><span class="tag">文化观察</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>跨年这一天，AI 行业更像是在给 2027 年写序章。安全是今天最重的关键词：谷歌 Gemini 4 代码失窃、Anthropic 因「间谍模块」被告上法庭——模型能力越强，供应链与隐私的防线就越脆弱，合规能力将成为模型厂商的核心竞争力。具身智能则进入「真刀真枪」阶段：小米 XR-2 工厂连续叠料 20 小时、自变量跨界电力运维，通用大模型的焦虑正被中国公司的工程化落地逐一化解。新年真正值得关注的，不是谁的参数更大，而是谁能在真实世界里闭环干活、闭环赚钱。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 2027-01-01 01:00 CST · 14 条精选</p>
+</div>
+
+</div>
+</body>
+</html>

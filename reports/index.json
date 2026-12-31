@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2026-12-31T02:01:59.518693+00:00",
+  "generated_at": "2026-12-31T17:05:58.406678+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -892,8 +892,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 142,
+      "count": 143,
       "items": [
+        {
+          "date": "2027-01-01",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20270101.html",
+          "overview": "2026 年最后一天，AI 圈被两件安全大事刷屏：谷歌证实两款 Gemini 4 模型代码在圣诞夜遭黑客窃取，FBI 已介入调查；Anthropic 则因 Claude 桌面端暗中扫描用户设备，在美国遭遇全国性集体诉讼。具身智能热度不减，小米 XR-2 以 89 倍效率硬刚 GPT-Ada，自变量、流形空间等国产玩家相继落子。新模型方面，阿里 Qwen-Image-3.5、Kimi K3.2 Flash 密集发布；B 站「AI 无限竞技场」年度观察显示，00 后正在成为 AI 评测的主力军。",
+          "digest": "跨年这一天，AI 行业更像是在给 2027 年写序章。安全是今天最重的关键词：谷歌 Gemini 4 代码失窃、Anthropic 因「间谍模块」被告上法庭——模型能力越强，供应链与隐私的防线就越脆弱，合规能力将成为模型厂商的核心竞争力。具身智能则进入「真刀真枪」阶段：小米 XR-2 工厂连续叠料 20 小时、自变量跨界电力运维，通用大模型的焦虑正被中国公司的工程化落地逐一化解。新年真正值得关注的，不是谁的参数更大，而是谁能在真实世界里闭环干活、闭环赚钱。"
+        },
         {
           "date": "2026-12-31",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20261231.html",

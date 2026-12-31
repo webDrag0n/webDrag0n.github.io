@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:05:58 +0000</lastBuildDate>
+    <item>
+      <title>AI 科技日报 — 2027-01-01</title>
+      <link>https://webdrag0n.github.io/reports/media/daily_media_20270101.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/media/daily_media_20270101.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <description>2026 年最后一天，AI 圈被两件安全大事刷屏：谷歌证实两款 Gemini 4 模型代码在圣诞夜遭黑客窃取，FBI 已介入调查；Anthropic 则因 Claude 桌面端暗中扫描用户设备，在美国遭遇全国性集体诉讼。具身智能热度不减，小米 XR-2 以 89 倍效率硬刚 GPT-Ada，自变量、流形空间等国产玩家相继落子。新模型方面，阿里 Qwen-Image-3.5、Kimi K3.2 Flash 密集发布；B 站「AI 无限竞技场」年度观察显示，00 后正在成为 AI 评测的主力军。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2026-12-31</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20261231.html</link>
