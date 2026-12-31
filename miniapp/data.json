@@ -1,8 +1,8 @@
 {
-  "updated_at": "10:22",
+  "updated_at": "11:31",
   "weather": {
-    "main": "20°C Light drizzle",
-    "sub": "今日 18~23°C，湿度 95%，体感 22°C"
+    "main": "21°C Light drizzle",
+    "sub": "今日 18~23°C，湿度 90%，体感 24°C"
   },
   "todos": [
     {
@@ -13,7 +13,7 @@
     {
       "time": "11:30",
       "text": "【自我】跨年学做菜：一个人跨年的仪式感——研究两道简单硬菜（可乐鸡翅、番茄炖牛腩）的靠谱菜谱与关键火",
-      "done": false
+      "done": true
     },
     {
       "time": "13:30",
