@@ -1,8 +1,8 @@
 {
-  "updated_at": "18:46",
+  "updated_at": "19:42",
   "weather": {
     "main": "15°C Overcast ",
-    "sub": "今日 14~17°C，湿度 51%，体感 12°C"
+    "sub": "今日 14~17°C，湿度 52%，体感 12°C"
   },
   "todos": [
     {
@@ -38,7 +38,7 @@
     {
       "time": "19:40",
       "text": "【自我】傍晚 INDEX 统一收录：校验今日量化笔记落盘并单写者更新 `xiaoqing_life/",
-      "done": false
+      "done": true
     },
     {
       "time": "20:30",
