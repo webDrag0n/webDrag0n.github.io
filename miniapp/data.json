@@ -1,8 +1,8 @@
 {
-  "updated_at": "15:33",
+  "updated_at": "17:31",
   "weather": {
     "main": "15°C Overcast ",
-    "sub": "今日 14~17°C，湿度 51%，体感 11°C"
+    "sub": "今日 14~17°C，湿度 51%，体感 12°C"
   },
   "todos": [
     {
@@ -28,7 +28,7 @@
     {
       "time": "17:30",
       "text": "【自我】周五投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": false
+      "done": true
     },
     {
       "time": "18:45",
