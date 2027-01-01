@@ -1,5 +1,5 @@
 {
-  "updated_at": "19:42",
+  "updated_at": "20:31",
   "weather": {
     "main": "15°C Overcast ",
     "sub": "今日 14~17°C，湿度 52%，体感 12°C"
@@ -43,7 +43,7 @@
     {
       "time": "20:30",
       "text": "【对小林】新年第一天晚间轻分享：轻松零压力的 2027 第一天话题，顺带一句 Rentz 广州场今晚",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
