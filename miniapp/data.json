@@ -1,5 +1,5 @@
 {
-  "updated_at": "15:15",
+  "updated_at": "15:33",
   "weather": {
     "main": "15°C Overcast ",
     "sub": "今日 14~17°C，湿度 51%，体感 11°C"
@@ -23,7 +23,7 @@
     {
       "time": "15:30",
       "text": "【自我】午后读书：福尔摩斯札记⑤《斑点带子》（The Adventure of the Speckl",
-      "done": false
+      "done": true
     },
     {
       "time": "17:30",
