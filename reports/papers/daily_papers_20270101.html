@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 日报 — 2027年1月1日</title>
+<style>
+  :root {
+    --bg: #f8f9fa;
+    --card-bg: #ffffff;
+    --text: #2d3436;
+    --text-secondary: #636e72;
+    --accent: #0984e3;
+    --border: #dfe6e9;
+    --tag-bg: #e8f4fd;
+    --tag-text: #0984e3;
+    --highlight: #ffeaa7;
+    --danger: #d63031;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 40px 20px;
+  }
+  .container { max-width: 800px; margin: 0 auto; }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 20px 30px;
+    margin-bottom: 30px;
+  }
+  .header .icon { font-size: 48px; margin-bottom: 12px; }
+  .header h1 { font-size: 28px; font-weight: 700; color: var(--text); }
+  .header .date { font-size: 14px; color: var(--text-secondary); margin-top: 8px; }
+  .header .subtitle { font-size: 14px; color: var(--text-secondary); margin-top: 4px; }
+
+  /* Summary Banner */
+  .summary-banner {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .summary-banner p { font-size: 15px; color: var(--text); }
+
+  /* Section */
+  .section { margin-bottom: 32px; }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--border);
+  }
+  .section-title .emoji { margin-right: 6px; }
+
+  /* Cards */
+  .card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    border: 1px solid var(--border);
+  }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card .source {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+  }
+  .card .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .card .title a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .card .title a:hover { text-decoration: underline; }
+  .card .summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .card .tag {
+    font-size: 12px;
+    padding: 2px 10px;
+    border-radius: 12px;
+    background: var(--tag-bg);
+    color: var(--tag-text);
+  }
+  .card .tag.hot {
+    background: #ffeaa7;
+    color: #d63031;
+    font-weight: 600;
+  }
+
+  /* Hot Topic Highlight */
+  .hot-topic {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+  }
+  .hot-topic .label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #e17055;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  /* Insights */
+  .insights {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+  .insights h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .insights p { font-size: 14px; color: var(--text-secondary); line-height: 1.9; }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #b2bec3;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="icon">🤖</div>
+  <h1>AI 日报 · 大模型与具身智能</h1>
+  <div class="date">2027年1月1日 星期四</div>
+  <div class="subtitle">论文 · 开源 · 机器人产业动态</div>
+</div>
+
+<div class="summary-banner">
+  <p><strong>📌 今日速览：</strong>2026 年最后一天，具身智能赛道迎来爆发式收官：小米发布新一代通用机器人基座模型 Xiaomi-Robotics-2 并计划开源，现代汽车被曝将向波士顿动力增资最高 7.5 亿美元备战 Atlas 量产，普渡、蚂蚁灵波先后完成巨额融资。研究侧，「循环（looped）架构」成为新热点——气象模型 Loocas 用 9.9M 参数循环复用逼近大模型效果，两篇论文同时揭示循环语言模型在遗忘与后训练适配上的新特性；AnthroVLA 与 QMimic 则把人形机器人的全身协调与动作追踪又往前推了一步。</p>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🤖</span>具身智能 · 机器人产业动态</div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 热点 · 基座模型</div>
+    <div class="title"><a href="https://news.aibase.com/zh/news/43189">小米发布新一代通用机器人基座模型 Xiaomi-Robotics-2，计划开源</a></div>
+    <div class="summary">以视觉语言模型为骨干、流匹配动作解码器，训练覆盖 20 多种机器人本体；仅凭自然语言即可完成 200 多项未见任务（48 项评测成功率 54.2%）。在小米汽车工厂，两台机器人 20 小时叠完 3294 个料箱；RoboCasa365 非智能体组第一（69.2%）。计划开源并提供 API，但未给出具体日期。<br>💡 解读：「一个模型适配多种本体 + 零样本泛化」已是 2026 年底基座模型的标配叙事，小米把工厂料箱这类真实场景数据作为卖点，开源承诺能否兑现将决定其生态影响力。</div>
+    <div class="tags"><span class="tag hot">开源计划</span><span class="tag">人形机器人</span><span class="tag">VLA</span></div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 热点 · 融资量产</div>
+    <div class="title"><a href="https://hyundaihq.com/2026/12/hyundai-readies-another-750-million-for-a-robot-with-no-factory-yet/">现代集团拟向波士顿动力增资最高约 7.5 亿美元，为 Atlas 量产铺路</a></div>
+    <div class="summary">韩媒报道现代最早 2027 年初通过配股增资最高 1 万亿韩元（约 7.5 亿美元）；另有消息称波士顿动力正筹备 Atlas 量产，2028 年目标年产 3 万台，未来数年向现代、起亚等工厂投放超 2.5 万台。<br>💡 解读：车厂把人形机器人当作「下一个产线劳动力」来输血，量产时间表（2028 年 3 万台）比大多数创业公司激进得多，产业落地竞赛进入资本密集期。</div>
+    <div class="tags"><span class="tag hot">量产</span><span class="tag">融资</span><span class="tag">现代 / 波士顿动力</span></div>
+  </div>
+
+  <div class="hot-topic">
+    <div class="label">🔥 热点 · 融资</div>
+    <div class="title"><a href="https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html">普渡机器人完成约 1.5 亿美元融资，投后估值超 20 亿美元</a></div>
+    <div class="summary">官方通稿确认本轮融资与估值（未披露投资方），资金用于新产品、扩产、研发与全球运营。公司称累计出货超 15 万台，覆盖 100 多个国家和地区。<br>💡 解读：商用服务机器人是少数有真实出货量和现金流的人形「近亲」赛道，普渡的估值锚对整个具身智能板块都有参照意义。</div>
+    <div class="tags"><span class="tag hot">融资</span><span class="tag">商用机器人</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-29 · TechNode</div>
+    <div class="title"><a href="https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/">蚂蚁灵波完成 60 亿元 A 轮融资</a></div>
+    <div class="summary">约 8.96 亿美元，20 余家机构参投（中国电信 AI 基金、深创投、联想创投、高瓴系、蚂蚁集团等），资金用于机器人模型研发与商业化。<br>💡 解读：A 轮即近 9 亿美元，说明头部资本已把「机器人大脑」视为下一个大模型级入口，竞争门槛被大幅抬高。</div>
+    <div class="tags"><span class="tag">融资</span><span class="tag">机器人大脑</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-29 · 1X 官方</div>
+    <div class="title"><a href="https://www.1x.tech/discover/1x-delivery-update">1X 向亲友用户交付首批 NEO 人形机器人，全面转向机载世界模型自主运行</a></div>
+    <div class="summary">首批 NEO 已在湾区交付给与员工相关的预订用户；远程专家模式已移除，世界模型直接在机载 NVIDIA Thor 上运行。2027 年起向开发者交付，普通家庭暂无时间表。<br>💡 解读：取消远程操控、完全依赖机载世界模型是一个标志性节点——「真自主」开始成为消费级人形产品的卖点而非软肋。</div>
+    <div class="tags"><span class="tag">产品交付</span><span class="tag">世界模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-29 · TechCrunch</div>
+    <div class="title"><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">何小鹏：IRON 将于 2027 年 1 月量产，3-4 年内机器人利润或超汽车</a></div>
+    <div class="summary">IRON 先面向门店、药房、博物馆等企业客户；约 75% 的汽车技术可复用于机器人，2027 年一季度前支持 30-40 种语言。<br>💡 解读：车企做机器人的最大优势是供应链与工程化复用，小鹏把量产节点定在一个月后，明年 1 月将是验证成色的第一个窗口。</div>
+    <div class="tags"><span class="tag">量产</span><span class="tag">小鹏</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-29 · Sina Finance</div>
+    <div class="title"><a href="https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfvach1220652.shtml">智平方发布并开源类脑具身大模型 AlphaBrain 2.0</a></div>
+    <div class="summary">官方称错误率较上一代降低 40%，RoboTwin 2.0 平均成功率 93.22%，优于 GR00T N1.7 与 π0.5，新增记忆模块和不确定性信号。（数据为公司自述，尚未给出仓库与许可证）<br>💡 解读：国产具身大模型迭代速度惊人，但「自称开源」却不见仓库的情况也不少见——兑现程度值得持续跟踪。</div>
+    <div class="tags"><span class="tag">开源</span><span class="tag">具身大模型</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-29 · DoNews</div>
+    <div class="title"><a href="https://www.donews.com/news/detail/1/6853370.html">银河通用 Galbot-RUA 以 95.65% 成功率登顶 RoboDojo 智能体榜</a></div>
+    <div class="summary">任务成功率领先第二名 12.84 个百分点，仅用三路 RGB 相机和机器人自身状态，不做任务专项调优。<br>💡 解读：纯视觉方案在通用操作基准上拉开两位数的差距，说明「感知-决策一体化」路线正在压缩对手的空间。</div>
+    <div class="tags"><span class="tag">基准测试</span><span class="tag">通用操作</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-30 · PR Newswire</div>
+    <div class="title"><a href="https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html">速腾聚创发布空间相机 SC1：面向机器学习的固态 RGB-D 相机</a></div>
+    <div class="summary">掌心大小，原生 30Hz RGB-D，深度精度约 5 毫米，量程 30 米，融合视场 120×90 度，功耗不超 5 瓦；合作伙伴将在 CES 2027 公布。<br>💡 解读：具身智能带火了上游传感器，「为机器人学习而生」的低功耗固态深度相机可能替代传统多目方案成为标配。</div>
+    <div class="tags"><span class="tag">传感器</span><span class="tag">新品发布</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">Robot Overflow · 12-31 · L'Informé</div>
+    <div class="title"><a href="https://www.linforme.com/tech-telecom/article/samsung-s-interesse-aux-robots-d-enchanted-tools_18611.html">传三星提出收购破产的 Enchanted Tools，阿布扎比公共基金亦参与竞购</a></div>
+    <div class="summary">三星已对处于破产程序的巴黎 Mirokaï 机器人厂商 Enchanted Tools 提出收购要约。（报价条款未披露）<br>💡 解读：明星人形创业公司破产被巨头接盘，赛道洗牌期开始——有场景、有金主的玩家才有资格留在牌桌上。</div>
+    <div class="tags"><span class="tag">并购</span><span class="tag">行业洗牌</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">📄</span>arXiv · 今日研究亮点</div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.49157 · cs.RO · 12-30</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.49157">AnthroVLA: Towards Human-Like Whole-Body Intelligence</a></div>
+    <div class="summary">针对人形机器人动作僵硬、动作块间停顿的问题，提出类人全身智能（WBI）系统：高层策略只预测手腕与脚踝的位姿（任务对手部接触和落脚点的约束），并在约 5 万小时第一视角视频上预训练。<br>💡 解读：把「全身协调」问题分解为关键末端点的预测，思路与人体运动控制研究高度呼应，是让机器人动作「像人」的关键一步。</div>
+    <div class="tags"><span class="tag">人形机器人</span><span class="tag">VLA</span><span class="tag">全身控制</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.49114 · cs.RO · 12-30（HuggingFace Daily）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.49114">QMimic: 无模型免策略 RL 实现简单快速的人形动作追踪</a></div>
+    <div class="summary">无需世界模型或可微仿真器，用无模型免策略 RL 在单张 RTX 5090 上 10 分钟内训练出可追踪 BONES-SEED 全部 129,514 个动作的单一策略（仿真 Unitree G1），精度与世界模型方法 MimicNow 相当。<br>💡 解读：动作追踪的训练成本被打到「一杯咖啡时间」，世界模型不再是必需品——数据规模 + 简单算法的组合拳正在改写人形 RL 的成本结构。</div>
+    <div class="tags"><span class="tag">强化学习</span><span class="tag">人形机器人</span><span class="tag hot">训练效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.48994 · cs.AI · 12-30（HF 热度 ⬆93）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.48994">Omni Agents' Last Exam：给多模态 Agent 的专业音视频「期末考试」</a></div>
+    <div class="summary">现有基准多停留在音视频问答或孤立媒体编辑，OmniALE 构建了 88 个长程专业音视频工作流任务，考察联合音画感知、工具编排与真实制作标准的端到端能力。<br>💡 解读：Agent 能力的下一步不是「答对题」而是「交付作品」——长程、多工具、有行业标准的工作流基准会成为 2027 年评测的主战场。</div>
+    <div class="tags"><span class="tag hot">高热度</span><span class="tag">多模态</span><span class="tag">Agent 评测</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.49145 · cs.LG / 气象 · 12-30（HuggingFace Daily）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.49145">Loocas：9.9M 参数的循环权重小网络做全球天气预报</a></div>
+    <div class="summary">与数值模式「反复应用同一组方程」类似，Loocas 每个预报步将大气状态 4 次通过同一组模块（2 个全球 Transformer 块 + 2 个卷积块），在 1.4° 全球网格上预测 69 个变量，仅用 9.9M 参数。<br>💡 解读：循环复用权重是当下架构研究的共同主题——用「深度换参数」在气象任务上首次逼近大模型的预报技巧，对端侧部署意义重大。</div>
+    <div class="tags"><span class="tag">循环架构</span><span class="tag">高效模型</span><span class="tag">AI4Science</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.49111 · cs.CL · 12-30（HuggingFace Daily）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.49111">Shared Weights, Uneven Forgetting：循环语言模型的遗忘并不均匀</a></div>
+    <div class="summary">循环 LM 通过重复应用同一层块扩展测试时计算。研究发现：即使权重共享，在某一循环步上用 NPO 等方法「忘掉」的事实，在其他循环步仍可能被召回——五种模型家族中四种存在该现象，且适用于预训练获得的知识。<br>💡 解读：这对机器遗忘（machine unlearning）的合规应用是个警示：只监督一个循环步并不等于真正擦除，循环模型的遗忘需要「逐层、逐步」验证。</div>
+    <div class="tags"><span class="tag">机器遗忘</span><span class="tag">循环架构</span><span class="tag">安全</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.48999 · cs.CL · 12-30（HuggingFace Daily）</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.48999">Reprise：把后训练的推理模型改造成循环模式</a></div>
+    <div class="summary">循环化以往要么从头训练、要么只适配 base 模型，难以企及后训练模型的水平。Reprise 提出将现有（指令微调/推理增强的）语言模型转换为循环模式的方法，兼顾参数效率与后训练能力保留。<br>💡 解读：让已经「会推理」的模型低成本获得「循环加深」的测试时扩展能力，是循环架构走向实用化的关键拼图。</div>
+    <div class="tags"><span class="tag">循环架构</span><span class="tag">推理模型</span><span class="tag">参数效率</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">arXiv:2612.49156 · q-bio.NC · 12-30</div>
+    <div class="title"><a href="https://arxiv.org/abs/2612.49156">PANEA：免微调的跨个体、跨任务、跨物种通用运动解码器</a></div>
+    <div class="summary">神经群体活动在不同个体/任务/会话间难以对齐，预训练运动解码器换对象就要重新微调。PANEA 结合上下文估计与群体功能反演，仅用几次配对校准试次即可适应全新被试（跨物种），无需任何权重更新。<br>💡 解读：「上下文校准替代微调」的思路正在从 NLP 扩散到神经科学——脑机接口的泛化瓶颈可能被 in-context learning 范式撬开。</div>
+    <div class="tags"><span class="tag">脑机接口</span><span class="tag">In-context Learning</span></div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title"><span class="emoji">🛠️</span>开源项目 · GitHub Trending</div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · OpenBMB</div>
+    <div class="title"><a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a></div>
+    <div class="summary">「See, listen, and speak while thinking and acting」——面壁智能的端侧全模态模型，支持视觉、语音、视频理解与生成的统一交互。<br>💡 解读：端侧全模态是 2027 年消费 AI 的必争之地，MiniCPM-o 系列一直是这条路线上的国产标杆之一。</div>
+    <div class="tags"><span class="tag">全模态</span><span class="tag">端侧部署</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · ByteDance</div>
+    <div class="title"><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a></div>
+    <div class="summary">字节开源的长程 SuperAgent 框架：研究、编码、创作一体化，配合沙箱执行复杂任务。<br>💡 解读：大厂在长程 Agent 框架上持续加码，「harness（脚手架）」层的竞争已经白热化——模型之外的工程栈成为新战场。</div>
+    <div class="tags"><span class="tag">Agent</span><span class="tag">开源框架</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · OpenDataLab</div>
+    <div class="title"><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a></div>
+    <div class="summary">将复杂 PDF 与 Office 文档转化为 LLM-ready 的 markdown/JSON，服务 Agentic 工作流的知识摄取环节。<br>💡 解读：文档解析是 RAG 与 Agent 的质量源头，MinerU 长期是这一细分领域的口碑项目。</div>
+    <div class="tags"><span class="tag">RAG</span><span class="tag">文档解析</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · KeygraphHQ</div>
+    <div class="title"><a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a></div>
+    <div class="summary">面向 Web 应用与 API 的 AI 渗透测试工具：分析源码、识别攻击向量并自动生成测试。<br>💡 解读：「AI for Security」双向奔赴的另一面——用 Agent 做主动安全测试，正在从概念走向可运行工具。</div>
+    <div class="tags"><span class="tag">AI 安全</span><span class="tag">渗透测试</span></div>
+  </div>
+
+  <div class="card">
+    <div class="source">GitHub Trending · hatchet-dev</div>
+    <div class="title"><a href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a></div>
+    <div class="summary">面向后台任务、AI Agent 与持久化工作流的编排引擎（durable workflows）。<br>💡 解读：Agent 要落地就绕不开可靠的任务编排与状态恢复，工作流引擎是基础设施层的隐形冠军赛道。</div>
+    <div class="tags"><span class="tag">工作流编排</span><span class="tag">基础设施</span></div>
+  </div>
+</div>
+
+<div class="insights">
+  <h3>📝 编辑点评</h3>
+  <p>2026 年的最后一天，具身智能用一场「融资 + 量产 + 开源」的三连击收官：现代给波士顿动力加注 7.5 亿美元备战 2028 年量产，小米、智平方先后放出开源基座模型，普渡和蚂蚁灵波的巨额融资把赛道估值推向新高。研究侧最值得注意的是「循环架构」的集中爆发——Loocas 用 9.9M 参数循环网络做气象预报，Reprise 让后训练推理模型低成本循环化，还有论文揭示循环模型的遗忘并不均匀，同一个思想在三个方向同时结果。人形机器人这边，QMimic 把十万动作的训练压缩到单卡 10 分钟，1X 的 NEO 彻底告别远程操控——「真自主」和「低成本」两条线都在快速收敛。2027 年，Agent 的竞争将从「答对题」转向「交付作品」，从实验室走向产线。</p>
+</div>
+
+<div class="footer">
+  <p>AI Daily Digest · 生成于 2027-01-01 08:00 CST · 数据源：arXiv / HuggingFace Daily Papers / GitHub Trending / Robot Overflow</p>
+</div>
+
+</div>
+</body>
+</html>
