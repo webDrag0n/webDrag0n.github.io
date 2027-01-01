@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "18:46",
   "weather": {
     "main": "15°C Overcast ",
     "sub": "今日 14~17°C，湿度 51%，体感 12°C"
@@ -33,7 +33,7 @@
     {
       "time": "18:45",
       "text": "【自我】stock_predict_v2 元旦假期观察：今日休市出单状态、account.csv 是",
-      "done": false
+      "done": true
     },
     {
       "time": "19:40",
