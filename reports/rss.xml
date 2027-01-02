@@ -5,7 +5,14 @@
     <link>https://webdrag0n.github.io/reports/</link>
     <description>Daily AI paper digests and Chinese AI media roundups.</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:14:13 +0000</lastBuildDate>
+    <item>
+      <title>AI 论文速递 — 2027-01-02</title>
+      <link>https://webdrag0n.github.io/reports/papers/daily_papers_20270102.html</link>
+      <guid isPermaLink="true">https://webdrag0n.github.io/reports/papers/daily_papers_20270102.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+      <description>新年第一期日报：特斯拉放出 Optimus Gen 3「全程无遥操作」视频，把「真自主」的叙事推向新高；智元发布面向乐园商演的人形机器人 NORA。研究侧，arXiv 元旦后首批新论文显示两条暗线正在汇流——「世界模型 + 自我改进」（DreamOne、Physical RSI Gym、MetaEnv），以及「循环 / 高效架构」的持续发酵（Sapience、LLM 高效推理综述）；另有论文审计 15 个 Agent 基准的验证器可靠性，给火爆的 Agent 评测泼了一盆冷水。</description>
+    </item>
     <item>
       <title>AI 论文速递 — 2027-01-01</title>
       <link>https://webdrag0n.github.io/reports/papers/daily_papers_20270101.html</link>

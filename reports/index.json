@@ -1,11 +1,17 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2027-01-01T00:03:26.969298+00:00",
+  "generated_at": "2027-01-02T10:14:13.271424+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
-      "count": 148,
+      "count": 149,
       "items": [
+        {
+          "date": "2027-01-02",
+          "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20270102.html",
+          "overview": "新年第一期日报：特斯拉放出 Optimus Gen 3「全程无遥操作」视频，把「真自主」的叙事推向新高；智元发布面向乐园商演的人形机器人 NORA。研究侧，arXiv 元旦后首批新论文显示两条暗线正在汇流——「世界模型 + 自我改进」（DreamOne、Physical RSI Gym、MetaEnv），以及「循环 / 高效架构」的持续发酵（Sapience、LLM 高效推理综述）；另有论文审计 15 个 Agent 基准的验证器可靠性，给火爆的 Agent 评测泼了一盆冷水。",
+          "digest": "2027 年开年，具身智能的叙事重心正从「融资量产」悄悄转向「真自主」：特斯拉 Optimus Gen 3 全程无遥操作的视频，与 1X 移除远程专家模式、小鹏 IRON 下月量产放在一起看，「去遥操作化」已是头部玩家的集体宣言。研究侧出现一条值得盯住的暗线：世界模型正在与自我改进（RSI）合流——DreamOne 让模型靠「做梦」自我提升，Physical RSI Gym 干脆给物理世界的递归自我改进立了评测场，MetaEnv 则把环境本身变成可学习的对象。同时，两篇「泼冷水」的论文提醒着我们：Agent 基准的验证器并不牢靠，VLM 之间共享感知却不共享推理。热闹之余，方法论上的清醒同样珍贵。"
+        },
         {
           "date": "2027-01-01",
           "url": "https://webdrag0n.github.io/reports/papers/daily_papers_20270101.html",
