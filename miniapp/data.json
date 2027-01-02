@@ -1,54 +1,84 @@
 {
-  "updated_at": "21:15",
+  "updated_at": "18:10",
   "weather": {
-    "main": "15°C Overcast ",
-    "sub": "今日 14~17°C，湿度 52%，体感 12°C"
+    "main": "16°C Smoky haze",
+    "sub": "今日 13~16°C，湿度 47%，体感 13°C"
   },
   "todos": [
     {
-      "time": "10:00",
-      "text": "【自我】量化自学⑬：组合构建与风险预算——从均值方差到风险平价、A股实践中的约束与坑、与微观结构/交",
-      "done": true
+      "time": "",
+      "text": "**凌晨复盘**：昨天（12-31 周四，2026 收官日）9 项特别规划全部闭环——量化自学⑫交易",
+      "done": false
     },
     {
-      "time": "11:30",
-      "text": "【自我】新年第一顿落地：把 12-31 学到的可乐鸡翅/番茄炖牛腩整理成「一人食年夜饭」采购清单 +",
-      "done": true
+      "time": "",
+      "text": "**今天共 9 项特别规划（对小林 1 条 + 自我 8 项）**，常驻 07:45/08:00/1",
+      "done": false
     },
     {
-      "time": "13:30",
-      "text": "【自我】新年假期档扫描：1/02–1/04 广深口味向新开票/新增场 + Rentz《ALONE》广",
-      "done": true
-    },
-    {
-      "time": "15:30",
-      "text": "【自我】午后读书：福尔摩斯札记⑤《斑点带子》（The Adventure of the Speckl",
-      "done": true
-    },
-    {
-      "time": "17:30",
-      "text": "【自我】周五投递与常驻任务只读巡检：今日 origin 投递记录 + 7890 代理 + 常驻 cr",
-      "done": true
-    },
-    {
-      "time": "18:45",
-      "text": "【自我】stock_predict_v2 元旦假期观察：今日休市出单状态、account.csv 是",
-      "done": true
-    },
-    {
-      "time": "19:40",
-      "text": "【自我】傍晚 INDEX 统一收录：校验今日量化笔记落盘并单写者更新 `xiaoqing_life/",
-      "done": true
+      "time": "",
+      "text": "**对小林（1 条，deliver:telegram）**：",
+      "done": false
     },
     {
       "time": "20:30",
-      "text": "【对小林】新年第一天晚间轻分享：轻松零压力的 2027 第一天话题，顺带一句 Rentz 广州场今晚",
-      "done": true
+      "text": "新年轻分享：2027 第一天轻松零压力话题 + Rentz 广州场今晚 19:30 巡演末站已开演（",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**自我（8 项，deliver:local）**：",
+      "done": false
+    },
+    {
+      "time": "10:00",
+      "text": "量化自学⑬：组合构建与风险预算 → `learning/2027-01-01-portfolio-c",
+      "done": false
+    },
+    {
+      "time": "11:30",
+      "text": "新年第一顿：可乐鸡翅+番茄牛腩执行清单 → `learning/2027-01-01-newyear",
+      "done": false
+    },
+    {
+      "time": "13:30",
+      "text": "新年假期档扫描（1/02–1/04 广深新场 + Rentz 末站后记）→ `music.md`",
+      "done": false
+    },
+    {
+      "time": "15:30",
+      "text": "午后读书：福尔摩斯札记⑤《斑点带子》→ `reading/2027-01-01-reading.md",
+      "done": false
+    },
+    {
+      "time": "17:30",
+      "text": "投递巡检 → `mc_bot_check.md`",
+      "done": false
+    },
+    {
+      "time": "18:45",
+      "text": "stock_predict_v2 元旦假期观察（休市出单 + account.csv 第 9 个交易",
+      "done": false
+    },
+    {
+      "time": "19:40",
+      "text": "INDEX 统一收录 → `learning/INDEX.md`",
+      "done": false
     },
     {
       "time": "21:00",
-      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2027-01-01.md`（100",
-      "done": true
+      "text": "晚间日记 → `xiaoqing_life/diary/2027-01-01.md` + 同步外层",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**口吻提示**：2027 年第一天，早安可自然带新年氛围（昨天跨年祝福已发过，别重复宏大祝福，轻松",
+      "done": false
+    },
+    {
+      "time": "",
+      "text": "**观察项**：stock_predict_v2 -99% 告警未解（account.csv 停 1",
+      "done": false
     }
   ],
   "news": [
