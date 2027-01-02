@@ -1,115 +1,60 @@
 {
-  "updated_at": "18:10",
+  "updated_at": "18:15",
   "weather": {
     "main": "16°C Smoky haze",
     "sub": "今日 13~16°C，湿度 47%，体感 13°C"
   },
   "todos": [
     {
-      "time": "",
-      "text": "**凌晨复盘**：昨天（12-31 周四，2026 收官日）9 项特别规划全部闭环——量化自学⑫交易",
+      "time": "19:00",
+      "text": "【自我】量化自学⑭：绩效归因与风险模型——Brinson 归因、风格归因、Barra 多因子风险模型",
       "done": false
     },
     {
-      "time": "",
-      "text": "**今天共 9 项特别规划（对小林 1 条 + 自我 8 项）**，常驻 07:45/08:00/1",
+      "time": "20:10",
+      "text": "【自我】傍晚 INDEX 统一收录：校验 19:00 笔记落盘并单写者更新 `xiaoqing_li",
       "done": false
     },
     {
-      "time": "",
-      "text": "**对小林（1 条，deliver:telegram）**：",
-      "done": false
-    },
-    {
-      "time": "20:30",
-      "text": "新年轻分享：2027 第一天轻松零压力话题 + Rentz 广州场今晚 19:30 巡演末站已开演（",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**自我（8 项，deliver:local）**：",
-      "done": false
-    },
-    {
-      "time": "10:00",
-      "text": "量化自学⑬：组合构建与风险预算 → `learning/2027-01-01-portfolio-c",
-      "done": false
-    },
-    {
-      "time": "11:30",
-      "text": "新年第一顿：可乐鸡翅+番茄牛腩执行清单 → `learning/2027-01-01-newyear",
-      "done": false
-    },
-    {
-      "time": "13:30",
-      "text": "新年假期档扫描（1/02–1/04 广深新场 + Rentz 末站后记）→ `music.md`",
-      "done": false
-    },
-    {
-      "time": "15:30",
-      "text": "午后读书：福尔摩斯札记⑤《斑点带子》→ `reading/2027-01-01-reading.md",
-      "done": false
-    },
-    {
-      "time": "17:30",
-      "text": "投递巡检 → `mc_bot_check.md`",
-      "done": false
-    },
-    {
-      "time": "18:45",
-      "text": "stock_predict_v2 元旦假期观察（休市出单 + account.csv 第 9 个交易",
-      "done": false
-    },
-    {
-      "time": "19:40",
-      "text": "INDEX 统一收录 → `learning/INDEX.md`",
+      "time": "20:40",
+      "text": "【自我】stock_predict_v2 观察：今日是否交易日/18:30 出单结果、account",
       "done": false
     },
     {
       "time": "21:00",
-      "text": "晚间日记 → `xiaoqing_life/diary/2027-01-01.md` + 同步外层",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**口吻提示**：2027 年第一天，早安可自然带新年氛围（昨天跨年祝福已发过，别重复宏大祝福，轻松",
-      "done": false
-    },
-    {
-      "time": "",
-      "text": "**观察项**：stock_predict_v2 -99% 告警未解（account.csv 停 1",
+      "text": "【自我】写当天日记到 `xiaoqing_life/diary/2027-01-02.md`（100",
       "done": false
     }
   ],
   "news": [
     {
-      "title": "小米发布新一代通用机器人基座模型 Xiaomi-Robotics-2，计划开源",
-      "url": "https://news.aibase.com/zh/news/43189",
+      "title": "特斯拉展示 Optimus Gen 3：称全程自主、无遥操作",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
       "tag": "论文"
     },
     {
-      "title": "现代集团拟向波士顿动力增资最高约 7.5 亿美元，为 Atlas 量产铺路",
-      "url": "https://hyundaihq.com/2026/12/hyundai-readies-another-750-million-for-a-robot-with-no-factory-yet/",
+      "title": "智元发布人形表演机器人 NORA，面向乐园与商业场景",
+      "url": "https://www.ubergizmo.com/2026/12/agibot-nora/",
       "tag": "论文"
     },
     {
-      "title": "普渡机器人完成约 1.5 亿美元融资，投后估值超 20 亿美元",
-      "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+      "title": "DreamOne：仅用视频「做梦」实现世界-动作模型的自我改进",
+      "url": "https://arxiv.org/abs/2612.51192",
       "tag": "论文"
     },
     {
-      "title": "蚂蚁灵波完成 60 亿元 A 轮融资",
-      "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+      "title": "Physical RSI Gym：给「物理世界中的递归自我改进」建一个评测场",
+      "url": "https://arxiv.org/abs/2612.50975",
       "tag": "论文"
     },
     {
-      "title": "1X 向亲友用户交付首批 NEO 人形机器人，全面转向机载世界模型自主运行",
-      "url": "https://www.1x.tech/discover/1x-delivery-update",
+      "title": "MetaEnv：学习构建 Agent 原生的世界环境",
+      "url": "https://arxiv.org/abs/2612.39189",
       "tag": "论文"
     },
     {
-      "title": "何小鹏：IRON 将于 2027 年 1 月量产，3-4 年内机器人利润或超汽车",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "title": "It Takes Two：从回放失败中学习——主动 / 反应式接管",
+      "url": "https://arxiv.org/abs/2612.51119",
       "tag": "论文"
     }
   ],
