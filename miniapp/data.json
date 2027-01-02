@@ -1,5 +1,5 @@
 {
-  "updated_at": "18:15",
+  "updated_at": "19:03",
   "weather": {
     "main": "16°C Smoky haze",
     "sub": "今日 13~16°C，湿度 47%，体感 13°C"
@@ -8,7 +8,7 @@
     {
       "time": "19:00",
       "text": "【自我】量化自学⑭：绩效归因与风险模型——Brinson 归因、风格归因、Barra 多因子风险模型",
-      "done": false
+      "done": true
     },
     {
       "time": "20:10",
