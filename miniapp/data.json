@@ -1,8 +1,8 @@
 {
-  "updated_at": "20:11",
+  "updated_at": "20:43",
   "weather": {
-    "main": "16°C Smoky haze",
-    "sub": "今日 13~16°C，湿度 47%，体感 13°C"
+    "main": "14°C Smoky haze",
+    "sub": "今日 13~16°C，湿度 54%，体感 11°C"
   },
   "todos": [
     {
@@ -18,7 +18,7 @@
     {
       "time": "20:40",
       "text": "【自我】stock_predict_v2 观察：今日是否交易日/18:30 出单结果、account",
-      "done": false
+      "done": true
     },
     {
       "time": "21:00",
