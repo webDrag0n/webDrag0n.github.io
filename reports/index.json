@@ -1,6 +1,6 @@
 {
   "site": "https://webdrag0n.github.io/reports",
-  "generated_at": "2027-01-02T10:14:13.271424+00:00",
+  "generated_at": "2027-01-02T10:17:15.852448+00:00",
   "series": {
     "papers": {
       "title": "AI 论文速递",
@@ -904,8 +904,14 @@
     },
     "media": {
       "title": "AI 科技日报",
-      "count": 143,
+      "count": 144,
       "items": [
+        {
+          "date": "2027-01-02",
+          "url": "https://webdrag0n.github.io/reports/media/daily_media_20270102.html",
+          "overview": "新年第一天，AI 圈就硝烟四起。马斯克携 Grok 5 Beta 打响 2027 开年第一枪，RSI 评测登顶全球第一；OpenAI 与 Anthropic 接连陷入用户数据回传风波，隐私安全成为开年最热议题。国内方面，蚂蚁 LLaDA3.0-Live 以开源身份杀入全双工语音赛道，爱思科技 Agnes 3.1 主打 3D 建模与\"许愿式编程\"。研究侧同样热闹：韦东奕 422 页论文因 AI 抢跑被迫紧急发布，微软 SMAT 框架让 147 个智能体自组织协作，顶会 ICLR 给\"把 AI 训疯\"的研究打出全满分。",
+          "digest": "2027 年的 AI 圈，开年就没有缓冲期。Grok 5 的发布把前沿竞赛直接拉到新高度，而 OpenAI 与 Anthropic 接连曝出的数据回传风波提醒我们：能力跑得越快，信任建设越不能掉队。研究侧的三个信号尤其值得玩味——韦神被 AI\"逼\"得提前交卷，说明学术生产规则正在被重写；SMAT 让智能体自我组织，暗示 Agent 架构从集中式走向自治；ICLR 给\"训疯 AI\"的研究打满分，则标志着安全评审进入机制研究时代。一句话总结：模型的智商仍在狂飙，而 2027 年的真正考题，是如何让这份聪明变得可控、可信、可负担。"
+        },
         {
           "date": "2027-01-01",
           "url": "https://webdrag0n.github.io/reports/media/daily_media_20270101.html",
